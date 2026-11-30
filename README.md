@@ -8,11 +8,13 @@
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-11-30)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+> Nessuna novita' significativa nella finestra coperta (la routine non e' girata il 29 novembre; questo aggiornamento copre retroattivamente 28-30 novembre). Prossimo aggiornamento domani 07:00.
+
+Nessuna nuova release CLI nella finestra: l'ultima resta [v2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332) (25 nov), gia' coperta — nessuna versione successiva su GitHub Releases, tag o [changelog ufficiale](https://code.claude.com/docs/en/changelog). Nessun annuncio Anthropic blog dedicato su Claude Code su [anthropic.com/news](https://www.anthropic.com/news) nella finestra. Nessun post team rilevante individuato (bcherny, catwu, noahzweben, trq212, claudeai, ClaudeDevs, alistaiir, ClaudeCodeLog) — x.com non raggiungibile dalla rete della sessione, ricerche web sostitutive senza risultati pertinenti e datati nella finestra.
 
 ---
 
