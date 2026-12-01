@@ -88,6 +88,9 @@ Fonte: [`/en/cli-reference`](https://code.claude.com/docs/en/cli-reference).
 - `--fallback-model sonnet` — fallback se primario overloaded (print only)
 
 ### Permessi
+
+> **2026-12-01 (auto-update)**: da v2.1.333 passare la lista di `--allowedTools`/`--tools` come piu' valori separati blocca l'avvio della CLI (breaking change) — va passata come singolo valore, es. `--allowedTools "Read,Edit,Write"`. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi anche README "What's new today" del giorno.
+
 - `--permission-mode default|acceptEdits|plan|auto|dontAsk|bypassPermissions`
 - `--allowedTools "Bash,Edit,Read"` — pre-approve tools
 - `--tools "Bash,Edit,Read"` / `""` / `"default"` — restringe built-in tools

@@ -1,18 +1,25 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **28 novembre 2026, 07:00 CET**.
-> Versione CLI di riferimento: **v2.1.332** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
+> Ultimo aggiornamento: **1 dicembre 2026, 07:00 CET**.
+> Versione CLI di riferimento: **v2.1.333** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-01)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
+> _Nota: la routine non e' girata tra il 29 e il 30 novembre 2026 (gap operativo); questo aggiornamento copre retroattivamente l'intera finestra 28 novembre - 1 dicembre._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+- **CLI v2.1.333**: nuova release, la prima dopo v2.1.332. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/19 § Fase 7](./docs/19-changelog.md).
+- **`/code-review` segue ora `REVIEW.md`**: le review locali leggono il file `REVIEW.md` sulla root del branch di default del repository, se presente. Fonte: [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/03 § slash commands](./docs/03-slash-commands.md).
+- **Workflow: stop di un singolo agent**: Claude puo' ora fermare un agent di un workflow in corso lasciando gli altri attivi, invece di dover fermare l'intero run. Fonte: [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/24 § Workflows](./docs/24-workflows.md).
+- **Mods: nuova ondata di API per plugin**: `$.session.load`, `$.model.stream`, `$.http.stream`, compare-and-set su file e store (`ifVersion`), evento `session.state`, record custom su OpenTelemetry (`claude_code.plugin_event`) e nuovo tab **Built-in** in `/plugin`. Fonte: [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/11 § Claude Mods](./docs/11-plugins-marketplace.md).
+- **`--allowedTools`/`--tools`: breaking change sui flag**: passare la lista di tool come piu' valori separati ora blocca l'avvio della CLI; va passata come singolo valore (es. `--allowedTools "Read,Edit,Write"`). Fonte: [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/02 § Flag](./docs/02-cli-installazione.md).
+- **VS Code: setting `claudeCode.newLook`**: nuovo look sperimentale per il pannello (attivo dopo reload), piu' un avviso in conversazione quando risponde un modello di fallback. Fonte: [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/17 § VS Code](./docs/17-ide-surface.md).
+- **Fix: `git status` lento non blocca piu' il primo prompt**: prima poteva bloccare per fino a 10 minuti; ora Claude continua dopo 30 secondi. Fonte: [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Dove: n/a (fix di sistema).
 
 ---
 
