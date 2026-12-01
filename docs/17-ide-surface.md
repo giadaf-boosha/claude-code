@@ -45,6 +45,8 @@ Estensione: `vscode:extension/anthropic.claude-code`. Requires VS Code 1.98.0+.
 
 ### Settings (Extensions → Claude Code)
 
+> **2026-12-01 (auto-update)**: v2.1.333 aggiunge il setting `claudeCode.newLook` (nuovo look sperimentale per il pannello, attivo dopo reload) e un avviso in conversazione quando risponde un modello di fallback. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi anche README "What's new today" del giorno.
+
 | Setting | Default | Note |
 |---|---|---|
 | `useTerminal` | false | Run in integrated terminal |
