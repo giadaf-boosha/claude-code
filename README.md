@@ -1,18 +1,26 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **28 novembre 2026, 07:00 CET**.
-> Versione CLI di riferimento: **v2.1.332** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
+> Ultimo aggiornamento: **2 dicembre 2026, 07:00 CET**.
+> Versione CLI di riferimento: **v2.1.334** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-02)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+- **CLI v2.1.333 (30 nov)**: breaking change — `--allowedTools`/`--tools` passati come piu' valori separati interrompono ora il lancio; serve una stringa unica (es. `--allowedTools "Read,Edit,Write"`). Fonte: [release v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/02 § Permessi](./docs/02-cli-installazione.md#23-flag-cli-selezionati-al-21119), [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.333**: `/code-review` segue ora anche il `REVIEW.md` sul branch default del repo, non solo quello locale. Fonte: [release v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/03](./docs/03-slash-commands.md), [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.333**: grande espansione delle "mod API" dei plugin (hooks module): `$.fs` con compare-and-set, `$.http.stream`, `$.model.stream`, eventi `session.load`/`session.state`, nuovo tab "Built-in" in `/plugin`. Fonte: [release v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/11 § 11.1b](./docs/11-plugins-marketplace.md#111b-claude-mods-plugin-con-hook-a-funzione-da-v21287), [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.333**: in un workflow Claude puo' ora fermare un singolo agente lasciando gli altri attivi. Fonte: [release v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/24](./docs/24-workflows.md), [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.334 (1 dic)**: `/code-review` estende il supporto REVIEW.md anche a livello di singola cartella, non solo alla radice del repo. Fonte: [release v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/03](./docs/03-slash-commands.md), [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.334**: soglia di auto-compact innalzata a ~400K token sulla maggior parte dei modelli 1M-context (anche su `-p` e SDK); nuova riga "Auto-compact window" in `/config`. Fonte: [release v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/05 § 5.2](./docs/05-fast-mode-1m-context.md#52-1m-context-window-ga), [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.334**: ricerca testuale in `/model` quando la lista supera 25 modelli. Fonte: [release v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/03](./docs/03-slash-commands.md).
+- **CLI v2.1.334**: `claude gateway --config <file> --check config` valida la configurazione del gateway senza avviarlo. Fonte: [release v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/18](./docs/18-settings-auth.md).
+- **CLI v2.1.334**: Claude Code on the web — scheduled task cloud guadagnano frequenza "One-time" e "Custom" (cron) e un setting "Git providers" per Team/Enterprise che limita le org GitHub collegabili. Fonte: [release v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/13](./docs/13-routines-cloud.md), [docs/19](./docs/19-changelog.md).
 
 ---
 

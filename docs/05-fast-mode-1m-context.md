@@ -79,6 +79,8 @@ Anthropic ha distribuito $50 di extra usage a tutti i Pro/Max. [@_catwu](https:/
 
 ## 5.2 1M context window (GA)
 
+> **2026-12-02 (auto-update)**: da v2.1.334 la soglia di auto-compact per-modello sale a circa 400K token sulla maggior parte dei modelli 1M-context correnti (vale anche per `-p` e SDK, rollout in corso); nuova riga "Auto-compact window" in `/config` per vederla e cambiarla. Fonte: [release v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi anche README "What's new today" del giorno.
+
 ### Cosa cambia
 Contesto da 1M token GA per **Opus 4.6**, **Sonnet 4.6** e (nativo) **Sonnet 5** a pricing standard (no multiplier). Sonnet 4.6: $3/$15 per MTok anche su 900K-token request. **Sonnet 5** espone 1M token come context window nativa (non richiede flag aggiuntivi).
 
