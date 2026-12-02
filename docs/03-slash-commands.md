@@ -17,6 +17,8 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 
 ---
 
+> **2026-12-02 (auto-update)**: `/code-review` segue ora anche il `REVIEW.md` sul branch default del repo (v2.1.333) e, da v2.1.334, anche i `REVIEW.md` di singole cartelle. `/model` ha una ricerca testuale quando la lista supera 25 modelli (v2.1.334). Fonte: [release v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) · [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi anche README "What's new today" del giorno.
+
 ## 3.1 Tabella completa
 
 | Comando | Tipo | Funzione |

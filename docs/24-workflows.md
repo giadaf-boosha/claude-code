@@ -118,6 +118,8 @@ Apri `/workflows`, seleziona il run, premi `s`. Nel dialog `Tab` alterna le due 
 
 ## 24.6 Come gira un workflow (runtime, limiti, costi)
 
+> **2026-12-02 (auto-update)**: da v2.1.333, Claude puo' fermare un singolo agente in esecuzione all'interno di un workflow lasciando gli altri attivi, invece di dover fermare l'intero run. Fonte: [release v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi anche README "What's new today" del giorno.
+
 Il runtime esegue lo script in un ambiente isolato, separato dalla conversazione. I risultati intermedi restano in variabili dello script invece di finire nel context di Claude. Il runtime traccia il risultato di ogni agent man mano → e' cio' che rende un run **resumable** nella stessa sessione.
 
 ### Vincoli del runtime

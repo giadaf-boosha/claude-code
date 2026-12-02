@@ -133,6 +133,9 @@ Vedi [4 Modalita' permessi § 4.4](./04-modalita-permessi.md#sandbox).
 - `enableAllProjectMcpServers`, `enabledMcpjsonServers`, `disabledMcpjsonServers`
 
 ### Advanced
+
+> **2026-12-02 (auto-update)**: da v2.1.334, `claude gateway --config <file> --check config` valida un file di config del gateway senza avviarlo; l'avvio ora segnala anche una managed policy non valida prima di connettersi a Postgres. Fonte: [release v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi anche README "What's new today" del giorno.
+
 - `alwaysThinkingEnabled`, `fastModePerSessionOptIn`
 - `autoMode.soft_deny`, `useAutoModeDuringPlan`
 - `defaultShell`, `outputStyle`, `language`, `voice.enabled`

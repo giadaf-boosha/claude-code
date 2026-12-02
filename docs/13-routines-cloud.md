@@ -52,6 +52,8 @@ Lanciate **14 aprile 2026** in research preview. Eseguono su infrastruttura Anth
 
 ## 13.3 Tipi di trigger
 
+> **2026-12-02 (auto-update)**: da v2.1.334, il dialog "New scheduled task" su Claude Code on the web aggiunge le frequenze **One-time** e **Custom** (cron) per i task cloud, oltre a un setting "Git providers" (off di default) con cui Team/Enterprise Owner limitano quali org/account GitHub sono collegabili. Fonte: [release v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi anche README "What's new today" del giorno.
+
 ### 1. Scheduled
 Preset: hourly / daily / weekdays / weekly. Custom cron via `/schedule update` (min 1 ora). Times locali → UTC. One-off: descrivi in natural language ("tomorrow at 9am, summarize PRs").
 
