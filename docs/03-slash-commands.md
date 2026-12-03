@@ -15,6 +15,8 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 
 **Per il deep-dive**: [09 — Skills](./09-skills.md) per come scrivere i tuoi.
 
+> **2026-12-03 (auto-update)**: `/code-review` segue ora un REVIEW.md di repo (v2.1.333) poi anche di cartella (v2.1.334); nuovi `/access` (verification program) e `/claude-api harness-audit`, piu' Tab completion su diversi comandi. Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 3.1 Tabella completa
