@@ -51,6 +51,13 @@ Gli hook permettono di intercettare deterministicamente il lifecycle di Claude C
 | `Elicitation` / `ElicitationResult` | MCP server input request | Si' |
 | `MessageDisplay` | Messaggio assistente prima della visualizzazione (da v2.1.152) | Si' |
 | `PreModelSwitch` / `PostModelSwitch` (da v2.1.251) | Prima/dopo un cambio di modello a runtime | Pre=Si' |
+| `Interrupt` (da v2.1.335) | Un turno viene interrotto; riporta chi/cosa lo ha fermato (utente, un'altra sessione, o il sistema) | No |
+
+---
+
+`Interrupt` chiude un gap storico degli hook: finora nessun evento distingueva un turno interrotto (Esc, un'altra sessione, timeout di sistema) da un `Stop` normale. Utile per loggare chi/cosa ha fermato un task background o per distinguere, in telemetria, un'interruzione volontaria da un errore.
+
+<sub>Aggiornato 2026-12-03 via daily what's new. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335).</sub>
 
 ---
 
