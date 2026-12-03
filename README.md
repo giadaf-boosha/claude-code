@@ -1,18 +1,21 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **28 novembre 2026, 07:00 CET**.
-> Versione CLI di riferimento: **v2.1.332** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
+> Ultimo aggiornamento: **3 dicembre 2026, 07:00 CET**.
+> Versione CLI di riferimento: **v2.1.335** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-03)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
+> _Nota: la routine non e' girata tra il 29 novembre e il 2 dicembre 2026 (gap operativo); questo aggiornamento copre retroattivamente la finestra 28 novembre - 3 dicembre._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+- **CLI v2.1.333** (30 nov) introduce REVIEW.md per `/code-review` (le review locali seguono ora il REVIEW.md sul branch di default), la possibilita' di fermare un singolo agente di un workflow lasciando gli altri attivi, e una scheda "Built-in" in `/plugin`. Fonte: [changelog](https://code.claude.com/docs/en/changelog) · [release v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/19 § Changelog](./docs/19-changelog.md) e [docs/24 § Workflow](./docs/24-workflows.md).
+- **CLI v2.1.334** (1 dic) estende REVIEW.md anche alle cartelle, aggiunge una search box a `/model` per liste oltre 25 modelli e una riga "Auto-compact window" in `/config`. Fonte: [changelog](https://code.claude.com/docs/en/changelog) · [release v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/03 § Slash command](./docs/03-slash-commands.md) e [docs/19 § Changelog](./docs/19-changelog.md).
+- **CLI v2.1.335** ("Latest", 3 dic) introduce `claude mcp add --web` per collegare un server MCP remoto come connettore claude.ai da terminale, Tab completion su piu' slash command, l'hook `Interrupt` e `/access` per vedere i verification program dell'account. Fonte: [changelog](https://code.claude.com/docs/en/changelog) · [release v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/10 § MCP](./docs/10-mcp.md), [docs/07 § Hooks](./docs/07-hooks.md) e [docs/19 § Changelog](./docs/19-changelog.md).
 
 ---
 

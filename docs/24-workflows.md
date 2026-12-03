@@ -120,6 +120,8 @@ Apri `/workflows`, seleziona il run, premi `s`. Nel dialog `Tab` alterna le due 
 
 Il runtime esegue lo script in un ambiente isolato, separato dalla conversazione. I risultati intermedi restano in variabili dello script invece di finire nel context di Claude. Il runtime traccia il risultato di ogni agent man mano → e' cio' che rende un run **resumable** nella stessa sessione.
 
+> **2026-12-03 (auto-update)**: da v2.1.333 si puo' fermare un singolo agente in esecuzione di un workflow lasciando gli altri attivi, invece di dover interrompere l'intero run. Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi anche README "What's new today" del giorno.
+
 ### Vincoli del runtime
 
 | Vincolo | Perche' |
