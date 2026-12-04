@@ -15,6 +15,8 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 
 **Per il deep-dive**: [09 — Skills](./09-skills.md) per come scrivere i tuoi.
 
+> **2026-12-04 (auto-update)**: `/code-review` legge ora anche un file REVIEW.md — la root del branch default da v2.1.333, anche a livello di singola cartella da v2.1.334. `/model` ottiene una barra di ricerca oltre 25 modelli (v2.1.334) e tab completion sui propri argomenti e su `/effort`, `/mcp`, `/advisor`, `/tui`, `/color` (v2.1.335). Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) · [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) · [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 3.1 Tabella completa

@@ -8,11 +8,20 @@
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-04)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+- **CLI v2.1.336** estende l'Enterprise Admin Console con hook, status line e base URL per le connessioni Bedrock, Mantle, Google Cloud Agent Platform e Microsoft Foundry; il computer use su macOS applica regole di sicurezza piu' severe, con piu' click rifiutati. Fonte: [GitHub Releases v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336). Vedi [docs/18 § Settings](./docs/18-settings-auth.md).
+- **CLI v2.1.336**: l'auto mode rivede un numero maggiore di comandi Bash e PowerShell, `WebFetch` abbandona ora dopo 30 secondi di silenzio (`CLAUDE_CODE_WEBFETCH_SILENCE_MS`), e 114 fix tra cui un freeze su diff molto grandi, un hang in uscita dal worktree e un bug di Remote Control sui messaggi grandi. Fonte: [GitHub Releases v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336). Vedi [docs/04 § Permessi](./docs/04-modalita-permessi.md).
+- **CLI v2.1.335** introduce `claude mcp add --web` per aggiungere un server MCP remoto come connector di claude.ai, tab completion su `/model`, `/effort`, `/mcp`, `/advisor`, `/tui`, `/color`, e il nuovo comando `/access` per i programmi di verifica attivi (es. Cyber Verification Program). Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/10 § MCP](./docs/10-mcp.md).
+- **CLI v2.1.335** aggiunge l'evento hook `Interrupt`, che riporta se un turno e' stato interrotto da una persona, un'altra sessione o dal sistema. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/07 § Hooks](./docs/07-hooks.md).
+- **CLI v2.1.334** aggiunge una barra di ricerca a `/model` oltre 25 modelli disponibili e una riga "Auto-compact window" in `/config`. Fonte: [GitHub Releases v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/03 § Slash commands](./docs/03-slash-commands.md).
+- **`/code-review` legge REVIEW.md**: da v2.1.333 segue il file nella root del branch default, da v2.1.334 anche a livello di singola cartella. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) · [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/03 § Slash commands](./docs/03-slash-commands.md).
+- **CLI v2.1.333**: Claude puo' ora fermare un singolo agente di un workflow mentre gli altri continuano a girare. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/24 § Dynamic Workflows](./docs/24-workflows.md).
+- **CLI v2.1.333**: nuovo set di mod API per i plugin (`$.fs.*`, `$.http.stream`, `$.model.stream`, `$.session.load`); **breaking change**: `--allowedTools`/`--tools` passati con piu' valori separati puo' bloccare l'avvio, va usata una stringa unica (es. `--allowedTools "Read,Edit,Write"`). Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/11 § Plugins](./docs/11-plugins-marketplace.md) e [docs/04 § Permessi](./docs/04-modalita-permessi.md).
+
+> _Routine ferma dal 28 novembre (nessuna novita' in quel momento); questa finestra copre retroattivamente le quattro release uscite nel frattempo (30 nov–3 dic). Nessun annuncio Anthropic blog dedicato su Claude Code ne' post rilevante sugli account X del team (bcherny, catwu, noahzweben, trq212, claudeai, ClaudeDevs, alistaiir, ClaudeCodeLog) individuati nella finestra; x.com non raggiungibile via WebFetch._
 
 ---
 

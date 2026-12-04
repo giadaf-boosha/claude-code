@@ -15,6 +15,8 @@ Claude Code ha 6 permission modes, una sandbox OS-level e un sistema di checkpoi
 
 **Per il deep-dive**: [04b — Authority model](./04b-authority-model.md) per il framework completo.
 
+> **2026-12-04 (auto-update)**: v2.1.333 cambia la sintassi di `--allowedTools`/`--tools` — valori multipli separati possono bloccare l'avvio, va passata una stringa unica (es. `--allowedTools "Read,Edit,Write"`). Da v2.1.336 l'auto mode rivede anche piu' comandi Bash/PowerShell. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) · [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 4.1 Permission modes

@@ -15,6 +15,8 @@ Gerarchia settings, sintassi permessi, autenticazione (claude.ai, API key, Bedro
 
 **Per il deep-dive**: [04b — Authority model](./04b-authority-model.md) per i 4 layer di Authority.
 
+> **2026-12-04 (auto-update)**: v2.1.336 estende l'Enterprise Admin Console con hook, status line e base URL personalizzato per le connessioni Bedrock, Mantle, Google Cloud Agent Platform e Microsoft Foundry; nuovo setting `allowedAdminConsoleOrgUUIDs`. Fonte: [GitHub Releases v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 18.1 Settings precedence (top to bottom)
