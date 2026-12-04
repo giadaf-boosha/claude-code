@@ -29,7 +29,7 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 | `/btw <question>` | built-in | Side question senza inquinare la conversation |
 | `/cd <path>` | built-in | Sposta la sessione in una nuova working directory senza rompere il prompt cache (da v2.1.169) |
 | `/chrome` | built-in | Configura Claude in Chrome |
-| `/claude-api [migrate\|managed-agents-onboard\|latency-optimize]` | **Skill** | Reference Claude API + tool migration; `latency-optimize` individua dove il codice che chiama la Claude API fa attendere l'utente e testa settaggi piu' rapidi contro il tuo eval (da v2.1.319) |
+| `/claude-api [migrate\|managed-agents-onboard\|latency-optimize\|harness-audit]` | **Skill** | Reference Claude API + tool migration; `latency-optimize` individua dove il codice che chiama la Claude API fa attendere l'utente e testa settaggi piu' rapidi contro il tuo eval (da v2.1.319); `harness-audit` individua codice di harness agentico scritto per modelli piu' vecchi e propone le correzioni come diff (da v2.1.335) |
 | `/clear` (alias `/reset`, `/new`) | built-in | Nuova conversation, pregresso resta in `/resume` |
 | `/color [color\|default]` | built-in | Colore prompt bar (sync claude.ai con Remote Control) |
 | `/compact [instructions]` | built-in | Comprime context |
@@ -89,7 +89,7 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 | `/security-review` | built-in | Analizza diff per security issues |
 | `/setup-bedrock` / `/setup-vertex` | built-in | Wizard provider |
 | `/skill-doctor` | built-in | Individua le skill caricate ma mai invocate nella sessione e il loro costo di context, per ripulire il setup (da v2.1.261) |
-| `/code-review [focus] [effort] [--comment\|--fix]` | **Skill** | 3 review agent paralleli; `effort` opzionale (es. `high`); `--comment` pubblica i risultati come commenti inline sulla PR GitHub corrente; `--fix` applica automaticamente i suggerimenti al working tree. (da v2.1.146; `--comment` v2.1.147; `--fix` da v2.1.152). Da v2.1.215 non piu' auto-invocata a fine task: va lanciata esplicitamente (idem per la skill `/verify`, vedi [09 Skills](./09-skills.md#invocazione-manuale-per-verify-e-code-review-da-v2115)). **Da v2.1.328**: sulla maggior parte dei modelli riporta solo bug di correttezza (e violazioni di `CLAUDE.md`); i suggerimenti di cleanup/reuse/semplificazione sono passati a `/simplify`, che non e' piu' un semplice alias di `--fix` |
+| `/code-review [focus] [effort] [--comment\|--fix]` | **Skill** | 3 review agent paralleli; `effort` opzionale (es. `high`); `--comment` pubblica i risultati come commenti inline sulla PR GitHub corrente; `--fix` applica automaticamente i suggerimenti al working tree. (da v2.1.146; `--comment` v2.1.147; `--fix` da v2.1.152). Da v2.1.215 non piu' auto-invocata a fine task: va lanciata esplicitamente (idem per la skill `/verify`, vedi [09 Skills](./09-skills.md#invocazione-manuale-per-verify-e-code-review-da-v2115)). **Da v2.1.328**: sulla maggior parte dei modelli riporta solo bug di correttezza (e violazioni di `CLAUDE.md`); i suggerimenti di cleanup/reuse/semplificazione sono passati a `/simplify`, che non e' piu' un semplice alias di `--fix`. **Da v2.1.333**: se il branch di default del repo contiene un file `REVIEW.md`, la review lo legge e applica anche le regole di revisione personalizzate che definisce, oltre ai controlli standard |
 | `/skills` | built-in | Lista skills, `t` per sort by token |
 | `/simplify [focus] [effort]` | **Skill** | Review del diff per reuse, semplificazione, efficienza e cleanup di altitudine, poi applica i fix. Solo qualita': non caccia bug, per quello usa `/code-review`. Fino a v2.1.327 era un semplice alias di `/code-review --fix`; da v2.1.328 e' un comando distinto con questo scope ristretto |
 | `/status` | built-in | Settings → Status (version, model, account) |
@@ -119,6 +119,7 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 <sub>Aggiornato 2026-08-06 via daily what's new. Fonte: [GitHub Releases v2.1.222](https://github.com/anthropics/claude-code/releases/tag/v2.1.222) · [v2.1.223](https://github.com/anthropics/claude-code/releases/tag/v2.1.223).</sub>
 <sub>Aggiornato 2026-11-07 via daily what's new. Fonte: [GitHub Releases v2.1.319](https://github.com/anthropics/claude-code/releases/tag/v2.1.319).</sub>
 <sub>Aggiornato 2026-11-27 via daily what's new. Fonte: [GitHub Releases v2.1.328](https://github.com/anthropics/claude-code/releases/tag/v2.1.328) · [v2.1.329](https://github.com/anthropics/claude-code/releases/tag/v2.1.329). `/code-review`/`/simplify` split e riga `/tasks` aggiornata su scheduled task/loop wakeup/fork.</sub>
+<sub>Aggiornato 2026-12-04 via daily what's new. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) · [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). `/code-review` legge `REVIEW.md` dal branch di default; nuovo sotto-comando `/claude-api harness-audit`.</sub>
 
 ---
 

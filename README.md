@@ -1,18 +1,25 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **28 novembre 2026, 07:00 CET**.
-> Versione CLI di riferimento: **v2.1.332** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
+> Ultimo aggiornamento: **4 dicembre 2026, 07:00 CET**.
+> Versione CLI di riferimento: **v2.1.336** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-04)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+> Aggiornamento con 4 voci editoriali (retroattivo: la routine non e' girata tra il 29 novembre e il 3 dicembre 2026, copre la finestra 29 novembre - 4 dicembre su changelog ufficiale e GitHub Releases).
+
+- **`/code-review` legge `REVIEW.md` dal branch di default**: la review puo' ora applicare regole di revisione personalizzate definite in un file del repo, oltre ai controlli standard di correttezza. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Doc: docs/03-slash-commands.md, docs/19-changelog.md.
+- **`claude mcp add --web`**: aggiunge un server MCP remoto come connector claude.ai direttamente dal terminale, senza passare dalla UI web (piani a pagamento). Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Doc: docs/10-mcp.md, docs/19-changelog.md.
+- **Hook `Interrupt`**: nuovo evento che si attiva quando un turno viene interrotto e segnala se l'interruzione arriva da una persona, da un'altra sessione o dal sistema. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Doc: docs/07-hooks.md, docs/19-changelog.md.
+- **`/claude-api harness-audit`**: nuovo sotto-comando della skill che individua codice di harness agentico scritto per modelli piu' vecchi e propone correzioni come diff. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Doc: docs/03-slash-commands.md, docs/19-changelog.md.
+
+Il resto delle release nella finestra (nuove primitive mod API, soglia di auto-compact a ~400K token per i modelli 1M, Enterprise Admin Console con hook/status line centralizzati e Base URL per Bedrock/Mantle/GCP/Foundry, tab completion, centinaia di fix) resta sotto la soglia editoriale — dettaglio in [docs/19-changelog.md](./docs/19-changelog.md). Nessuna novita' rilevante nelle ultime 24 ore (3-4 dicembre): solo le patch v2.1.335/336, gia' incluse sopra. Nessun annuncio Anthropic blog dedicato su Claude Code nella finestra (l'unico post Claude Code del 3 dicembre, un white paper IDC su "business value", e' marketing senza sostanza tecnica). X/Twitter non raggiungibile dalla rete della sessione.
 
 ---
 
