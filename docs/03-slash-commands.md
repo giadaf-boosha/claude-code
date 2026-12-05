@@ -119,6 +119,7 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 <sub>Aggiornato 2026-08-06 via daily what's new. Fonte: [GitHub Releases v2.1.222](https://github.com/anthropics/claude-code/releases/tag/v2.1.222) · [v2.1.223](https://github.com/anthropics/claude-code/releases/tag/v2.1.223).</sub>
 <sub>Aggiornato 2026-11-07 via daily what's new. Fonte: [GitHub Releases v2.1.319](https://github.com/anthropics/claude-code/releases/tag/v2.1.319).</sub>
 <sub>Aggiornato 2026-11-27 via daily what's new. Fonte: [GitHub Releases v2.1.328](https://github.com/anthropics/claude-code/releases/tag/v2.1.328) · [v2.1.329](https://github.com/anthropics/claude-code/releases/tag/v2.1.329). `/code-review`/`/simplify` split e riga `/tasks` aggiornata su scheduled task/loop wakeup/fork.</sub>
+<sub>Aggiornato 2026-12-05 via daily what's new. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) · [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). `/code-review` legge ora `REVIEW.md` per cartella (base in v2.1.333, estensione folder-level in v2.1.334). Vedi anche README "What's new today" del giorno.</sub>
 
 ---
 

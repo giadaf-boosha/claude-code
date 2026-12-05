@@ -52,6 +52,8 @@ Gli hook permettono di intercettare deterministicamente il lifecycle di Claude C
 | `MessageDisplay` | Messaggio assistente prima della visualizzazione (da v2.1.152) | Si' |
 | `PreModelSwitch` / `PostModelSwitch` (da v2.1.251) | Prima/dopo un cambio di modello a runtime | Pre=Si' |
 
+<sub>Aggiornato 2026-12-05 via daily what's new. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Nuovo evento `Interrupt`: scatta quando un turno viene interrotto a meta'. Vedi anche README "What's new today" del giorno.</sub>
+
 ---
 
 ## 7.2 Anatomia (`settings.json`)

@@ -97,6 +97,8 @@ Contesto da 1M token GA per **Opus 4.6**, **Sonnet 4.6** e (nativo) **Sonnet 5**
 - Codebase intero in single request
 - Contratti / legal lunghi
 - Decine di paper accademici
+
+<sub>Aggiornato 2026-12-05 via daily what's new. Fonte: [GitHub Releases v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). La soglia di default dell'auto-compact sulla maggior parte dei modelli con context 1M scende a circa 400K token. Vedi anche README "What's new today" del giorno.</sub>
 - Sessioni con cronologia massiva (`/continue` su lunghi giorni)
 
 ### Token display

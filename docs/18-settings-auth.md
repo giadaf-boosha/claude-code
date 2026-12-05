@@ -340,6 +340,8 @@ La scelta tra **subscription OAuth** (Claude Pro/Max/Team/Enterprise) e **API ke
 | Code Review GA | ✓ | ✓ |
 | Claude Code Security | | ✓ |
 
+<sub>Aggiornato 2026-12-05 via daily what's new. Fonte: [GitHub Releases v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336). Le organizzazioni gestite dall'Enterprise Admin Console possono ora impostare hook e status line centralmente, con base URL per piu' cloud provider. Vedi anche README "What's new today" del giorno.</sub>
+
 ### Console roles
 - **Claude Code role**: solo Claude Code API key
 - **Developer role**: any API key

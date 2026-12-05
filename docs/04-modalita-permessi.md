@@ -103,6 +103,7 @@ claude --permission-mode manual
 ```
 
 <sub>Aggiornato 2026-08-10 via daily what's new. Fonte: [Anthropic blog](https://claude.com/blog/auto-mode-default-in-claude-code) · [@ClaudeDevs](https://x.com/ClaudeDevs/status/2085794862608318627) · [code.claude.com/docs/en/auto-mode-config](https://code.claude.com/docs/en/auto-mode-config).</sub>
+<sub>Aggiornato 2026-12-05 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). In `claude -p`/SDK, un'azione che il classifier non riesce a verificare termina ora il run con `is_error: true` ed exit code 1 (`CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1` per il vecchio comportamento). Vedi anche README "What's new today" del giorno.</sub>
 
 ### Caratteristiche
 - Classifier model review actions (separato dal main model)

@@ -37,6 +37,8 @@ MCP e' il protocollo open per collegare LLM a tool esterni (DB, API, file, app).
 }
 ```
 
+<sub>Aggiornato 2026-12-05 via daily what's new. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). `claude mcp add --web` registra un server MCP remoto direttamente come connettore claude.ai (piani a pagamento). Vedi anche README "What's new today" del giorno.</sub>
+
 ---
 
 ## 10.2 Transports

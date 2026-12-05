@@ -134,6 +134,8 @@ claude plugin install formatter@your-org --scope project
 /reload-plugins                    # apply senza restart
 ```
 
+<sub>Aggiornato 2026-12-05 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). `/plugin install <git address>` accetta ora un indirizzo `git@`, `https://` o `owner/repo` diretto dal terminale, senza passare dal marketplace. Vedi anche README "What's new today" del giorno.</sub>
+
 ### Gestione dipendenze tra plugin (da v2.1.143)
 
 Quando un plugin dipende da un altro, il sistema applica la dipendenza in modo automatico:
