@@ -92,6 +92,20 @@ Per tornare al comportamento precedente (attesa sincrona dentro la tool call):
 CLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUND=1
 ```
 
+---
+
+## 10.3c `claude mcp add --web` (da v2.1.335)
+
+Da v2.1.335, `claude mcp add --web` aggiunge un server MCP remoto direttamente come **connector claude.ai** (piani a pagamento), invece di configurarlo solo per la sessione CLI locale: una volta aggiunto in questo modo il server e' disponibile anche dagli altri prodotti Claude che leggono i connector dell'account (claude.ai, app mobile), non solo da Claude Code.
+
+```bash
+claude mcp add --web <name> <url>
+```
+
+E' complementare a `claude mcp add <name>` (wizard locale, [10.3](#103-comandi)) e a `claude mcp login/logout` (credenziali di un server gia' configurato): questo comando serve specificamente a promuovere un server MCP remoto a connector di account.
+
+<sub>Aggiornato 2026-12-05 via daily what's new. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335).</sub>
+
 <sub>Aggiornato 2026-11-07 via daily what's new. Fonte: [GitHub Releases v2.1.319](https://github.com/anthropics/claude-code/releases/tag/v2.1.319).</sub>
 
 ---
