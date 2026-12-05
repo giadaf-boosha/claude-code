@@ -142,6 +142,23 @@ Insieme arriva anche l'hook `PreSkillShellCommand`, che puo' rifiutare un comand
 
 ---
 
+## 9.2d Skill in background (da v2.1.337)
+
+Da v2.1.337, una skill in esecuzione puo' passare in **background** su Desktop, cloud e Remote Control (non ancora su provider terzi): invece di bloccare il turno finche' non finisce, Claude continua a lavorare e il risultato della skill arriva come notifica quando e' pronto — stesso pattern gia' visto per i subagent in background ([08 Subagents](./08-subagents.md)) e per i task MCP ([10.3b](./10-mcp.md#103b-task-mcp-in-background-da-v21319)).
+
+Per una skill che deve invece restare dentro la conversazione principale (es. perche' chiede input interattivo o il suo output va letto subito), basta dichiararlo nel frontmatter:
+
+```yaml
+---
+name: my-interactive-skill
+background: false
+---
+```
+
+<sub>Aggiornato 2026-12-05 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337).</sub>
+
+---
+
 ## 9.3 Frontmatter completo
 
 ```yaml

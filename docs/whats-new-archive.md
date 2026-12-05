@@ -9,6 +9,12 @@ Il README master mostra **solo l'aggiornamento del giorno corrente**. Quando ne 
 
 **Politica di retention**: ultimi 30 giorni. Le entry piu' vecchie sono cancellate (per evitare crescita illimitata del file). La storia completa resta comunque tracciabile via `git log README.md`.
 
+## 2026-11-28
+
+> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+
+---
+
 ## 2026-11-27
 
 > Aggiornamento con 4 voci editoriali (retroattivo: la routine non e' girata tra il 13 e il 26 novembre 2026, copre la finestra 12-25 novembre su changelog ufficiale e GitHub Releases).

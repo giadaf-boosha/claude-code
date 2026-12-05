@@ -55,6 +55,8 @@ Lanciate **14 aprile 2026** in research preview. Eseguono su infrastruttura Anth
 ### 1. Scheduled
 Preset: hourly / daily / weekdays / weekly. Custom cron via `/schedule update` (min 1 ora). Times locali → UTC. One-off: descrivi in natural language ("tomorrow at 9am, summarize PRs").
 
+**Da v2.1.334**, Claude Code on the web espone direttamente nell'UI gli **scheduled task one-time e custom**, senza passare per linguaggio naturale interpretato: scegli data/ora esatta per un task singolo, oppure un cron custom, dal form di creazione — stessa cosa che la CLI faceva gia' descrivendo il trigger a parole, ma con controllo diretto sui campi.
+
 ### 2. API
 Per-routine endpoint con bearer token. POST con `text` field opzionale (freeform string, non parsed).
 
@@ -281,3 +283,4 @@ Le routine girano **senza sessione aperta** (schedule/API/GitHub event sul cloud
 ---
 
 <sub>Aggiornato 2026-08-08 via daily what's new. Fonte: [GitHub Releases v2.1.224](https://github.com/anthropics/claude-code/releases/tag/v2.1.224).</sub>
+<sub>Aggiornato 2026-12-05 via daily what's new. Fonte: [GitHub Releases v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Scheduled task one-time e custom su Claude Code on the web.</sub>
