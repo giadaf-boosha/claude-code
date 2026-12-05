@@ -45,6 +45,7 @@ Per Claude Code in pratica non cambia nulla nell'uso quotidiano: `SKILL.md` e la
 | `/verify` | Esercita end-to-end il flusso toccato da una modifica e osserva il comportamento reale, invece di fermarsi a test/typecheck |
 
 <sub>Aggiornato 2026-07-02 via daily what's new. Fonte: [GitHub Releases v2.1.198](https://github.com/anthropics/claude-code/releases/tag/v2.1.198).</sub>
+<sub>Aggiornato 2026-12-05 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Una skill in esecuzione si sposta ora in background su Desktop, cloud e Remote Control; il frontmatter puo' settare `background: false` per tenerla in conversazione. Vedi anche README "What's new today" del giorno.</sub>
 
 ### Invocazione manuale per `/verify` e `/code-review` (da v2.1.215)
 

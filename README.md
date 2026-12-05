@@ -1,18 +1,27 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **28 novembre 2026, 07:00 CET**.
-> Versione CLI di riferimento: **v2.1.332** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
+> Ultimo aggiornamento: **5 dicembre 2026, 07:00 CET**.
+> Versione CLI di riferimento: **v2.1.337** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-05)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+> Aggiornamento retroattivo: la routine non e' girata tra il 29 novembre e il 4 dicembre 2026, copre la finestra v2.1.333-v2.1.337 su changelog ufficiale e GitHub Releases. Nessun annuncio Anthropic blog dedicato a Claude Code nella finestra (l'unico post recente, 2 dicembre, riguarda la crittografia post-quantistica, fuori tema). Nessun post team rilevante individuato via web search (bcherny, catwu, noahzweben, trq212, claudeai, ClaudeDevs, alistaiir, ClaudeCodeLog).
+
+- **`/plugin install <git address>`** accetta ora un indirizzo `git@`, `https://` o `owner/repo` diretto dal terminale, senza passare dal marketplace. Fonte: [GitHub v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/11 § 11.3](./docs/11-plugins-marketplace.md#113-comandi-plugin).
+- **Skill eseguibili in background**: una skill in esecuzione si sposta ora in background su Desktop, cloud e Remote Control; il frontmatter puo' settare `background: false` per tenerla in conversazione. Fonte: [GitHub v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/09 § 9.1](./docs/09-skills.md#91-bundled-skills-sempre-disponibili).
+- **Auto mode piu' severo in `-p`/SDK**: un'azione che il classifier non riesce a verificare termina ora il run con `is_error: true` ed exit code 1 (`CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1` per il vecchio comportamento). Fonte: [GitHub v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/04 § 4.3](./docs/04-modalita-permessi.md#43-auto-mode-da-v21083-default-promaxteam-da-14-ago-2026).
+- **Enterprise Admin Console**: le organizzazioni gestite da console possono ora impostare hook e status line centralmente. Fonte: [GitHub v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336). Vedi [docs/18 § 18.6](./docs/18-settings-auth.md#186-claude-for-teams--enterprise).
+- **`claude mcp add --web`** registra un server MCP remoto direttamente come connettore claude.ai (piani a pagamento). Fonte: [GitHub v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/10 § 10.1](./docs/10-mcp.md#101-configurazione-base).
+- **Nuovo hook `Interrupt`**: scatta quando un turno viene interrotto a meta', prima coperto solo da `Stop`/`SubagentStop`. Fonte: [GitHub v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/07 § 7.1](./docs/07-hooks.md#71-eventi-supportati-30).
+- **Auto-compact piu' aggressivo sui modelli 1M**: la soglia di default scende a circa 400K token per la maggior parte dei modelli con context 1M. Fonte: [GitHub v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/05 § 5.2](./docs/05-fast-mode-1m-context.md#52-1m-context-window-ga).
+- **`/code-review` legge `REVIEW.md` per cartella**: supporto base da v2.1.333, estensione folder-level da v2.1.334. Fonte: [GitHub v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) · [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/03 § 3.1](./docs/03-slash-commands.md#31-tabella-completa).
 
 ---
 
