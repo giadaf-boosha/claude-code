@@ -11,6 +11,8 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 
 **Modello mentale**: come le funzioni built-in di una shell vs gli script in `~/bin`. Stessa cosa, due classi.
 
+> **2026-12-06 (auto-update)**: `/code-review` segue ora il `REVIEW.md` nella root del repo (v2.1.333) e anche nelle cartelle sopra il commit (v2.1.334). `/model` aggiunge una ricerca oltre 25 modelli e Tab completion (v2.1.334-335). `/claude-api harness-audit` individua codice agent harness per modelli vecchi (v2.1.335). Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) · [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi anche README "What's new today" del giorno.
+
 **Componente harness IMPACT**: Tool layer (espongono capabilities) + Intent capture (riducono ambiguita' del prompt).
 
 **Per il deep-dive**: [09 — Skills](./09-skills.md) per come scrivere i tuoi.

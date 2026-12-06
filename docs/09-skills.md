@@ -184,6 +184,8 @@ npm --version
 
 ## 9.4 Lifecycle del content
 
+> **2026-12-06 (auto-update)**: le skill possono girare "in background" su Desktop, cloud e Remote Control; `background: false` nel frontmatter la mantiene nella conversazione (v2.1.337). Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche README "What's new today" del giorno.
+
 - Quando invocato, `SKILL.md` rendered diventa **singolo messaggio** nella conversation
 - Auto-compaction: re-attaches most recent invocation di ogni skill (5K token cap each, 25K total budget)
 - Per skill di grandi dimensioni dopo molte invocations, considera re-invoke dopo `/compact`
