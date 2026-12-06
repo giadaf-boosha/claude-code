@@ -51,6 +51,7 @@ Gli hook permettono di intercettare deterministicamente il lifecycle di Claude C
 | `Elicitation` / `ElicitationResult` | MCP server input request | Si' |
 | `MessageDisplay` | Messaggio assistente prima della visualizzazione (da v2.1.152) | Si' |
 | `PreModelSwitch` / `PostModelSwitch` (da v2.1.251) | Prima/dopo un cambio di modello a runtime | Pre=Si' |
+| `Interrupt` (da v2.1.335) | Turno interrotto: persona, altra sessione o sistema | No |
 
 ---
 
@@ -274,6 +275,12 @@ Due nuovi hook event attorno ai cambi di modello a runtime: passaggio automatico
 Casi d'uso tipici: bloccare downgrade di modello non autorizzati su repo sensibili, notificare un canale Slack quando l'auto mode passa a un modello di fallback, tenere un audit trail dei cambi modello per motivi di costo o compliance.
 
 <sub>Aggiornato 2026-08-29 via daily what's new. Fonte: [GitHub Releases v2.1.251](https://github.com/anthropics/claude-code/releases/tag/v2.1.251).</sub>
+
+### Interrupt (da v2.1.335)
+
+A differenza di `Stop` (fine naturale del turno), `Interrupt` scatta quando il turno viene **interrotto** prima della conclusione normale, e porta con se' **chi** l'ha fermato: una persona (Esc, Ctrl+C), un'altra sessione (es. un teammate che invia uno stop via `SendMessage`) o il sistema (restart, usage limit raggiunto). Utile per distinguere in audit/log un'interruzione volontaria da un arresto automatico, o per notificare un canale esterno solo quando e' stata una persona a fermare il lavoro.
+
+<sub>Aggiornato 2026-12-06 via daily what's new. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335).</sub>
 
 ---
 

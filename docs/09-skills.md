@@ -142,6 +142,21 @@ Insieme arriva anche l'hook `PreSkillShellCommand`, che puo' rifiutare un comand
 
 ---
 
+## 9.2d Esecuzione in background (da v2.1.337)
+
+Da v2.1.337 (4 dic 2026) una skill in esecuzione puo' passare in **background** nelle sessioni Desktop, cloud e Remote Control (non ancora sui provider di terze parti) — stesso pattern dei comandi shell e dei subagent in background: la skill continua a lavorare mentre torni al resto della conversazione, e il risultato arriva come notifica a fine esecuzione invece di bloccare il turno. Per una skill che deve invece restare sempre dentro il flusso della conversazione (es. perche' scrive direttamente nella risposta che l'utente sta leggendo), basta dichiararlo nel frontmatter:
+
+```yaml
+---
+name: my-skill
+background: false   # non offre "Run in background": resta sempre in conversazione
+---
+```
+
+<sub>Aggiornato 2026-12-06 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337).</sub>
+
+---
+
 ## 9.3 Frontmatter completo
 
 ```yaml
@@ -162,6 +177,7 @@ agent: Explore                      # tipo subagent quando context: fork
 hooks: { PreToolUse: [...] }        # hook scoped al skill
 paths: ["src/api/**/*.ts"]          # auto-attivazione path-specific {#paths}
 shell: bash|powershell              # shell per !`...` blocks
+background: true                    # false = niente "Run in background", resta in conversazione (da v2.1.337)
 ---
 
 # Skill content (Markdown)
