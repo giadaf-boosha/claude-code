@@ -8,11 +8,21 @@
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-06)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
+> Copre retroattivamente la finestra 28 novembre - 6 dicembre (la routine non e' girata tra il 29 novembre e il 5 dicembre).
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+- **CLI v2.1.333** (30 nov): `/code-review` segue ora il `REVIEW.md` nella root del repo; Claude puo' fermare un singolo agente di un workflow senza arrestare gli altri. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/03](./docs/03-slash-commands.md), [docs/24](./docs/24-workflows.md).
+- **CLI v2.1.334** (1 dic): `/model` aggiunge una ricerca oltre 25 modelli, `/config` mostra la finestra di auto-compact, e `REVIEW.md` vale anche nelle cartelle sopra il commit. Fonte: [GitHub Releases v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/03](./docs/03-slash-commands.md), [docs/18](./docs/18-settings-auth.md).
+- **CLI v2.1.335** (3 dic): `claude mcp add --web` aggiunge un server MCP remoto come connector claude.ai direttamente da terminale, sui piani paganti. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/10 § 10.3](./docs/10-mcp.md#103-comandi).
+- **CLI v2.1.335**: Tab completion per `/model`, `/effort`, `/mcp` e comandi simili; click sui path di file in fullscreen; nuovo hook event `Interrupt` che segnala chi ha fermato un turno. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/03](./docs/03-slash-commands.md), [docs/07](./docs/07-hooks.md).
+- **CLI v2.1.335**: `/claude-api harness-audit` individua codice agent harness scritto per modelli piu' vecchi e propone un diff di fix. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/03](./docs/03-slash-commands.md).
+- **CLI v2.1.336** (3 dic): le organizzazioni Enterprise Admin Console gestiscono ora hook e status line centralmente, con il nuovo setting `allowedAdminConsoleOrgUUIDs`. Fonte: [GitHub Releases v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336). Vedi [docs/18 § 18.6](./docs/18-settings-auth.md#186-claude-for-teams--enterprise).
+- **CLI v2.1.337** (4 dic): `/plugin install <git address>` installa un plugin direttamente da `git@`, `https://` o `owner/repo`. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/11 § 11.3](./docs/11-plugins-marketplace.md#113-comandi-plugin).
+- **CLI v2.1.337**: le skill possono girare "in background" su Desktop, cloud e Remote Control (`background: false` in frontmatter per disattivarlo). Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/09](./docs/09-skills.md).
+- **CLI v2.1.337**: `claude -p` e le run SDK terminano ora con `is_error: true` ed exit 1 quando auto mode non riesce a verificare un'azione (`CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1` per il vecchio comportamento). Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/04 § 4.3](./docs/04-modalita-permessi.md#43-auto-mode-da-v2183-default-promaxteam-da-14-ago-2026).
+- **Blog Anthropic** (3 dic): studio IDC sponsorizzato su "the business value of Claude Code", su 4 aziende enterprise nel software development lifecycle. Fonte: [claude.com/resources](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code). n/a.
 
 ---
 

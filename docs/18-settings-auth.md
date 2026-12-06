@@ -327,6 +327,8 @@ La scelta tra **subscription OAuth** (Claude Pro/Max/Team/Enterprise) e **API ke
 
 ## 18.6 Claude for Teams / Enterprise
 
+> **2026-12-06 (auto-update)**: le organizzazioni Enterprise Admin Console gestiscono ora hook e status line centralmente, incluso il nuovo setting `allowedAdminConsoleOrgUUIDs` (v2.1.336). Fonte: [GitHub Releases v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336). Vedi anche README "What's new today" del giorno.
+
 | Feature | Teams | Enterprise |
 |---|---|---|
 | Self-service | ✓ | |

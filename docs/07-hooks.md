@@ -23,6 +23,8 @@ Gli hook permettono di intercettare deterministicamente il lifecycle di Claude C
 
 ## 7.1 Eventi supportati (30+)
 
+> **2026-12-06 (auto-update)**: nuovo hook event `Interrupt`, che scatta quando un turno viene interrotto e segnala se e' stato un utente, un'altra sessione o il sistema a fermarlo (v2.1.335). Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi anche README "What's new today" del giorno.
+
 | Evento | Quando fire | Bloccabile? |
 |---|---|---|
 | `SessionStart` | Inizio o resume sessione | No |

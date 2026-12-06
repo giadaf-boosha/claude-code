@@ -134,6 +134,8 @@ claude plugin install formatter@your-org --scope project
 /reload-plugins                    # apply senza restart
 ```
 
+> **2026-12-06 (auto-update)**: `/plugin install <git address>` installa ora un plugin direttamente da `git@`, `https://` o `owner/repo`, senza passare da un marketplace (v2.1.337). Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche README "What's new today" del giorno.
+
 ### Gestione dipendenze tra plugin (da v2.1.143)
 
 Quando un plugin dipende da un altro, il sistema applica la dipendenza in modo automatico:
