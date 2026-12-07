@@ -142,6 +142,23 @@ Insieme arriva anche l'hook `PreSkillShellCommand`, che puo' rifiutare un comand
 
 ---
 
+## 9.2d Esecuzione skill in background (da v2.1.337)
+
+Da v2.1.337 (4 dic 2026) una skill lanciata da Desktop, da una sessione cloud o da Remote Control puo' girare **in background**: il thread torna libero mentre la skill lavora, invece di restare bloccato finche' non finisce (stesso principio di `/branch`, vedi [03 Slash commands](./03-slash-commands.md#31-tabella-completa)). Non disponibile per sessioni su provider di terze parti (Bedrock, Vertex, Foundry).
+
+Per una skill che deve invece restare dentro la conversation corrente — ad esempio perche' il suo output serve subito al passo successivo — basta dichiararlo nel frontmatter:
+
+```yaml
+---
+name: my-skill
+background: false   # resta in conversation, non passa in background (da v2.1.337)
+---
+```
+
+<sub>Aggiornato 2026-12-07 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche [docs/13-routines-cloud.md](./13-routines-cloud.md).</sub>
+
+---
+
 ## 9.3 Frontmatter completo
 
 ```yaml
@@ -159,6 +176,7 @@ model: sonnet|opus|inherit          # override modello
 effort: low|medium|high|xhigh|max   # override effort
 context: fork                       # esegue in subagent
 agent: Explore                      # tipo subagent quando context: fork
+background: false                   # se false, resta in conversation invece di girare in background su Desktop/cloud/Remote Control (da v2.1.337)
 hooks: { PreToolUse: [...] }        # hook scoped al skill
 paths: ["src/api/**/*.ts"]          # auto-attivazione path-specific {#paths}
 shell: bash|powershell              # shell per !`...` blocks

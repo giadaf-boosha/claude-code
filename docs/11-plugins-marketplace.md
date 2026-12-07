@@ -125,6 +125,7 @@ Demo plugin source: https://github.com/anthropics/claude-code/tree/main/plugins.
 
 # Plugin
 /plugin install plugin-name@marketplace-name
+/plugin install <git@|https://|owner/repo>  # installa direttamente da indirizzo git, senza passare dal marketplace (da v2.1.337)
 /plugin enable / disable / uninstall plugin-name@marketplace-name
 /plugin list [--enabled|--disabled]    # elenca plugin installati, filtra per stato (da v2.1.163)
 /plugin                            # UI tabbed: Discover, Installed, Marketplaces, Errors
@@ -133,6 +134,10 @@ Demo plugin source: https://github.com/anthropics/claude-code/tree/main/plugins.
 claude plugin install formatter@your-org --scope project
 /reload-plugins                    # apply senza restart
 ```
+
+Da v2.1.337 (4 dic 2026) `/plugin install` accetta anche un indirizzo `git@`, `https://` o nel formato `owner/repo`: utile per installare un plugin direttamente da un repo (proprio o di terzi) senza prima registrarlo come marketplace con `/plugin marketplace add`.
+
+<sub>Aggiornato 2026-12-07 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337).</sub>
 
 ### Gestione dipendenze tra plugin (da v2.1.143)
 
