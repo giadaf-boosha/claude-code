@@ -51,6 +51,9 @@ Gli hook permettono di intercettare deterministicamente il lifecycle di Claude C
 | `Elicitation` / `ElicitationResult` | MCP server input request | Si' |
 | `MessageDisplay` | Messaggio assistente prima della visualizzazione (da v2.1.152) | Si' |
 | `PreModelSwitch` / `PostModelSwitch` (da v2.1.251) | Prima/dopo un cambio di modello a runtime | Pre=Si' |
+| `Interrupt` (da v2.1.335) | Un turno viene interrotto; riporta chi/cosa lo ha fermato | No |
+
+> **2026-12-07 (auto-update)**: nuovo evento `Interrupt`, fire quando un turno viene interrotto e riporta chi o cosa lo ha fermato. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi anche README "What's new today" del giorno.
 
 ---
 
@@ -398,6 +401,8 @@ Exit 2 / `decision: block` → blocca compaction.
 - `httpHookAllowedEnvVars: [...]`
 
 Slow helper warning se hook >10s. PostToolUse hooks da v2.1.119 includono `duration_ms`.
+
+> **2026-12-07 (auto-update)**: da v2.1.333, i wake `asyncRewake` che svegliano Claude in loop si fermano ora dopo 8 wake consecutivi (`CLAUDE_CODE_STOP_HOOK_BLOCK_CAP` per cambiare il limite). Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi anche README "What's new today" del giorno.
 
 ---
 

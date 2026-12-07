@@ -133,6 +133,8 @@ Il runtime esegue lo script in un ambiente isolato, separato dalla conversazione
 
 Da **v2.1.202** `/config` espone **Dynamic workflow size**: small / medium / large, una linea guida indicativa su quanti agent Claude tende a usare quando scrive uno script — non un tetto imposto dal runtime (i vincoli restano quelli della tabella sopra). Utile per orientare Claude verso run piu' snelli su task semplici o verso fan-out piu' ampi quando la codebase o la ricerca lo richiedono, senza doverlo specificare ogni volta nel prompt. La stessa release aggiunge gli attributi OpenTelemetry `workflow.run_id` e `workflow.name` agli agent spawnati da un workflow, per ricostruire l'attivita' di un run dai dati OTel.
 
+> **2026-12-07 (auto-update)**: da v2.1.333, Claude puo' fermare un singolo agente in esecuzione lasciando girare gli altri, oltre allo stop manuale da `/workflows` (tasto `x`, vedi sotto). Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi anche README "What's new today" del giorno.
+
 ### Controllo della progress view (`/workflows`)
 
 | Tasto | Azione |

@@ -352,9 +352,11 @@ Salva in `RELEASE_NOTES.md`.
 - **Plugin auto-install dependencies** (v2.1.117, 22 apr 2026)
 - **Plugin SKILL.md root come skill** (v2.1.142, 14 mag 2026): plugin con `SKILL.md` nella directory root esposto automaticamente come skill, senza richiedere la struttura `skills/<name>/`
 - **Sync skill da claude.ai al terminale** (v2.1.275, 17 set 2026) — vedi [9.2b](#92b-sync-skill-da-claudeai-al-terminale-da-v21275)
+- **"Run in background" per le skill** (v2.1.337, 4 dic 2026): su Desktop, sessioni cloud e Remote Control una skill puo' girare in background senza bloccare la sessione
 
 <sub>Aggiornato 2026-05-15 via daily what's new. Fonte: [GitHub Releases v2.1.142](https://github.com/anthropics/claude-code/releases/tag/v2.1.142).</sub>
 <sub>Aggiornato 2026-09-18 via daily what's new. Fonte: [GitHub Releases v2.1.275](https://github.com/anthropics/claude-code/releases/tag/v2.1.275).</sub>
+<sub>Aggiornato 2026-12-07 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche README "What's new today" del giorno e [docs/19-changelog.md](./19-changelog.md).</sub>
 
 ---
 

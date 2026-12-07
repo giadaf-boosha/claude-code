@@ -356,8 +356,10 @@ LSP ufficiali: `typescript-lsp`, `pyright-lsp`, `rust-analyzer-lsp`, `gopls-lsp`
 - Plugin da `.zip` e URL (Week 19, v2.1.128–129): `--plugin-dir` accetta `.zip`, `--plugin-url` scarica da URL
 - `claude plugin eval` (v2.1.269, 11 set 2026): eval suite con report JSON/HTML — vedi [11.3](#113-comandi-plugin)
 - Sync plugin da claude.ai al terminale (v2.1.275, 17 set 2026) — vedi [11.4b](#114b-sync-plugin-da-claudeai-al-terminale-da-v21275)
+- **`/plugin install <git address>`** (v2.1.337, 4 dic 2026): digita o incolla un indirizzo `git@`, `https://` o `owner/repo` per installare un plugin al volo, senza passare dal marketplace — vedi [11.3](#113-comandi-plugin)
 
 <sub>Aggiornato 2026-09-18 via daily what's new. Fonte: [GitHub Releases v2.1.275](https://github.com/anthropics/claude-code/releases/tag/v2.1.275).</sub>
+<sub>Aggiornato 2026-12-07 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche README "What's new today" del giorno e [docs/19-changelog.md](./19-changelog.md).</sub>
 
 ---
 
