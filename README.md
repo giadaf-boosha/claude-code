@@ -8,11 +8,20 @@
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-07)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+- **`/plugin install <git address>`** (v2.1.337): installa un plugin digitando/incollando un indirizzo `git@`, `https://` o `owner/repo`, senza passare dal marketplace. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/11 § 11.3](./docs/11-plugins-marketplace.md#113-comandi-plugin).
+- **Skill "Run in background"** (v2.1.337): su Desktop, cloud e Remote Control una skill puo' girare in background senza bloccare la sessione. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/09 § 9.12](./docs/09-skills.md#912-annunci-e-changelog-rilevanti).
+- **Settings enterprise** (v2.1.336): hook e status line arrivano ora anche dalle org gestite via Enterprise Admin Console, con base URL custom per Bedrock/Mantle/Agent Platform/Foundry. Fonte: [GitHub Releases v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336). Vedi [docs/18 § 18.6](./docs/18-settings-auth.md#186-claude-for-teams--enterprise).
+- **`claude mcp add --web`** (v2.1.335): aggiunge un server MCP remoto direttamente come connettore claude.ai. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/10 § 10.3](./docs/10-mcp.md#103-comandi).
+- **Hook `Interrupt`** (v2.1.335): nuovo evento che scatta quando un turno viene interrotto, riporta chi o cosa lo ha fermato. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/07 § 7.1](./docs/07-hooks.md#71-eventi-supportati-30).
+- **Tab completion** (v2.1.335) su `/model`, `/effort`, `/mcp`, `/advisor`, `/tui`, `/color`; arriva anche `/claude-api harness-audit` per individuare codice harness scritto per modelli vecchi. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/03](./docs/03-slash-commands.md).
+- **`claude gateway --config <file> --check config`** (v2.1.334): valida la config del gateway senza avviarlo. Fonte: [GitHub Releases v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/18 § 18.6](./docs/18-settings-auth.md#186-claude-for-teams--enterprise).
+- **`/code-review` legge `REVIEW.md`** (v2.1.333) dalla default branch per istruzioni di review custom. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/03](./docs/03-slash-commands.md).
+- **Workflow**: Claude puo' fermare un singolo agente in esecuzione lasciando girare gli altri (v2.1.333). Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/24 § 24.6](./docs/24-workflows.md#246-come-gira-un-workflow-runtime-limiti-costi).
+- **Hook `asyncRewake`** (v2.1.333): i wake in loop si fermano ora dopo 8 consecutivi (`CLAUDE_CODE_STOP_HOOK_BLOCK_CAP`). Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/07 § 7.9](./docs/07-hooks.md#79-disabilitazione-e-safety).
 
 ---
 

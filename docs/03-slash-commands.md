@@ -119,6 +119,7 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 <sub>Aggiornato 2026-08-06 via daily what's new. Fonte: [GitHub Releases v2.1.222](https://github.com/anthropics/claude-code/releases/tag/v2.1.222) · [v2.1.223](https://github.com/anthropics/claude-code/releases/tag/v2.1.223).</sub>
 <sub>Aggiornato 2026-11-07 via daily what's new. Fonte: [GitHub Releases v2.1.319](https://github.com/anthropics/claude-code/releases/tag/v2.1.319).</sub>
 <sub>Aggiornato 2026-11-27 via daily what's new. Fonte: [GitHub Releases v2.1.328](https://github.com/anthropics/claude-code/releases/tag/v2.1.328) · [v2.1.329](https://github.com/anthropics/claude-code/releases/tag/v2.1.329). `/code-review`/`/simplify` split e riga `/tasks` aggiornata su scheduled task/loop wakeup/fork.</sub>
+<sub>Aggiornato 2026-12-07 via daily what's new. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) · [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Da v2.1.333, `/code-review` legge `REVIEW.md` dalla default branch per istruzioni di review custom. Da v2.1.335, tab completion per `/model`, `/effort`, `/mcp`, `/advisor`, `/tui`, `/color`, e nuovo comando `/claude-api harness-audit` per trovare codice harness scritto per modelli vecchi. Vedi anche README "What's new today" del giorno.</sub>
 
 ---
 

@@ -344,6 +344,8 @@ La scelta tra **subscription OAuth** (Claude Pro/Max/Team/Enterprise) e **API ke
 - **Claude Code role**: solo Claude Code API key
 - **Developer role**: any API key
 
+> **2026-12-07 (auto-update)**: da v2.1.336, hook e status line si ereditano ora anche dalle org gestite via Enterprise Admin Console, con base URL custom per Bedrock/Mantle/Agent Platform (GCP) e Foundry. Da v2.1.334, `claude gateway --config <file> --check config` valida la config del gateway senza avviarlo. Fonte: [GitHub Releases v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) · [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 18.7 Variabili d'ambiente principali
