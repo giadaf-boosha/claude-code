@@ -17,6 +17,8 @@ Skills = Markdown con YAML frontmatter che estendono Claude. Compatibile con [Ag
 
 > Fonte: [`/en/skills`](https://code.claude.com/docs/en/skills).
 
+> **2026-12-08 (auto-update)**: da v2.1.337 una skill in esecuzione in Desktop, cloud o Remote Control (non su provider terzi) puo' girare con "Run in background" invece di bloccare la conversazione; `background: false` nel frontmatter la mantiene inline. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 9.0b Governance: Agent Skills donato alla Agentic AI Foundation (ott 2026)

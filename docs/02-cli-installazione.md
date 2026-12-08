@@ -15,6 +15,8 @@ Reference completa CLI di Claude Code aggiornata a v2.1.119.
 
 **Per il deep-dive**: [00 — Harness overview](./00-harness-overview.md) per capire perche' una CLI e' una scelta architetturale, non solo un'interfaccia.
 
+> **2026-12-08 (auto-update)**: da v2.1.339 i binari per ogni piattaforma sono compilati ahead-of-time (ignorano `BUN_INSPECT` e la maggior parte dei flag `BUN_OPTIONS`; su Linux/macOS serve uno stack limit di almeno 540 KB). Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 2.1 Installazione
