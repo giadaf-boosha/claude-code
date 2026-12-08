@@ -142,6 +142,22 @@ Insieme arriva anche l'hook `PreSkillShellCommand`, che puo' rifiutare un comand
 
 ---
 
+## 9.2d Skill in background (da v2.1.337)
+
+Da v2.1.337 (4 dic 2026) una skill invocata puo' girare come **"Run in background"** su Desktop, cloud e sessioni Remote Control: il thread principale resta libero mentre la skill lavora, stesso pattern dei comandi shell background e del Monitor tool (vedi [14.2](./14-loop-monitor.md#142-monitor-tool-da-v2198)). E' il comportamento di default per le skill che lo supportano — per tenere invece una skill agganciata alla conversazione (es. una skill che deve interagire col turno corrente), imposta nel frontmatter:
+
+```yaml
+---
+background: false
+---
+```
+
+Utile per skill lunghe (generazione report, batch su molti file, eval) dove non serve bloccare l'utente in attesa del risultato.
+
+<sub>Aggiornato 2026-12-08 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche [docs/14-loop-monitor.md](./14-loop-monitor.md) e [docs/19-changelog.md](./19-changelog.md).</sub>
+
+---
+
 ## 9.3 Frontmatter completo
 
 ```yaml
