@@ -18,6 +18,8 @@ Lanciati il **28 maggio 2026** con Opus 4.8, in **research preview**. Richiedono
 
 > Fonti: [`/en/workflows`](https://code.claude.com/docs/en/workflows), [blog Anthropic — Introducing dynamic workflows](https://claude.com/blog/introducing-dynamic-workflows-in-claude-code), [changelog v2.1.154](https://code.claude.com/docs/en/changelog).
 
+> **2026-12-08 (auto-update)**: da v2.1.333, Claude puo' fermare un singolo agente di un workflow in corso lasciando gli altri attivi, invece di dover fermare l'intero workflow. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 24.1 Quando usare un workflow (vs subagent vs skill)

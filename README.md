@@ -8,11 +8,20 @@
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-08)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+> _Nota: la routine non e' girata tra il 29 novembre e il 7 dicembre 2026 (gap operativo). Questo aggiornamento copre retroattivamente, solo sulle fonti GitHub Releases/changelog ufficiale, l'intera finestra v2.1.333→v2.1.339._
+
+- **CLI v2.1.339** (ultima, 7 dic): aggiunge Haiku 5.5 a `/model` su Bedrock, Vertex e Foundry, un avviso prima che una conversazione continui su un altro account/organizzazione, Remote Control/`/background`/`/fork` in Code Mode, e compila i binari ahead-of-time per ogni piattaforma; Remote Control chiede ora conferma prima di attivarsi di default. Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Vedi [docs/02](./docs/02-cli-installazione.md), [docs/13](./docs/13-routines-cloud.md), [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.337** (4 dic): introduce `/plugin install <git address>` per installare un plugin da un indirizzo git diretto e "Run in background" per eseguire una skill fuori conversazione su Desktop, cloud e Remote Control. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/11](./docs/11-plugins-marketplace.md), [docs/09](./docs/09-skills.md).
+- **CLI v2.1.336** (3 dic): porta hooks e status line dentro le impostazioni gestite dall'Enterprise Admin Console, piu' il supporto base URL per Bedrock, Mantle, Google Cloud Agent Platform e Microsoft Foundry nelle org gestite. Fonte: [GitHub Releases v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336). Vedi [docs/18](./docs/18-settings-auth.md).
+- **CLI v2.1.335** (3 dic): aggiunge `claude mcp add --web` per collegare un server MCP remoto come connettore claude.ai da terminale, il nuovo comando `/access` per i programmi di verifica dell'account, e tab completion su `/model`, `/effort`, `/mcp` e altri. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/10](./docs/10-mcp.md), [docs/03](./docs/03-slash-commands.md).
+- **CLI v2.1.334** (1 dic): aggiunge una search box a `/model` per liste oltre 25 modelli, una riga "Auto-compact window" in `/config`, e il supporto REVIEW.md anche nelle cartelle superiori per `/code-review`. Fonte: [GitHub Releases v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/03](./docs/03-slash-commands.md).
+- **CLI v2.1.333** (1 dic): `/code-review` segue ora un REVIEW.md sul branch default del repo, Claude puo' fermare un singolo agente di un workflow lasciando gli altri attivi, e `/plugin` guadagna un tab "Built-in" con i plugin integrati per gruppo. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/24](./docs/24-workflows.md), [docs/11](./docs/11-plugins-marketplace.md).
+
+> Nessun annuncio Anthropic blog dedicato a Claude Code nella finestra (gli ultimi post, 2-5 dic, riguardano crittografia post-quantum e capability pacing, non la CLI); il digest ufficiale `/en/whats-new` resta fermo alla Week 37 (7-11 set). Nessun post team rilevante trovato per il periodo (bcherny, catwu, noahzweben, trq212, claudeai, ClaudeDevs, alistaiir, ClaudeCodeLog): ricerche web senza risultati datati nella finestra.
 
 ---
 
