@@ -62,6 +62,8 @@ Modi: `acceptEdits`, `dontAsk`, `bypassPermissions` (in container/CI).
 
 > Fonte: [`/en/headless`](https://code.claude.com/docs/en/headless).
 
+> **2026-12-09 (auto-update)**: `claude -p`/Agent SDK escono ora con errore se l'auto mode non riesce a verificare un'azione, invece di procedere silenziosamente (v2.1.337, 4 dic; opt-out `CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1`). Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 16.2 Agent SDK

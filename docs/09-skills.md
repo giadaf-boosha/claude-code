@@ -139,6 +139,7 @@ E' un passo oltre il semplice `skill://` resource protocol del MCP Skills extens
 Insieme arriva anche l'hook `PreSkillShellCommand`, che puo' rifiutare un comando shell inline dichiarato dal frontmatter di una skill (locale o da MCP) prima che parta — vedi [docs/07-hooks.md](./07-hooks.md) per l'anatomia degli hook.
 
 <sub>Aggiornato 2026-11-27 via daily what's new. Fonte: [GitHub Releases v2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332). Vedi anche [docs/10-mcp.md](./10-mcp.md) e [docs/19-changelog.md](./19-changelog.md).</sub>
+<sub>Aggiornato 2026-12-09 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Le skill si possono eseguire "Run in background" su Desktop, cloud session e Remote Control. Vedi anche README "What's new today" del giorno.</sub>
 
 ---
 

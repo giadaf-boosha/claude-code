@@ -8,11 +8,21 @@
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-09)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+> Aggiornamento retroattivo: la routine non e' girata tra il 29 novembre e l'8 dicembre 2026 (gap operativo). Questa edizione copre la finestra 28 novembre - 9 dicembre 2026 su changelog ufficiale e GitHub Releases.
+
+- **CLI v2.1.340** (ultima versione, 8 dic): introduce `lockedEffortLevel` (lock amministrativo sull'effort level) e porta il computer use in background su macOS 15+. Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi [docs/04b-authority-model.md § Layer 4](./docs/04b-authority-model.md#04b2-4-layer-di-authority-in-claude-code).
+- **`claude mcp add --web`** (v2.1.335, 3 dic): aggiunge un MCP remoto come connector claude.ai direttamente da riga di comando. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/10-mcp.md § 10.3](./docs/10-mcp.md#103-comandi).
+- **`/plugin install <git-address>`** (v2.1.337, 4 dic): installa un plugin da indirizzo git diretto da terminale. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/11-plugins-marketplace.md § 11.3](./docs/11-plugins-marketplace.md#113-comandi-plugin).
+- **Skill "Run in background"** (v2.1.337, 4 dic): le skill girano ora in background su Desktop, cloud session e Remote Control. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/09-skills.md](./docs/09-skills.md).
+- **Code Mode arriva su Remote Control** e si usa con `/background`/`/fork` (v2.1.339, 7 dic). Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Vedi [docs/04-modalita-permessi.md § 4.3b](./docs/04-modalita-permessi.md#code-mode).
+- **Haiku 5.5 disponibile su Bedrock/Vertex/Foundry** via `/model` (v2.1.339, 7 dic). Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Vedi [docs/05-fast-mode-1m-context.md § 5.12](./docs/05-fast-mode-1m-context.md#512-claude-haiku-55-da-v21293).
+- **Auto-compact scende a default ~400K token** sui modelli con context 1M (v2.1.334, 1 dic). Fonte: [GitHub Releases v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/05-fast-mode-1m-context.md § 5.2](./docs/05-fast-mode-1m-context.md#52-1m-context-window-ga).
+- **Sicurezza**: `claude -p`/Agent SDK escono ora con errore se l'auto mode non riesce a verificare un'azione, invece di procedere silenziosamente (v2.1.337, 4 dic). Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/16-headless-agent-sdk.md](./docs/16-headless-agent-sdk.md).
+- **`/code-review` supporta `REVIEW.md` per cartella** (v2.1.333-334, 30 nov/1 dic). Fonte: [GitHub Releases v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/03-slash-commands.md § 3.1](./docs/03-slash-commands.md#31-tabella-completa).
 
 ---
 

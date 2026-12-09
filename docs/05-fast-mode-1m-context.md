@@ -104,6 +104,8 @@ Da v2.1.106: token counts ≥1M mostrati come "1.5m" invece che "1500000".
 
 > Fonte: [`/en/build-with-claude/context-windows`](https://platform.claude.com/docs/en/build-with-claude/context-windows).
 
+> **2026-12-09 (auto-update)**: la soglia di auto-compact default scende a circa 400K token sui modelli con context 1M (v2.1.334, 1 dic). Fonte: [GitHub Releases v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 5.3 Opus 4.7 + effort `xhigh`
@@ -377,6 +379,7 @@ v2.1.293 (7 ottobre 2026). `claude-haiku-5-5` diventa il **nuovo modello Haiku d
 Haiku 4.5 resta selezionabile via `/model claude-haiku-4-5`. Haiku 5.5 e' indicato per i sub-agent Claude Code su task ristretti (es. `Explore`, riassunti di contesto) dove Opus 5.5/Sonnet 5.5 sarebbero sovradimensionati — vedi [8](./08-subagents.md) per la configurazione del modello dei sub-agent.
 
 <sub>Aggiornato 2026-10-08 via daily what's new. Fonte: [Anthropic](https://www.anthropic.com/claude-haiku-5-5) · [GitHub Releases v2.1.293](https://github.com/anthropics/claude-code/releases/tag/v2.1.293).</sub>
+<sub>Aggiornato 2026-12-09 via daily what's new. Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Haiku 5.5 arriva in `/model` anche su Bedrock, Vertex AI e Foundry. Vedi anche README "What's new today" del giorno.</sub>
 
 ---
 

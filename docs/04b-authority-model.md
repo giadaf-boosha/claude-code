@@ -135,6 +135,8 @@ flowchart TD
 
 **Vedi**: [18 — Settings & auth](./18-settings-auth.md) sez. 18.1.
 
+> **2026-12-09 (auto-update)**: nuovo managed setting `lockedEffortLevel`, che blocca l'effort level selezionabile dagli utenti dell'organizzazione (v2.1.340, 8 dic). Fonte: [GitHub Releases v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 04b.3 Decision tree: come scegliere il layer giusto
