@@ -23,6 +23,8 @@ Lanciate **14 aprile 2026** in research preview. Eseguono su infrastruttura Anth
 
 <sub>Aggiornato 2026-11-27 via daily what's new. Fonte: [GitHub Releases v2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332).</sub>
 
+> **2026-12-08 (auto-update)**: da v2.1.339, Remote Control chiede conferma in terminale prima di attivarsi di default (gli admin possono forzarlo via MDM/`managed-settings.json` con `remoteControlAtStartup`); aggiunti anche `/background` e `/fork` dentro Code Mode. Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 13.1 Cosa cambia rispetto a `/loop` e Desktop scheduled

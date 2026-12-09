@@ -9,6 +9,27 @@ Il README master mostra **solo l'aggiornamento del giorno corrente**. Quando ne 
 
 **Politica di retention**: ultimi 30 giorni. Le entry piu' vecchie sono cancellate (per evitare crescita illimitata del file). La storia completa resta comunque tracciabile via `git log README.md`.
 
+## 2026-11-28
+
+> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+
+---
+
+## 2026-12-08
+
+> _Nota: la routine non e' girata tra il 29 novembre e il 7 dicembre 2026 (gap operativo). Questo aggiornamento copre retroattivamente, solo sulle fonti GitHub Releases/changelog ufficiale, l'intera finestra v2.1.333→v2.1.339._
+
+- **CLI v2.1.339** (ultima, 7 dic): aggiunge Haiku 5.5 a `/model` su Bedrock, Vertex e Foundry, un avviso prima che una conversazione continui su un altro account/organizzazione, Remote Control/`/background`/`/fork` in Code Mode, e compila i binari ahead-of-time per ogni piattaforma; Remote Control chiede ora conferma prima di attivarsi di default. Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Vedi [docs/02](./02-cli-installazione.md), [docs/13](./13-routines-cloud.md), [docs/19](./19-changelog.md).
+- **CLI v2.1.337** (4 dic): introduce `/plugin install <git address>` per installare un plugin da un indirizzo git diretto e "Run in background" per eseguire una skill fuori conversazione su Desktop, cloud e Remote Control. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/11](./11-plugins-marketplace.md), [docs/09](./09-skills.md).
+- **CLI v2.1.336** (3 dic): porta hooks e status line dentro le impostazioni gestite dall'Enterprise Admin Console, piu' il supporto base URL per Bedrock, Mantle, Google Cloud Agent Platform e Microsoft Foundry nelle org gestite. Fonte: [GitHub Releases v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336). Vedi [docs/18](./18-settings-auth.md).
+- **CLI v2.1.335** (3 dic): aggiunge `claude mcp add --web` per collegare un server MCP remoto come connettore claude.ai da terminale, il nuovo comando `/access` per i programmi di verifica dell'account, e tab completion su `/model`, `/effort`, `/mcp` e altri. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/10](./10-mcp.md), [docs/03](./03-slash-commands.md).
+- **CLI v2.1.334** (1 dic): aggiunge una search box a `/model` per liste oltre 25 modelli, una riga "Auto-compact window" in `/config`, e il supporto REVIEW.md anche nelle cartelle superiori per `/code-review`. Fonte: [GitHub Releases v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/03](./03-slash-commands.md).
+- **CLI v2.1.333** (1 dic): `/code-review` segue ora un REVIEW.md sul branch default del repo, Claude puo' fermare un singolo agente di un workflow lasciando gli altri attivi, e `/plugin` guadagna un tab "Built-in" con i plugin integrati per gruppo. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/24](./24-workflows.md), [docs/11](./11-plugins-marketplace.md).
+
+> Nessun annuncio Anthropic blog dedicato a Claude Code nella finestra (gli ultimi post, 2-5 dic, riguardano crittografia post-quantum e capability pacing, non la CLI); il digest ufficiale `/en/whats-new` resta fermo alla Week 37 (7-11 set). Nessun post team rilevante trovato per il periodo (bcherny, catwu, noahzweben, trq212, claudeai, ClaudeDevs, alistaiir, ClaudeCodeLog): ricerche web senza risultati datati nella finestra.
+
+---
+
 ## 2026-11-27
 
 > Aggiornamento con 4 voci editoriali (retroattivo: la routine non e' girata tra il 13 e il 26 novembre 2026, copre la finestra 12-25 novembre su changelog ufficiale e GitHub Releases).
@@ -239,22 +260,6 @@ L'unica release nella finestra (v2.1.289, 3 ott) resta sotto la soglia editorial
 > Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
 
 L'unica release nella finestra (v2.1.288, 2 ott) resta sotto la soglia editoriale: `$.ui.selection()` per i mod (legge il testo selezionato in fullscreen e la riga di trascrizione associata), `gh api` integrato nelle sessioni cloud senza GitHub CLI, Ctrl+F in Agent View per cercare sessioni per nome, flag `--max-findings <n>|all` per `/code-review`, recovery della bozza con Up dopo Ctrl+C, prompt di ri-autenticazione OAuth quando un server MCP richiede scope aggiuntivo a meta' tool call, oltre una dozzina di fix su resume/compacting, session titles/hook su Mantle o dietro gateway e chiamate MCP duplicate su risultati oltre 16 MB. Nessun annuncio Anthropic blog dedicato su Claude Code nelle ultime 24 ore (l'unico post del 2 ott, sull'investimento da $100M per formare 10.000 ingegneri, non riguarda Claude Code); nessun nuovo slash command, tool primitivo o post team rilevante nelle ultime 24-48 ore. Digest settimanale ufficiale ancora fermo alla Week 37 (7-11 set).
-
----
-
-## 2026-10-02
-
-- **Claude Mods**: i plugin possono ora modificare il comportamento profondo di Claude Code con un *hooks module* JS/TypeScript — riscrivere prompt, disegnare pannelli/comandi in UI, sostituire feature built-in — un layer programmabile oltre gli hook JSON dichiarativi (che restano allow/deny/block). Bundlato il primo mod ufficiale **"You should know"**, side-agent opt-in che osserva la sessione e segnala cose che utente o Claude potrebbero perdere (`/plugin enable cc-plugin-you-should-know@builtin`). Fonte: [GitHub Releases v2.1.287](https://github.com/anthropics/claude-code/releases/tag/v2.1.287) · [code.claude.com/docs/en/plugins/mods/create](https://code.claude.com/docs/en/plugins/mods/create) · [@bcherny](https://x.com/bcherny/status/2105756563302723721) · [@ClaudeDevs](https://x.com/ClaudeDevs/status/2105721434807083061). Doc: [docs/11-plugins-marketplace.md](./11-plugins-marketplace.md), [docs/07-hooks.md](./07-hooks.md), [docs/19-changelog.md](./19-changelog.md).
-
-Il resto della release v2.1.287 (filtro `n:<text>` in Agent View, URL prompt da server MCP sul protocollo 2025-11-25, oltre una dozzina di fix su Remote Control, fast mode remoto, notifiche hook e controlli modello Bedrock/Vertex) resta sotto la soglia editoriale. Nessun annuncio Anthropic blog dedicato su Claude Code nelle ultime 24 ore; digest settimanale ufficiale ancora fermo alla Week 37 (7-11 set).
-
----
-
-## 2026-10-01
-
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
-
-L'unica release nella finestra (v2.1.286, 30 set) resta sotto la soglia editoriale: contatore "2 di 5" per i permission prompt in coda, supporto mouse per le righe "N more" delle liste in fullscreen, migliorata la commit guidance per eseguire una skill `verify` prima di committare, bookmark e question tracking per Claude Code in VS Code, oltre un centinaio di fix su resume/continue, errori API 400, sessioni cloud, spend meter, login macOS e Remote Control. Nessun annuncio Anthropic blog dedicato su Claude Code, nessun nuovo slash command o tool primitivo, nessun post team rilevante nelle ultime 24-48 ore. Digest settimanale ufficiale ancora fermo alla Week 37 (7-11 set).
 
 ---
 
