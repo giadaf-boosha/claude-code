@@ -79,6 +79,7 @@ claude mcp logout <name>         # rimuove credenziali salvate per il server
 `claude mcp login/logout` (introdotti in v2.1.186) semplificano i workflow CI/CD e SSH dove aprire il browser per il flusso OAuth non e' praticabile. Equivalenti funzionali del flusso "Authorize" nel menu `/mcp`, ma invocabili da script o prima ancora di aprire una sessione.
 
 <sub>Aggiornato 2026-06-23 via daily what's new. Fonte: [GitHub Releases v2.1.186](https://github.com/anthropics/claude-code/releases/tag/v2.1.186).</sub>
+<sub>Aggiornato 2026-12-09 via daily what's new. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). `claude mcp add --web` aggiunge un MCP remoto come connector claude.ai direttamente da CLI. Vedi anche README "What's new today" del giorno.</sub>
 
 ---
 

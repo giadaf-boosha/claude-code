@@ -246,6 +246,7 @@ await edit(files.trim().split("\n")[0], "maxAttempts: 3", "maxAttempts: 5");
 **Limitazioni principali**: niente Remote Control, Claude in Chrome, computer use; niente fork in background né spostamento su Desktop; il codice si ferma dopo 10 minuti a meno che non girhi in background (fino a 2 ore, solo in auto/`bypassPermissions`); per usarlo in un subagent aggiungi `REPL` alla sua `tools` list.
 
 <sub>Aggiornato 2026-11-27 via daily what's new. Fonte: [code.claude.com/docs/en/code-mode](https://code.claude.com/docs/en/code-mode) · [GitHub Releases v2.1.323](https://github.com/anthropics/claude-code/releases/tag/v2.1.323) · [v2.1.331](https://github.com/anthropics/claude-code/releases/tag/v2.1.331). Vedi anche [docs/07-hooks.md](./07-hooks.md) per l'hook `PreToolUse`/`PostToolUse` su `REPL` e [docs/19-changelog.md](./19-changelog.md).</sub>
+<sub>Aggiornato 2026-12-09 via daily what's new. Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Code Mode arriva su Remote Control e si usa con `/background`/`/fork`. Vedi anche README "What's new today" del giorno.</sub>
 
 ---
 
