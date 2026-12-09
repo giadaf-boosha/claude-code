@@ -17,6 +17,8 @@ I plugin sono pacchetti che bundlano Skills, Subagents, Hooks, MCP server, LSP s
 
 > Fonti: [`/en/plugins`](https://code.claude.com/docs/en/plugins), [`/en/discover-plugins`](https://code.claude.com/docs/en/discover-plugins), [`/en/plugin-marketplaces`](https://code.claude.com/docs/en/plugin-marketplaces).
 
+> **2026-12-08 (auto-update)**: da v2.1.337, `/plugin install <git address>` installa un plugin direttamente da un indirizzo `git@`, `https://` o `owner/repo`. Da v2.1.333, `/plugin` ha un tab "Built-in" coi plugin integrati raggruppati. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) · [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 11.1 Struttura di un plugin

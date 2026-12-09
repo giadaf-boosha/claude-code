@@ -1,18 +1,20 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **28 novembre 2026, 07:00 CET**.
-> Versione CLI di riferimento: **v2.1.332** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
+> Ultimo aggiornamento: **9 dicembre 2026, 07:00 CET**.
+> Versione CLI di riferimento: **v2.1.340** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-09)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
 > Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+
+L'unica release nella finestra (v2.1.340, 8 dic) resta sotto la soglia editoriale: `lockedEffortLevel` per bloccare l'effort level a livello organizzativo nelle impostazioni gestite, sign-in Google in `/login` per le org su Vertex AI gestite dall'Enterprise Admin Console, accept edits mode che chiede conferma prima di ogni `mv`, auto mode che blocca azioni browser/simulator da server MCP quando il safety check le segnala, e computer use in background su macOS 15+ — oltre a fix su crash in container Intel su Mac Apple Silicon, messaggi mancanti nel resume dopo un kill e hang quando git non risponde. Fonte: [GitHub Releases v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340). Nessun annuncio Anthropic blog dedicato su Claude Code nella finestra; nessun post team rilevante trovato (bcherny, catwu, noahzweben, trq212, claudeai, ClaudeDevs, alistaiir, ClaudeCodeLog): ricerche web senza risultati datati nella finestra.
 
 ---
 

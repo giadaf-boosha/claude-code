@@ -15,6 +15,8 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 
 **Per il deep-dive**: [09 — Skills](./09-skills.md) per come scrivere i tuoi.
 
+> **2026-12-08 (auto-update)**: `/code-review` segue ora un REVIEW.md sul branch default del repo (v2.1.333) e anche nelle cartelle superiori per le review locali (v2.1.334). `/model` ha una search box per liste oltre 25 modelli e tab completion arriva anche su `/effort`, `/mcp`, `/advisor`, `/tui`, `/color` (v2.1.334-335). Nuovo comando `/access` per i programmi di verifica account (v2.1.335). Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) · [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) · [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 3.1 Tabella completa
