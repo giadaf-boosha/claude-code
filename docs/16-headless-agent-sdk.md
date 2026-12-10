@@ -15,6 +15,8 @@ Per usare Claude Code in **CI/CD**, **batch**, o come **libreria** in app Python
 
 **Per il deep-dive**: [00 — Harness overview](./00-harness-overview.md) per quando usare CC vs SDK leggero.
 
+> **2026-12-10 (auto-update)**: da v2.1.341, `claude -p` si ferma prima di continuare silenziosamente la sessione di un altro account/API key — serve `--allow-account-switch` o un override env. Fonte: [GitHub Releases v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 16.1 CLI Headless (`-p`)

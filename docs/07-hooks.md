@@ -19,6 +19,8 @@ Gli hook permettono di intercettare deterministicamente il lifecycle di Claude C
 
 > 🆕 Da v2.1.287, i plugin possono aggiungere anche **hook a funzione** (JS/TypeScript, con UI e stato) oltre agli hook JSON qui descritti — vedi [11.1b — Claude Mods](./11-plugins-marketplace.md#111b-claude-mods-plugin-con-hook-a-funzione-da-v21287).
 
+> **2026-12-10 (auto-update)**: v2.1.335 aggiunge il nuovo hook event `Interrupt`. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 7.1 Eventi supportati (30+)
