@@ -1,18 +1,29 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **28 novembre 2026, 07:00 CET**.
-> Versione CLI di riferimento: **v2.1.332** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
+> Ultimo aggiornamento: **10 dicembre 2026, 07:00 CET**.
+> Versione CLI di riferimento: **v2.1.341** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API; ora disponibile anche su Bedrock/Vertex/Foundry da v2.1.339).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-10)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+> **Nota**: la routine non e' girata tra il 29 novembre e il 9 dicembre 2026 (gap operativo). Questo aggiornamento copre retroattivamente la finestra 30 novembre - 9 dicembre su changelog ufficiale, GitHub Releases e blog Anthropic (x.com irraggiungibile dalla rete della sessione per gli 8 account team: nessun post verificabile con data/URL nella finestra).
+
+- **CLI v2.1.333** introduce una nuova generazione di API per Mods/plugin (`$.fs`, `$.http`, `$.model`, `$.session`, streaming dei risultati tool) e porta il supporto REVIEW.md a `/code-review`. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Vedi [docs/11-plugins-marketplace.md](./docs/11-plugins-marketplace.md), [docs/03-slash-commands.md](./docs/03-slash-commands.md).
+- **CLI v2.1.335** aggiunge il comando `/access`, `claude mcp add --web` (collega un server MCP remoto come connettore claude.ai da terminale) e il nuovo hook event `Interrupt`. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/10-mcp.md](./docs/10-mcp.md), [docs/07-hooks.md](./docs/07-hooks.md).
+- **CLI v2.1.337** porta `/plugin install <indirizzo git>`, installa un plugin incollando direttamente l'indirizzo del repo. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/11-plugins-marketplace.md](./docs/11-plugins-marketplace.md).
+- **CLI v2.1.339** porta **Haiku 5.5** su Bedrock/Vertex/Foundry, introduce un dialog di avviso quando una conversazione continua sotto un account diverso e segnala che il safety check integrato di auto mode verra' ritirato per le connessioni dirette/gateway. Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Vedi [docs/05-fast-mode-1m-context.md](./docs/05-fast-mode-1m-context.md), [docs/18-settings-auth.md](./docs/18-settings-auth.md).
+- **CLI v2.1.341** (ultima, 9 dic): i comandi sandboxed smettono di leggere di default le credenziali salvate (SSH, cloud) — vanno abilitate esplicitamente — e `claude -p` si ferma prima di continuare silenziosamente la sessione di un altro account/API key. Fonte: [GitHub Releases v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341). Vedi [docs/04-modalita-permessi.md](./docs/04-modalita-permessi.md), [docs/16-headless-agent-sdk.md](./docs/16-headless-agent-sdk.md).
+- **CLI v2.1.340**: nuovo setting `lockedEffortLevel` per bloccare l'effort level a livello organizzazione; in accept-edits mode `mv` richiede ora sempre conferma. Fonte: [GitHub Releases v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340). Vedi [docs/18-settings-auth.md](./docs/18-settings-auth.md).
+- **CLI v2.1.334**: search box in `/model` per liste lunghe, nuova riga auto-compact in `/config`, REVIEW.md valido anche nelle sottocartelle per `/code-review`. Fonte: [GitHub Releases v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334). Vedi [docs/03-slash-commands.md](./docs/03-slash-commands.md).
+- **Claude Tag diventa generalmente disponibile in Slack**: l'agente condiviso per canale, finora in beta, esce dalla beta. Fonte: [blog Anthropic](https://claude.com/resources/articles/claude-tag-generally-available-in-slack). Vedi [docs/12-agent-teams.md § 12.17](./docs/12-agent-teams.md#1217-claude-tag-claude-code-reso-multiplayer-in-slack-beta-25-giu-2026).
+- **"Unhobbling agent harnesses"**: post tecnico del team Anthropic su come evolvere l'agent harness di Claude Code oltre i limiti attuali. Fonte: [blog Anthropic](https://claude.dev/blog/unhobbling-agent-harnesses/). Vedi [docs/00-harness-overview.md](./docs/00-harness-overview.md).
+- **"Le nostre PR raddoppiano ogni 45 giorni"**: case study interno su come `/code-review` ha tenuto il passo con la crescita del volume di PR ad Anthropic. Fonte: [blog Anthropic](https://claude.dev/blog/our-prs-doubled-every-45-days/). Vedi [docs/03-slash-commands.md](./docs/03-slash-commands.md).
 
 ---
 

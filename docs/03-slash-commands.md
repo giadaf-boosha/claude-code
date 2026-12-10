@@ -15,6 +15,8 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 
 **Per il deep-dive**: [09 — Skills](./09-skills.md) per come scrivere i tuoi.
 
+> **2026-12-10 (auto-update)**: `/code-review` supporta ora un file REVIEW.md (root da v2.1.333, anche sottocartelle da v2.1.334) e un nuovo comando `/access` arriva con v2.1.335. Il blog Anthropic "Our PRs doubled every 45 days" racconta come `/code-review` ha tenuto il passo con la crescita interna delle PR. Fonte: [GitHub Releases v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) · [blog Anthropic](https://claude.dev/blog/our-prs-doubled-every-45-days/). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 3.1 Tabella completa

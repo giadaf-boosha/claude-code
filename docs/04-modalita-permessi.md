@@ -15,6 +15,8 @@ Claude Code ha 6 permission modes, una sandbox OS-level e un sistema di checkpoi
 
 **Per il deep-dive**: [04b — Authority model](./04b-authority-model.md) per il framework completo.
 
+> **2026-12-10 (auto-update)**: v2.1.341 fa un cambio di sicurezza by-default: i comandi sandboxed non leggono piu' le credenziali salvate (SSH, cloud, altri login) a meno di abilitarlo esplicitamente via `sandbox.filesystem.allowRead` o `sandbox.credentials.preset: "none"`. v2.1.340 estende la conferma obbligatoria in accept-edits mode anche a `mv`. v2.1.339 avvisa che il safety check integrato di auto mode verra' ritirato per le connessioni dirette/gateway. Fonte: [GitHub Releases v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) · [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) · [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 4.1 Permission modes

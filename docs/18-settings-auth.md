@@ -15,6 +15,8 @@ Gerarchia settings, sintassi permessi, autenticazione (claude.ai, API key, Bedro
 
 **Per il deep-dive**: [04b — Authority model](./04b-authority-model.md) per i 4 layer di Authority.
 
+> **2026-12-10 (auto-update)**: v2.1.339 aggiunge un dialog di avviso quando una conversazione continua sotto un account/org diverso (`CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG` per disattivarlo); v2.1.340 aggiunge il managed setting `lockedEffortLevel` per bloccare l'effort level a livello organizzazione. Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) · [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 18.1 Settings precedence (top to bottom)

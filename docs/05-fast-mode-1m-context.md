@@ -15,6 +15,8 @@ Feature legate ai modelli: il **fast mode** (Opus 5 e Opus 4.8 di default, da v2
 
 **Per il deep-dive**: [00b — Context engineering](./00b-context-engineering.md) per come 1M context si combina con tecniche context.
 
+> **2026-12-10 (auto-update)**: **Haiku 5.5** diventa selezionabile da `/model` anche su Bedrock, Vertex AI e Foundry (prima solo su API/claude.ai), da v2.1.339. Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 5.1 Fast mode (Opus 4.8 di default, da v2.1.154)

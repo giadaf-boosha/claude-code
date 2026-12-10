@@ -234,6 +234,8 @@ Claude genera il link privato. La pagina rimane sincronizzata con l'avanzamento 
 
 **Claude Tag** e' l'evoluzione di Claude Code verso il lavoro di squadra: si integra in Slack come team member condiviso, disponibile in tutti i canali a cui gli si concede accesso.
 
+> **2026-12-10 (auto-update)**: Claude Tag esce dalla beta e diventa **generalmente disponibile in Slack**. Fonte: [blog Anthropic](https://claude.com/resources/articles/claude-tag-generally-available-in-slack). Vedi anche README "What's new today" del giorno.
+
 ### Modello di funzionamento
 
 Invece di istanze private per ogni sviluppatore, Claude Tag e' **un singolo agente condiviso per canale**: quando qualcuno tagga `@Claude`, l'interazione e' visibile a tutto il team, chiunque puo' continuare il thread e il contesto si accumula attraverso le conversazioni.

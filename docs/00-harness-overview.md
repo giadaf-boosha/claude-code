@@ -25,6 +25,8 @@ Sei giorni dopo, **OpenAI ha rivelato che 1M di righe di codice del progetto Cod
 
 Questo capitolo definisce che cos'e' un harness, perche' e' importante e come Claude Code e' un'incarnazione concreta di questo paradigma.
 
+> **2026-12-10 (auto-update)**: il blog Anthropic pubblica "Unhobbling agent harnesses", post tecnico del team su come evolvere l'agent harness di Claude Code oltre i limiti attuali. Fonte: [blog Anthropic](https://claude.dev/blog/unhobbling-agent-harnesses/). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 0.2 Definizione
