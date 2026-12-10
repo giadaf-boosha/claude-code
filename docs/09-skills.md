@@ -142,6 +142,18 @@ Insieme arriva anche l'hook `PreSkillShellCommand`, che puo' rifiutare un comand
 
 ---
 
+## 9.2d Skill in background (da v2.1.337)
+
+Una skill in esecuzione mostra ora l'opzione **"Run in background"** su Desktop, cloud session e Remote Control (non ancora sui provider terzi) — il lavoro continua senza bloccare il resto della conversazione, lo stesso pattern gia' visto per i comandi shell e per i task MCP ([10.3b](./10-mcp.md#103b-task-mcp-in-background-da-v21319)). Per tenere una skill specifica sempre nel flusso della conversazione (es. perche' richiede conferme interattive), basta impostare nel frontmatter:
+
+```yaml
+background: false
+```
+
+<sub>Aggiornato 2026-12-10 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337).</sub>
+
+---
+
 ## 9.3 Frontmatter completo
 
 ```yaml

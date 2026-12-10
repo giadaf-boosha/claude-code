@@ -243,9 +243,9 @@ const files = await $`rg -l "function retryPolicy" src`.text();
 await edit(files.trim().split("\n")[0], "maxAttempts: 3", "maxAttempts: 5");
 ```
 
-**Limitazioni principali**: niente Remote Control, Claude in Chrome, computer use; niente fork in background né spostamento su Desktop; il codice si ferma dopo 10 minuti a meno che non girhi in background (fino a 2 ore, solo in auto/`bypassPermissions`); per usarlo in un subagent aggiungi `REPL` alla sua `tools` list.
+**Limitazioni principali**: niente Claude in Chrome, computer use; il codice si ferma dopo 10 minuti a meno che non giri in background (fino a 2 ore, solo in auto/`bypassPermissions`); per usarlo in un subagent aggiungi `REPL` alla sua `tools` list. Da v2.1.339 Code Mode ha perso una delle limitazioni di lancio: **Remote Control**, `/background` e `/fork` sono ora supportati, quindi una sessione in Code Mode si puo' seguire dal telefono, spostare in background o biforcare come qualsiasi altra sessione terminale.
 
-<sub>Aggiornato 2026-11-27 via daily what's new. Fonte: [code.claude.com/docs/en/code-mode](https://code.claude.com/docs/en/code-mode) · [GitHub Releases v2.1.323](https://github.com/anthropics/claude-code/releases/tag/v2.1.323) · [v2.1.331](https://github.com/anthropics/claude-code/releases/tag/v2.1.331). Vedi anche [docs/07-hooks.md](./07-hooks.md) per l'hook `PreToolUse`/`PostToolUse` su `REPL` e [docs/19-changelog.md](./19-changelog.md).</sub>
+<sub>Aggiornato 2026-12-10 via daily what's new. Fonte: [code.claude.com/docs/en/code-mode](https://code.claude.com/docs/en/code-mode) · [GitHub Releases v2.1.323](https://github.com/anthropics/claude-code/releases/tag/v2.1.323) · [v2.1.331](https://github.com/anthropics/claude-code/releases/tag/v2.1.331) · [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Vedi anche [docs/07-hooks.md](./07-hooks.md) per l'hook `PreToolUse`/`PostToolUse` su `REPL` e [docs/19-changelog.md](./19-changelog.md).</sub>
 
 ---
 
