@@ -19,6 +19,8 @@ VS Code, JetBrains, Desktop, Web, Slack, Channels, Remote Control. Tutti i modi 
 
 ## 17.1 VS Code
 
+> **2026-12-11 (auto-update)**: da v2.1.345, Claude vede (dietro permesso) i comandi terminale recenti e i tab apribili nell'editor, per piu' contesto. Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi anche README "What's new today" del giorno.
+
 Estensione: `vscode:extension/anthropic.claude-code`. Requires VS Code 1.98.0+.
 
 ### Features GUI

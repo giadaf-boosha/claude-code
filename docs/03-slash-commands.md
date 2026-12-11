@@ -74,7 +74,7 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 | `/powerup` | built-in | Lessons interattive con demo animati |
 | `/privacy-settings` | built-in | Privacy (Pro/Max only) |
 | `/recap` | built-in | One-line summary on demand |
-| `/release-notes` | built-in | Changelog interattivo |
+| `/release-notes` (rinominato **`/changelog`** da v2.1.345, vecchio nome ancora valido) | built-in | Changelog interattivo |
 | `/reload-plugins` | built-in | Reload plugins live (no restart) |
 | `/reload-skills` | built-in | Ricarica le directory skill nella sessione corrente senza riavvio (da v2.1.152) |
 | `/remote-control` (alias `/rc`) | built-in | Espone sessione a [Remote Control](./17-ide-surface.md#remote-control) |
