@@ -8,11 +8,19 @@
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-11)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+- **CLI v2.1.345**: `/workflows` permette ora di riprendere (resume) un run fallito o interrotto premendo `p`, non solo di metterlo in pausa. Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi [docs/24 § Controllo progress view](./docs/24-workflows.md#controllo-della-progress-view-workflows) e [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.345**: il comando `/release-notes` viene rinominato `/changelog` (il vecchio nome resta valido come alias). Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi [docs/03](./docs/03-slash-commands.md) e [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.345**: **Claude Tag** su Slack passa da beta a **GA** sui piani Team/Enterprise. Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi [docs/12 § 12.17](./docs/12-agent-teams.md#1217-claude-tag--claude-code-reso-multiplayer-in-slack-beta-25-giu-2026) e [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.345**: nuovo downgrade automatico di modello (Fable 5.2→5.1, Opus 5.5→Opus 5) quando i safeguard segnalano un messaggio come cryptanalysis. Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.345**: i comandi shell `claude login`/`claude logout` sono deprecati a favore di `claude auth login`/`claude auth logout` (breaking per script che li invocano). Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi [docs/02 § 2.2](./docs/02-cli-installazione.md#22-comandi-cli-principali) e [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.345 (fix)**: su Node 18/20, `npm install` dell'eseguibile poteva installare una build di giugno (v2.1.197) invece dell'ultima, salvo pin esplicito di versione. Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi [docs/02 § 2.1](./docs/02-cli-installazione.md#21-installazione) e [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.345**: in VS Code, Claude vede ora (dietro permesso) i comandi terminale recenti e i tab apribili nell'editor, per piu' contesto. Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi [docs/17 § 17.1](./docs/17-ide-surface.md#171-vs-code) e [docs/19](./docs/19-changelog.md).
+
+> **Nota**: la routine non girava dal 28 novembre; questo aggiornamento copre solo le ultime 24h (v2.1.345, 10 dic 2026), senza backfill completo del gap — vedi [archive](./docs/whats-new-archive.md#2026-11-28).
 
 ---
 

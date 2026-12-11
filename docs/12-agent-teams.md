@@ -232,6 +232,8 @@ Claude genera il link privato. La pagina rimane sincronizzata con l'avanzamento 
 
 ## 12.17 Claude Tag — Claude Code reso multiplayer in Slack (beta, 25 giu 2026)
 
+> **2026-12-11 (auto-update)**: Claude Tag passa da beta a **GA** sui piani Team/Enterprise (v2.1.345). Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi anche README "What's new today" del giorno.
+
 **Claude Tag** e' l'evoluzione di Claude Code verso il lavoro di squadra: si integra in Slack come team member condiviso, disponibile in tutti i canali a cui gli si concede accesso.
 
 ### Modello di funzionamento

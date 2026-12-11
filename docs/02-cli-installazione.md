@@ -19,6 +19,8 @@ Reference completa CLI di Claude Code aggiornata a v2.1.119.
 
 ## 2.1 Installazione
 
+> **2026-12-11 (auto-update)**: fix v2.1.345 — su Node 18/20, `npm install` dell'eseguibile poteva installare una build di giugno (v2.1.197) invece dell'ultima, salvo pin esplicito di versione. Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi anche README "What's new today" del giorno.
+
 ```bash
 # macOS / Linux / WSL
 curl -fsSL https://claude.ai/install.sh | bash
@@ -52,6 +54,8 @@ Per disabilitare auto-update: `DISABLE_AUTOUPDATER=1`. Per forzare canale: `auto
 ---
 
 ## 2.2 Comandi CLI principali
+
+> **2026-12-11 (auto-update)**: da v2.1.345, `claude login`/`claude logout` sono deprecati a favore di `claude auth login`/`claude auth logout` (breaking per script che invocano la forma vecchia). Fonte: [changelog](https://code.claude.com/docs/en/changelog). Vedi anche README "What's new today" del giorno.
 
 | Comando | Descrizione |
 |---|---|
