@@ -1,18 +1,23 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **28 novembre 2026, 07:00 CET**.
-> Versione CLI di riferimento: **v2.1.332** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
+> Ultimo aggiornamento: **11 dicembre 2026, 07:00 CET**.
+> Versione CLI di riferimento: **v2.1.345** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-11)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+> Aggiornamento con 4 voci editoriali (retroattivo: la routine non e' girata tra il 29 novembre e il 10 dicembre 2026, copre la finestra v2.1.333-v2.1.345 su GitHub Releases e changelog ufficiale).
+
+- **`/claude-api harness-audit`**: nuovo sotto-comando della skill `/claude-api` che trova nel codice dell'harness pattern pensati per modelli piu' vecchi (loop limit, sub-agent, gestione del context, reminder iniettati, codice di session-start) e propone un fix come diff. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Doc: [docs/03-slash-commands.md](./docs/03-slash-commands.md), [docs/19-changelog.md](./docs/19-changelog.md).
+- **Esecuzione skill in background**: una skill lanciata in Desktop, cloud e Remote Control puo' ora girare in background invece di bloccare la conversazione; `background: false` nel frontmatter la mantiene inline. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Doc: [docs/09-skills.md](./docs/09-skills.md), [docs/19-changelog.md](./docs/19-changelog.md).
+- **Code Mode guadagna Remote Control, `/background` e `/fork`**: lo sperimentale Code Mode (gia' coperto il 27 novembre) perde tre delle limitazioni elencate allora e si avvicina al comportamento di una sessione normale. Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Doc: [docs/04-modalita-permessi.md](./docs/04-modalita-permessi.md), [docs/19-changelog.md](./docs/19-changelog.md).
+- **Hook `Interrupt`**: nuovo evento del lifecycle che scatta quando un turn viene interrotto e riporta se e' stato un utente, un'altra sessione o il sistema a farlo. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Doc: [docs/07-hooks.md](./docs/07-hooks.md), [docs/19-changelog.md](./docs/19-changelog.md).
 
 ---
 
@@ -100,7 +105,7 @@ E come reference:
 | # | Voce | 1-liner | Vai a |
 |---|---|---|---|
 | 06 | **Skills** (`SKILL.md`) | Workflow ricorrenti come `/comandi` | [docs/09](./docs/09-skills.md) |
-| 07 | **Hooks** | 28 eventi del lifecycle, 5 handler | [docs/07](./docs/07-hooks.md) |
+| 07 | **Hooks** | 29 eventi del lifecycle, 5 handler | [docs/07](./docs/07-hooks.md) |
 | 08 | **MCP** | Server, transport, channels, registry | [docs/10](./docs/10-mcp.md) |
 | 09 | **Plugins & Marketplace** | 101+ plugin ufficiali, LSP, integrazioni | [docs/11](./docs/11-plugins-marketplace.md) |
 | 10 | **Subagents** | Explore, Plan, custom, forking | [docs/08](./docs/08-subagents.md) |
@@ -206,7 +211,7 @@ E come reference:
 - [📘 06b — Memory architecture](./docs/06b-memory-architecture.md) — 5 layer di memory
 
 ### Estensibilita' {#estensibilita}
-7. [🔧 07 — Hooks](./docs/07-hooks.md) — 28 eventi, 5 handler
+7. [🔧 07 — Hooks](./docs/07-hooks.md) — 29 eventi, 5 handler
 8. [🔧 08 — Subagents](./docs/08-subagents.md) — Explore, Plan, custom
 9. [🔧 09 — Skills](./docs/09-skills.md) — SKILL.md, allowed-tools, paths
 10. [🔧 10 — MCP](./docs/10-mcp.md) — server, transport, channels

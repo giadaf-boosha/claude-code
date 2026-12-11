@@ -29,7 +29,7 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 | `/btw <question>` | built-in | Side question senza inquinare la conversation |
 | `/cd <path>` | built-in | Sposta la sessione in una nuova working directory senza rompere il prompt cache (da v2.1.169) |
 | `/chrome` | built-in | Configura Claude in Chrome |
-| `/claude-api [migrate\|managed-agents-onboard\|latency-optimize]` | **Skill** | Reference Claude API + tool migration; `latency-optimize` individua dove il codice che chiama la Claude API fa attendere l'utente e testa settaggi piu' rapidi contro il tuo eval (da v2.1.319) |
+| `/claude-api [migrate\|managed-agents-onboard\|latency-optimize\|harness-audit\|prompt-audit]` | **Skill** | Reference Claude API + tool migration; `latency-optimize` individua dove il codice che chiama la Claude API fa attendere l'utente e testa settaggi piu' rapidi contro il tuo eval (da v2.1.319); `harness-audit` trova pattern dell'harness scritti per modelli piu' vecchi (loop limit, sub-agent, gestione del context, reminder iniettati, codice di session-start) e propone un fix come diff (da v2.1.335); `prompt-audit` segnala regole "ask-first" troppo ampie, istruzioni di delega sistematica e frasi tipo "considera le risposte precedenti come definitive" (da v2.1.283, estesa in v2.1.335) |
 | `/clear` (alias `/reset`, `/new`) | built-in | Nuova conversation, pregresso resta in `/resume` |
 | `/color [color\|default]` | built-in | Colore prompt bar (sync claude.ai con Remote Control) |
 | `/compact [instructions]` | built-in | Comprime context |

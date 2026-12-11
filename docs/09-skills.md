@@ -142,6 +142,16 @@ Insieme arriva anche l'hook `PreSkillShellCommand`, che puo' rifiutare un comand
 
 ---
 
+## 9.2d Esecuzione in background (da v2.1.337)
+
+Da v2.1.337 (4 dic 2026) una skill lanciata in Desktop, cloud e Remote Control session (non su provider terze parti) puo' girare **in background** invece di bloccare la conversazione fino al termine — stesso principio dei [subagent in background](./08-subagents.md) e dei [workflow](./24-workflows.md): il turno resta libero mentre la skill lavora, il risultato atterra quando finisce.
+
+Per mantenere una skill inline (comportamento pre-v2.1.337), imposta `background: false` nel suo frontmatter — vedi [9.3](#93-frontmatter-completo).
+
+<sub>Aggiornato 2026-12-11 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche [docs/19-changelog.md](./19-changelog.md).</sub>
+
+---
+
 ## 9.3 Frontmatter completo
 
 ```yaml
@@ -162,6 +172,7 @@ agent: Explore                      # tipo subagent quando context: fork
 hooks: { PreToolUse: [...] }        # hook scoped al skill
 paths: ["src/api/**/*.ts"]          # auto-attivazione path-specific {#paths}
 shell: bash|powershell              # shell per !`...` blocks
+background: false                   # se false, resta inline invece di girare in background (da v2.1.337) {#92d}
 ---
 
 # Skill content (Markdown)
