@@ -275,6 +275,12 @@ Casi d'uso tipici: bloccare downgrade di modello non autorizzati su repo sensibi
 
 <sub>Aggiornato 2026-08-29 via daily what's new. Fonte: [GitHub Releases v2.1.251](https://github.com/anthropics/claude-code/releases/tag/v2.1.251).</sub>
 
+### Interrupt (da v2.1.335)
+
+Nuovo hook event che scatta quando un turno viene interrotto (Esc, chiusura del terminale, `TaskStop`, un altro comando che prende il controllo) e riporta chi o cosa ha causato l'interruzione — utile per script che vogliono distinguere un'interruzione volontaria dell'utente da uno stop automatico (es. limite di tempo, hook `Stop` a monte) e reagire di conseguenza (loggare, notificare, salvare uno stato parziale).
+
+<sub>Aggiornato 2026-12-12 via daily what's new. Fonte: [code.claude.com/docs/en/changelog](https://code.claude.com/docs/en/changelog) (v2.1.335).</sub>
+
 ---
 
 ## 7.7 Scope dei hook

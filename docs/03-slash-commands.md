@@ -29,7 +29,7 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 | `/btw <question>` | built-in | Side question senza inquinare la conversation |
 | `/cd <path>` | built-in | Sposta la sessione in una nuova working directory senza rompere il prompt cache (da v2.1.169) |
 | `/chrome` | built-in | Configura Claude in Chrome |
-| `/claude-api [migrate\|managed-agents-onboard\|latency-optimize]` | **Skill** | Reference Claude API + tool migration; `latency-optimize` individua dove il codice che chiama la Claude API fa attendere l'utente e testa settaggi piu' rapidi contro il tuo eval (da v2.1.319) |
+| `/claude-api [migrate\|managed-agents-onboard\|latency-optimize\|harness-audit]` | **Skill** | Reference Claude API + tool migration; `latency-optimize` individua dove il codice che chiama la Claude API fa attendere l'utente e testa settaggi piu' rapidi contro il tuo eval (da v2.1.319); `harness-audit` trova codice di harness agentico scritto per modelli piu' vecchi e propone i fix come diff (da v2.1.335) |
 | `/clear` (alias `/reset`, `/new`) | built-in | Nuova conversation, pregresso resta in `/resume` |
 | `/color [color\|default]` | built-in | Colore prompt bar (sync claude.ai con Remote Control) |
 | `/compact [instructions]` | built-in | Comprime context |
@@ -119,6 +119,7 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 <sub>Aggiornato 2026-08-06 via daily what's new. Fonte: [GitHub Releases v2.1.222](https://github.com/anthropics/claude-code/releases/tag/v2.1.222) · [v2.1.223](https://github.com/anthropics/claude-code/releases/tag/v2.1.223).</sub>
 <sub>Aggiornato 2026-11-07 via daily what's new. Fonte: [GitHub Releases v2.1.319](https://github.com/anthropics/claude-code/releases/tag/v2.1.319).</sub>
 <sub>Aggiornato 2026-11-27 via daily what's new. Fonte: [GitHub Releases v2.1.328](https://github.com/anthropics/claude-code/releases/tag/v2.1.328) · [v2.1.329](https://github.com/anthropics/claude-code/releases/tag/v2.1.329). `/code-review`/`/simplify` split e riga `/tasks` aggiornata su scheduled task/loop wakeup/fork.</sub>
+<sub>Aggiornato 2026-12-12 via daily what's new. Fonte: [code.claude.com/docs/en/changelog](https://code.claude.com/docs/en/changelog) (v2.1.335). Nuovo sottocomando `/claude-api harness-audit`.</sub>
 
 ---
 
