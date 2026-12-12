@@ -5,6 +5,8 @@
 
 Per usare Claude Code in **CI/CD**, **batch**, o come **libreria** in app Python/TypeScript.
 
+> **2026-12-12 (auto-update)**: la skill `/claude-api` guadagna **`harness-audit`** (v2.1.335): trova nel tuo codice harness regole scritte per modelli vecchi (loop limit, sub-agent forzati, context management, reminder iniettati) e propone un diff per rimuoverle, affiancando il `prompt-audit` esistente. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) · [The New Stack](https://thenewstack.io/anthropic-claude-harness-audit/). Vedi anche README "What's new today" del giorno.
+
 ## Cosa e' concettualmente
 
 > Il headless mode espone l'harness Claude Code come **componente embeddabile**: stessa engine ma senza UI interattiva, output strutturato (text/json/stream-json), modalita' bare per CI riproducibili. L'Agent SDK e' la versione "library" — si integra in app Python/TS e mantiene tutte le capabilities (hooks, MCP, subagent, skills, memory) configurabili programmaticamente.

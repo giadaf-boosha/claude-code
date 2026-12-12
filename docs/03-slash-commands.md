@@ -5,6 +5,8 @@
 
 Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type `/` in sessione per vederli filtrati. Convenzione: **[Skill]** = bundled skill (prompt-based, anche auto-invocabile da Claude); altri = built-in CLI.
 
+> **2026-12-12 (auto-update)**: **`/release-notes` rinominato `/changelog`** (v2.1.345). `/model` guadagna una casella di ricerca e `/code-review` segue ora anche i file `REVIEW.md` nelle cartelle superiori a un cambio (v2.1.334, dettagli da fonte terza). Fonte: [GitHub Releases v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) · [claudekit.io](https://claudekit.io/en/updates/claude-code-2-1-334/). Vedi anche README "What's new today" del giorno.
+
 ## Cosa e' concettualmente
 
 > Gli slash commands sono il **vocabolario condiviso** tra utente e agent. Sono shortcut a workflow ricorrenti: ognuno e' un'intent capture pre-codificato. I bundled skills (`/loop`, `/simplify`, `/batch`, `/debug`) sono skill markdown auto-installate; i built-in (`/plan`, `/compact`, `/effort`) sono comandi nativi del CLI.

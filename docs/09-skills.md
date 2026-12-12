@@ -5,6 +5,8 @@
 
 Skills = Markdown con YAML frontmatter che estendono Claude. Compatibile con [Agent Skills open standard](https://agentskills.io), dal 22 ottobre 2026 sotto governance Agentic AI Foundation / Linux Foundation (vedi [9.0b](#90b-governance-agent-skills-donato-alla-agentic-ai-foundation-ott-2026)). Custom commands e skills sono **fusi**: un file in `.claude/commands/deploy.md` e uno in `.claude/skills/deploy/SKILL.md` creano entrambi `/deploy`.
 
+> **2026-12-12 (auto-update)**: le skill guadagnano **"Run in background"** (v2.1.337): si possono eseguire in background su Desktop, cloud e Remote Control invece di bloccare il turno. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche README "What's new today" del giorno.
+
 ## Cosa e' concettualmente
 
 > Le skill sono **memoria eseguibile**. Un file markdown contiene contestualmente: regole (Intent), tool autorizzati (Authority), workflow (Control flow), parametri (Argument). Quando l'utente dice `/skill-name`, il body markdown diventa singolo messaggio nella conversation. Sono il modo nativo per estendere l'harness senza scrivere codice.

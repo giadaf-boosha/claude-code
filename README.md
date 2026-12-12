@@ -8,11 +8,23 @@
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-12)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+> Aggiornamento con 9 voci editoriali (retroattivo: la routine non e' girata tra il 29 novembre e l'11 dicembre 2026, copre la finestra 28 novembre - 11 dicembre su changelog ufficiale, GitHub Releases e fonti terze; x.com non raggiungibile dalla rete della sessione).
+
+- **`/claude-api harness-audit`** (v2.1.335) trova nel tuo codice harness regole scritte per modelli vecchi (loop limit, sub-agent forzati, context management, reminder iniettati) e propone un diff — segue il post Anthropic sul "dis-imbrigliare" gli harness ora che Claude e' piu' capace. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) · [The New Stack](https://thenewstack.io/anthropic-claude-harness-audit/). Vedi [docs/16 § Headless & Agent SDK](./docs/16-headless-agent-sdk.md).
+- **`claude mcp add --web`** (v2.1.335) aggiunge un server MCP remoto come connettore claude.ai direttamente da terminale, senza passare dal sito. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi [docs/10 § MCP](./docs/10-mcp.md).
+- **Enterprise Admin Console eredita hook, status line e base URL custom** (v2.1.336) per le organizzazioni gestite su Bedrock/Mantle/Vertex/Foundry. Fonte: [GitHub Releases v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336). Vedi [docs/18 § Settings & Auth](./docs/18-settings-auth.md).
+- **`/plugin install <git address>`** da terminale + **"Run in background"** per le skill su Desktop/cloud/Remote Control (v2.1.337). Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/11 § Plugins](./docs/11-plugins-marketplace.md), [docs/09 § Skills](./docs/09-skills.md).
+- **Haiku 5.5 su Bedrock/Vertex/Foundry** + **Code Mode** guadagna Remote Control, `/background` e `/fork` (v2.1.339). Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Vedi [docs/05 § Fast mode](./docs/05-fast-mode-1m-context.md), [docs/04 § Code Mode](./docs/04-modalita-permessi.md#code-mode).
+- **`lockedEffortLevel`** managed setting + **sign-in Google** per le organizzazioni Vertex AI (v2.1.340). Fonte: [GitHub Releases v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340). Vedi [docs/18 § Settings & Auth](./docs/18-settings-auth.md).
+- **Fix di sicurezza sandbox**: i comandi sandboxati non leggono piu' di default le credenziali SSH/cloud salvate (v2.1.341); il sandbox Linux passa a `bwrap`/`socat` di sistema, cambio breaking (v2.1.346). Fonte: [GitHub Releases v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) · [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346). Vedi [docs/04b § Authority model](./docs/04b-authority-model.md).
+- **Resume di workflow falliti/fermati** (tasto `p` in `/workflows`) + **`/release-notes` rinominato `/changelog`** (v2.1.345). Fonte: [GitHub Releases v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345). Vedi [docs/24 § Workflows](./docs/24-workflows.md), [docs/03 § Slash commands](./docs/03-slash-commands.md).
+- **Compattazione automatica vicino ai 400K token anche sui modelli 1M** (nuovo `/autocompact 1M` per tenere la finestra piena), `/model` con casella di ricerca, `/code-review` segue ora i `REVIEW.md` nelle cartelle superiori (v2.1.334, 1 dic — dettagli da fonte terza, changelog ufficiale non ancora sincronizzato su questa versione al momento della ricerca). Fonte: [claudekit.io](https://claudekit.io/en/updates/claude-code-2-1-334/). Vedi [docs/05 § Fast mode](./docs/05-fast-mode-1m-context.md), [docs/03 § Slash commands](./docs/03-slash-commands.md).
+
+Il resto delle ~14 release nella finestra (v2.1.333, v2.1.338, v2.1.342-344 tra le altre, centinaia di fix minori) resta sotto la soglia editoriale. Nessun post team rilevante individuato (x.com non raggiungibile dalla rete della sessione; ricerche web sostitutive su bcherny/catwu/noahzweben/trq212/claudeai/ClaudeDevs/alistaiir/ClaudeCodeLog senza risultati pertinenti e datati con certezza alla finestra).
 
 ---
 

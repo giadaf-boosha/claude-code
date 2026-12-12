@@ -5,6 +5,8 @@
 
 > **Tesi del capitolo**: in un agent harness, "Authority" e' il pilastro IMPACT che risponde a 3 domande: **cosa l'agent puo' fare**, **chi approva**, **cosa lo blocca anche se l'LLM "vuole"**. Claude Code separa Authority in 4 layer: permission rules, sandbox, hooks, managed settings. Capirne la stratificazione e' essenziale per usare auto mode in produzione.
 
+> **2026-12-12 (auto-update)**: due cambi sulla sandbox (Layer 2): i comandi sandboxati non leggono piu' di default le credenziali SSH/cloud salvate (riattivabile con `sandbox.filesystem.allowRead` o `sandbox.credentials.preset: "none"`, v2.1.341); su Linux la sandbox usa ora `bwrap`/`socat` di sistema, cambio breaking (v2.1.346). Fonte: [GitHub Releases v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) · [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 04b.1 Perche' "Authority" e' un componente IMPACT a se'

@@ -5,6 +5,8 @@
 
 MCP e' il protocollo open per collegare LLM a tool esterni (DB, API, file, app). Donato a Linux Foundation a dicembre 2025 — lo stesso percorso seguito da Agent Skills a ottobre 2026, donato alla Agentic AI Foundation (vedi [09 Skills § 9.0b](./09-skills.md#90b-governance-agent-skills-donato-alla-agentic-ai-foundation-ott-2026)): MCP copre il Tool layer (accesso a dati/azioni esterne), Skills il layer procedurale (come usarli).
 
+> **2026-12-12 (auto-update)**: `claude mcp add --web` (v2.1.335) aggiunge un server MCP remoto come connettore claude.ai direttamente da terminale, senza passare dal sito. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Vedi anche README "What's new today" del giorno.
+
 ## Cosa e' concettualmente
 
 > MCP e' il **protocollo standard per il Tool layer**. Trasforma "ogni LLM ha la sua syntax di tool calling" in "tutti gli LLM compatibili con MCP usano server scritti una sola volta". E' lo stesso paradigma di USB: un protocollo, infinite peripheriche.
