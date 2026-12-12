@@ -96,6 +96,18 @@ CLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUND=1
 
 ---
 
+## 10.3c `claude mcp add --web` (da v2.1.335)
+
+```bash
+claude mcp add --web <name>      # aggiunge un server MCP remoto come connettore claude.ai, dal terminale
+```
+
+Fino a v2.1.334 collegare un server MCP remoto a claude.ai richiedeva passare dal browser (menu connettori su claude.ai). Da v2.1.335 `claude mcp add --web` fa lo stesso lavoro da terminale — utile per chi configura i connettori via script o senza mai apire l'interfaccia web. Disponibile sui piani a pagamento; il server registrato e' visibile sia in `/mcp` in sessione che nel menu connettori di claude.ai.
+
+<sub>Aggiornato 2026-12-12 via daily what's new. Fonte: [code.claude.com/docs/en/changelog](https://code.claude.com/docs/en/changelog).</sub>
+
+---
+
 ## 10.4 Scope settings
 
 | Campo | Effetto |
