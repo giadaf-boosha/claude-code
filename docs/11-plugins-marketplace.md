@@ -5,6 +5,8 @@
 
 I plugin sono pacchetti che bundlano Skills, Subagents, Hooks, MCP server, LSP server, monitor di background e setting. Installabili da marketplace ufficiali, community o custom.
 
+> **2026-12-12 (auto-update)**: `/plugin install <git address>` (v2.1.337) installa un plugin direttamente da indirizzo git da terminale, senza passare da un marketplace registrato. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche README "What's new today" del giorno.
+
 ## Cosa e' concettualmente
 
 > Un plugin e' un **bundle di harness components**: skill + agent + hook + MCP server + LSP + monitor + settings, distribuito come unita'. E' il packaging format dell'ecosistema. Quando installi un plugin, stai abilitando un set coordinato di capabilities (tool + memoria + guardrail) tutti insieme.

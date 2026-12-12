@@ -5,6 +5,8 @@
 
 Gerarchia settings, sintassi permessi, autenticazione (claude.ai, API key, Bedrock/Vertex/Foundry, OAuth).
 
+> **2026-12-12 (auto-update)**: le organizzazioni Enterprise Admin Console ereditano ora hook, status line e base URL custom per Bedrock/Mantle/Vertex/Foundry (v2.1.336); nuovo managed setting `lockedEffortLevel` e sign-in Google per le org Vertex AI (v2.1.340). Fonte: [GitHub Releases v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) · [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340). Vedi anche README "What's new today" del giorno.
+
 ## Cosa e' concettualmente
 
 > I settings sono la **configurazione dichiarativa dell'harness**. Cinque livelli di precedenza (managed > CLI args > local project > shared project > user) permettono di stratificare regole: enterprise impone policy, team condivide convenzioni, dev override locali. La sintassi permission e' Layer 1 dell'Authority.

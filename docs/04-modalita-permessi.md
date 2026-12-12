@@ -5,6 +5,8 @@
 
 Claude Code ha 6 permission modes, una sandbox OS-level e un sistema di checkpoint per il rollback. Questo documento li copre tutti.
 
+> **2026-12-12 (auto-update)**: **Code Mode** guadagna Remote Control, `/background` e `/fork` (v2.1.339). Sul fronte sandbox: i comandi sandboxati non leggono piu' di default le credenziali SSH/cloud salvate (v2.1.341), e su Linux la sandbox passa a `bwrap`/`socat` di sistema (v2.1.346, breaking). Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) · [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) · [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346). Vedi anche README "What's new today" del giorno e [04b Authority model](./04b-authority-model.md).
+
 ## Cosa e' concettualmente
 
 > Le modalita' permessi sono il **Layer 1** dell'Authority dell'harness: dichiari cosa l'agent puo' fare a runtime. La sandbox e' il **Layer 2** (OS-level). I checkpoint sono il **layer State**: snapshot per recovery deterministico.

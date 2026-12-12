@@ -4,6 +4,8 @@
 
 Un dynamic workflow e' uno **script JavaScript** che Claude scrive per il task che descrivi e che un runtime esegue **in background**, orchestrando da decine a centinaia di [subagent](./08-subagents.md) in parallelo mentre la sessione resta libera.
 
+> **2026-12-12 (auto-update)**: `/workflows` permette ora di **riprendere un workflow fallito o fermato** con il tasto `p` invece di rilanciarlo da zero (v2.1.345). Fonte: [GitHub Releases v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345). Vedi anche README "What's new today" del giorno.
+
 ## Cosa e' concettualmente
 
 > I workflow spostano il *piano* dentro il codice. Con subagent e skill l'orchestratore e' Claude turno per turno, e ogni risultato intermedio finisce nel suo context window. Con un workflow, il loop, il branching e i risultati intermedi vivono nello **script** (in variabili), quindi il context di Claude trattiene solo la risposta finale. E' il passaggio da "agent che coordina a voce" a "orchestrazione codificata, leggibile e ri-eseguibile".
