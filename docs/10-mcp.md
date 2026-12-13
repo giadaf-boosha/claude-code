@@ -67,6 +67,7 @@ Il supporto e' in rollout sui prodotti Claude, incluso Claude Code — i server 
 
 ```bash
 claude mcp add <name>            # CLI wizard
+claude mcp add --web <server>    # aggiunge un server MCP remoto come connettore claude.ai (da terminale, piani a pagamento)
 claude mcp serve                 # gestione
 claude mcp login <name>          # autentica server MCP da CLI (senza /mcp interattivo)
 claude mcp login <name> --no-browser  # per sessioni SSH headless (token via stdin)
@@ -78,7 +79,10 @@ claude mcp logout <name>         # rimuove credenziali salvate per il server
 
 `claude mcp login/logout` (introdotti in v2.1.186) semplificano i workflow CI/CD e SSH dove aprire il browser per il flusso OAuth non e' praticabile. Equivalenti funzionali del flusso "Authorize" nel menu `/mcp`, ma invocabili da script o prima ancora di aprire una sessione.
 
+`claude mcp add --web` (da v2.1.335, 3 dic 2026) chiude il giro opposto: invece di collegare un server MCP alla sola sessione CLI, lo registra come **connettore claude.ai** direttamente dal terminale, cosi' lo stesso server diventa disponibile anche alle altre superfici Claude (web, Desktop, mobile) senza ripetere il setup dalla UI di claude.ai.
+
 <sub>Aggiornato 2026-06-23 via daily what's new. Fonte: [GitHub Releases v2.1.186](https://github.com/anthropics/claude-code/releases/tag/v2.1.186).</sub>
+<sub>Aggiornato 2026-12-13 via daily what's new. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335).</sub>
 
 ---
 

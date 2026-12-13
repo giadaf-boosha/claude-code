@@ -1,18 +1,21 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **28 novembre 2026, 07:00 CET**.
-> Versione CLI di riferimento: **v2.1.332** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
+> Ultimo aggiornamento: **13 dicembre 2026, 07:00 CET**.
+> Versione CLI di riferimento: **v2.1.346** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-13)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
+> _Nota: la routine non e' girata tra il 29 novembre e il 12 dicembre 2026 (gap operativo); questo aggiornamento copre retroattivamente l'intera finestra 28 novembre - 13 dicembre._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+- **`claude mcp add --web`**: nuovo comando CLI che registra un server MCP remoto come connettore claude.ai direttamente dal terminale, disponibile anche su web/Desktop/mobile senza ripetere il setup. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Doc: [docs/10-mcp.md](./docs/10-mcp.md), [docs/19-changelog.md](./docs/19-changelog.md).
+- **Skill in background di default**: su Desktop, cloud e Remote Control una skill gira ora in background invece di occupare il turno corrente; `background: false` nel frontmatter la tiene in conversazione. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Doc: [docs/09-skills.md](./docs/09-skills.md), [docs/19-changelog.md](./docs/19-changelog.md).
+- **`/claude-api harness-audit`**: nuovo sotto-comando della skill `/claude-api` che individua codice dell'agent harness scritto per modelli piu' vecchi e propone un fix come diff. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Doc: [docs/03-slash-commands.md](./docs/03-slash-commands.md), [docs/19-changelog.md](./docs/19-changelog.md).
 
 ---
 
@@ -182,6 +185,7 @@ E come reference:
 | 14 mag 2026 | v2.1.142 — **Fast Mode → Opus 4.7 di default** + plugin SKILL.md root come skill | [05](./docs/05-fast-mode-1m-context.md), [09](./docs/09-skills.md) |
 | 24 lug 2026 | v2.1.219 — **Claude Opus 5**, nuovo modello premium default su Max, effort toggle low/medium/high, sostituisce Opus 4.7 in fast mode | [05](./docs/05-fast-mode-1m-context.md), [01](./docs/01-snapshot.md) |
 | 9 ago 2026 | **Auto mode diventa default** per Pro/Max/Team dal 14 ago — 89% delle azioni pericolose bloccate nei test vs 13,6% della revisione manuale | [04](./docs/04-modalita-permessi.md) |
+| 3 dic 2026 | **`claude mcp add --web`** (connettore MCP remoto da terminale) + **skill in background** di default su Desktop/cloud/Remote Control | [10](./docs/10-mcp.md), [09](./docs/09-skills.md) |
 
 ---
 
