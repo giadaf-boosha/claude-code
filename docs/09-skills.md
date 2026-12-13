@@ -142,6 +142,25 @@ Insieme arriva anche l'hook `PreSkillShellCommand`, che puo' rifiutare un comand
 
 ---
 
+## 9.2d Skill in background (da v2.1.337)
+
+Da v2.1.337 (4 dic 2026) una skill puo' girare **in background** invece di occupare il turno corrente: su Desktop, sessioni cloud e Remote Control, l'esecuzione si sposta fuori dalla conversazione principale e il risultato arriva come notifica quando e' pronto — stesso pattern gia' visto per i comandi shell in background, i task MCP (vedi [10.3b](./10-mcp.md#103b-task-mcp-in-background-da-v21319)) e Monitor.
+
+Per una skill che deve invece restare nel flusso della conversazione (es. perche' il suo output guida subito la prossima azione), basta dichiararlo nel frontmatter:
+
+```yaml
+---
+name: my-skill
+background: false   # resta in conversazione invece di girare in background
+---
+```
+
+Il default (assenza del campo) e' l'esecuzione in background sulle superfici che la supportano; in terminale CLI puro il comportamento resta sincrono come prima.
+
+<sub>Aggiornato 2026-12-13 via daily what's new. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche [docs/19-changelog.md](./19-changelog.md).</sub>
+
+---
+
 ## 9.3 Frontmatter completo
 
 ```yaml
@@ -159,6 +178,7 @@ model: sonnet|opus|inherit          # override modello
 effort: low|medium|high|xhigh|max   # override effort
 context: fork                       # esegue in subagent
 agent: Explore                      # tipo subagent quando context: fork
+background: false                   # tiene la skill in conversazione invece di girare in background (da v2.1.337, vedi 9.2d)
 hooks: { PreToolUse: [...] }        # hook scoped al skill
 paths: ["src/api/**/*.ts"]          # auto-attivazione path-specific {#paths}
 shell: bash|powershell              # shell per !`...` blocks
