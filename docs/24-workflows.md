@@ -149,6 +149,8 @@ Da **v2.1.202** `/config` espone **Dynamic workflow size**: small / medium / lar
 ### Resume
 Se fermi un run puoi riprenderlo: gli agent gia' completati ritornano i risultati cache-ati, gli altri girano live. Resume da `/workflows` selezionando e premendo `p`. **Funziona solo nella stessa sessione**: se esci da Claude Code mentre un workflow gira, la sessione successiva lo riavvia da zero.
 
+> **2026-12-13 (auto-update)**: la combinazione "seleziona + `p`" per riprendere un run fallito o fermato e' nuova da v2.1.345 (10 dic 2026) — in precedenza un run interrotto andava sempre rilanciato da zero. Fonte: [GitHub Releases v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345). Vedi anche README "What's new today" del giorno.
+
 ### Costi
 Un run spawna molti agent → puo' consumare molti piu' token della stessa cosa in conversazione. I run contano verso usage e rate limit del piano. Ogni agent usa il **modello della sessione** salvo che lo script instradi uno stage altrove. Per controllare il costo: controlla `/model` prima di un run grosso, e chiedi a Claude di usare un modello piu' piccolo per gli stage che non richiedono il top.
 

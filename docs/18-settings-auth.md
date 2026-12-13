@@ -77,6 +77,8 @@ La modifica e' persistente nella sessione (non viene scritta su disco a meno che
 
 <sub>Aggiornato 2026-06-30 via daily what's new. Fonte: [GitHub Releases v2.1.196](https://github.com/anthropics/claude-code/releases/tag/v2.1.196).</sub>
 
+> **2026-12-13 (auto-update)**: nuovo `lockedEffortLevel` nei managed settings — l'admin impone un effort level fisso, gli utenti non possono cambiarlo. Fonte: [GitHub Releases v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340). Vedi anche README "What's new today" del giorno.
+
 ### Permissions
 - `allow`, `ask`, `deny`, `additionalDirectories`, `defaultMode`
 - `disableBypassPermissionsMode`, `disableAutoMode`
@@ -90,6 +92,8 @@ La modifica e' persistente nella sessione (non viene scritta su disco a meno che
 - `apiKeyHelper`, `awsCredentialExport`, `awsAuthRefresh`
 - `otelHeadersHelper`, `forceLoginMethod`, `forceLoginOrgUUID`
 
+> **2026-12-13 (auto-update)**: `/login` aggiunge sign-in Workforce Identity (organizzazioni Vertex AI) e Microsoft Entra ID (Foundry), oltre al sign-in Google gia' per Vertex; le organizzazioni Enterprise Admin Console possono ora gestire anche hook e status line nei settings applicati centralmente. Fonte: [GitHub Releases v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) · [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) · [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345). Vedi anche README "What's new today" del giorno.
+
 ### Sandbox
 Vedi [4 Modalita' permessi § 4.4](./04-modalita-permessi.md#sandbox).
 
@@ -102,6 +106,8 @@ Vedi [4 Modalita' permessi § 4.4](./04-modalita-permessi.md#sandbox).
 > La restrizione si applica solo ai comandi che girano dentro la sandbox; Claude Code stesso non e' limitato nell'accesso ai propri file di configurazione.
 
 <sub>Aggiornato 2026-06-24 via daily what's new. Fonte: [GitHub Releases v2.1.187](https://github.com/anthropics/claude-code/releases/tag/v2.1.187).</sub>
+
+> **2026-12-13 (auto-update)**: i comandi sandboxed non leggono piu' di default i login SSH e cloud salvati (breaking change); su macOS `sandbox.allowNewRepositories` lascia creare/clonare repo git dentro la sandbox; la sandbox Linux usa ora sempre `bwrap`/`socat` di sistema anche con altre versioni nel `PATH`. Fonte: [GitHub Releases v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) · [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346). Vedi anche README "What's new today" del giorno.
 
 ### Hooks
 - `hooks`, `disableAllHooks`, `allowManagedHooksOnly`

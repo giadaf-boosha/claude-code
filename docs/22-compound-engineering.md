@@ -18,6 +18,8 @@
 
 > Termine attribuito a Dan Shipper (Every) e adottato dal team Claude Code (Boris cita "Compounding Engineering" — vedi [@bcherny](https://x.com/bcherny/status/2007179842928947333)).
 
+> **2026-12-13 (auto-update)**: il post Anthropic "Our PRs doubled every 45 days" (8 dic 2026) riporta dati interni sull'adozione del pattern R5/Code Review — pull request mergiate raddoppiate circa ogni 45 giorni e circa una PR su tre ormai mergiata senza revisione umana diretta. Fonte secondaria (il post originale e' su un dominio non raggiungibile dalla rete di questa sessione). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 22.2 Le 3 categorie di compound pattern

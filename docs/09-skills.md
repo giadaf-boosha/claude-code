@@ -140,6 +140,8 @@ Insieme arriva anche l'hook `PreSkillShellCommand`, che puo' rifiutare un comand
 
 <sub>Aggiornato 2026-11-27 via daily what's new. Fonte: [GitHub Releases v2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332). Vedi anche [docs/10-mcp.md](./10-mcp.md) e [docs/19-changelog.md](./19-changelog.md).</sub>
 
+> **2026-12-13 (auto-update)**: nuovo "Run in background" per l'esecuzione delle skill, per lanciare una skill lunga senza bloccare il turno corrente. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 9.3 Frontmatter completo

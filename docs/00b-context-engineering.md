@@ -120,6 +120,8 @@ claude -p "..." --bare --max-budget-usd 2
 ### 9. `--exclude-dynamic-system-prompt-sections`
 Esclude sezioni che cambiano per macchina (CWD, timezone) per migliorare cache hit cross-machine.
 
+> **2026-12-13 (auto-update)**: il post Anthropic "Unhobbling agent harnesses" (8 dic 2026) formalizza una tesi vicina a questa sezione — una harness andrebbe alleggerita della scaffolding che solo i modelli piu' vecchi richiedevano (step ridondanti, booster "IMPORTANT"/"CRITICAL" nei prompt), perche' aggiunge costo senza migliorare la qualita' sui modelli recenti. Cita Claude Code come caso concreto: oltre l'80% del proprio system prompt tagliato su Opus 5/Fable 5 senza perdita misurabile sugli eval di coding. Fonte secondaria (il post originale e' su un dominio non raggiungibile dalla rete di questa sessione). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 00b.4 Pattern di Ruben Hassid: "Stop prompting, start configuring"

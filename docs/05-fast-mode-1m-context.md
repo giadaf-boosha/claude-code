@@ -378,6 +378,8 @@ Haiku 4.5 resta selezionabile via `/model claude-haiku-4-5`. Haiku 5.5 e' indica
 
 <sub>Aggiornato 2026-10-08 via daily what's new. Fonte: [Anthropic](https://www.anthropic.com/claude-haiku-5-5) · [GitHub Releases v2.1.293](https://github.com/anthropics/claude-code/releases/tag/v2.1.293).</sub>
 
+> **2026-12-13 (auto-update)**: Haiku 5.5 arriva in `/model` anche su Bedrock, Vertex AI e Foundry (in precedenza solo Claude API/cloud provider principali). Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 5.5 Rapporto con il post-mortem aprile 2026
