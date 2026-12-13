@@ -186,6 +186,8 @@ claude --plugin-url https://example.com/my-plugin.zip  # scarica da URL (session
 
 <sub>Aggiornato 2026-05-09 via daily what's new. Fonte: [code.claude.com/docs/en/whats-new/2026-w19](https://code.claude.com/docs/en/whats-new/2026-w19).</sub>
 
+> **2026-12-13 (auto-update)**: nuovo `/plugin install <url-git>` da terminale, per installare un plugin direttamente da un indirizzo git senza passare da un marketplace registrato. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi anche README "What's new today" del giorno.
+
 ### Plugin locali: auto-loading e scaffolding (da v2.1.157)
 
 Da v2.1.157, qualsiasi directory plugin posizionata in `.claude/skills/<nome>/` viene caricata automaticamente all'avvio della sessione, senza richiedere registrazione nel marketplace o comando `/plugin install`. E' sufficiente creare la struttura con il manifest e il plugin diventa attivo.

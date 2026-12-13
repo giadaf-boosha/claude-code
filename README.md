@@ -8,11 +8,21 @@
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-11-28)
+## What's new today (2026-12-13)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
+> _Retroattivo: la routine non e' girata tra il 29 novembre e il 12 dicembre 2026 (gap operativo); questo aggiornamento copre l'intera finestra 28 novembre - 13 dicembre su changelog ufficiale, GitHub Releases e Anthropic blog._
 
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+- **CLI v2.1.346** (11 dic): `sandbox.allowNewRepositories` lascia i comandi sandboxed clonare/creare repo git nel progetto su macOS. **Breaking**: la sandbox Linux usa ora sempre `bwrap`/`socat` di sistema. Fonte: [GitHub Releases v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346). Vedi [docs/18 § Sandbox](./docs/18-settings-auth.md#sandbox), [docs/19](./docs/19-changelog.md).
+- **CLI v2.1.345** (10 dic): `/workflows` riprende (`p`) un run fallito o fermato, sign-in Workforce Identity (Vertex)/Entra ID (Foundry), `/release-notes` rinominato `/changelog`. Fonte: [GitHub Releases v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345). Vedi [docs/24](./docs/24-workflows.md), [docs/03](./docs/03-slash-commands.md).
+- **CLI v2.1.341** (9 dic): i comandi sandboxed smettono di leggere di default i login SSH/cloud salvati; nuovo `customHeadersHelper` per header custom sulle richieste al modello. Fonte: [GitHub Releases v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341). Vedi [docs/18 § Sandbox](./docs/18-settings-auth.md#sandbox).
+- **CLI v2.1.340** (8 dic): `lockedEffortLevel` per i managed settings, accept-edits mode chiede ora conferma prima di ogni `mv`. Fonte: [GitHub Releases v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340). Vedi [docs/18](./docs/18-settings-auth.md).
+- **CLI v2.1.339** (7 dic): **Claude Haiku 5.5** arriva su Bedrock/Vertex/Foundry; Code Mode guadagna Remote Control, `/background` e `/fork`. Fonte: [GitHub Releases v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339). Vedi [docs/05](./docs/05-fast-mode-1m-context.md), [docs/04 § Code Mode](./docs/04-modalita-permessi.md#code-mode).
+- **CLI v2.1.337** (4 dic): `/plugin install <url-git>` da terminale, nuovo "Run in background" per le skill. Fonte: [GitHub Releases v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337). Vedi [docs/11](./docs/11-plugins-marketplace.md), [docs/09](./docs/09-skills.md).
+- **CLI v2.1.335-336** (2-3 dic): `claude mcp add --web`, nuovo comando `/access`, Linux riceve `/desktop`; hook e status line ora gestibili da Enterprise Admin Console. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) · [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336). Vedi [docs/10](./docs/10-mcp.md), [docs/18](./docs/18-settings-auth.md).
+- **CLI v2.1.333-334** (fine nov/inizio dic, data esatta non confermabile): `/code-review` legge ora anche un file `REVIEW.md`, ricerca testuale nel menu `/model`. Fonte: [CHANGELOG.md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md). Vedi [docs/03](./docs/03-slash-commands.md).
+- **Blog Anthropic "Unhobbling agent harnesses"** (8 dic): filosofia di harness-design — togliere la scaffolding che solo i modelli piu' vecchi richiedevano; Claude Code avrebbe tagliato oltre l'80% del proprio system prompt senza perdere qualita' sugli eval di coding. Fonte secondaria (post originale su dominio non raggiungibile dalla rete di sessione). Vedi [docs/00b § 00b.3](./docs/00b-context-engineering.md).
+- **Blog Anthropic "Our PRs doubled every 45 days"** (8 dic): dati interni sull'adozione di Code Review (team di agenti), con una pull request su tre ormai mergiata senza revisione umana. Fonte secondaria (post originale su dominio non raggiungibile dalla rete di sessione). Vedi [docs/22](./docs/22-compound-engineering.md).
 
 ---
 
