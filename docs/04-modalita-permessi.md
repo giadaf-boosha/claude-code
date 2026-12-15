@@ -61,6 +61,16 @@ La differenza rispetto ai protected paths: questi file possono comunque essere m
 
 <sub>Aggiornato 2026-06-02 via daily what's new. Fonte: [GitHub Releases v2.1.160](https://github.com/anthropics/claude-code/releases/tag/v2.1.160).</sub>
 
+### Blocco (non solo conferma) di `rm` su home/disco/cartelle di sistema (v2.1.330 → v2.1.347)
+
+Da v2.1.330 (20 nov 2026), i comandi `rm` diretti su `/`, sulla home utente o su altre cartelle top-level richiedevano una conferma esplicita in piu' casi rispetto a prima. Da v2.1.347 (14 dic 2026) il controllo diventa un **blocco**, non piu' solo una richiesta di approvazione: su **macOS, Linux e WSL** un check rifiuta sempre `rm` quando cancellerebbe la home dell'utente, l'intero disco o una cartella di sistema di primo livello — anche se il comando arriva da dentro uno script, non solo da una shell invocation diretta. Self-hosted runner e cartelle di config temporanee sono esentati.
+
+Da v2.1.347 c'e' anche una precisazione importante sulle allow rule esistenti: `Bash(rm *)` e pattern simili **non coprono piu'** i comandi eseguiti tramite `xargs` (es. `find . -name "*.tmp" | xargs rm`) — chi si affidava a questa allow rule per pipeline con `xargs` deve aggiungere una regola dedicata.
+
+Si affianca ai [protected paths](#protected-paths-mai-auto-approved) sopra (che coprono file/directory specifici come `.git`, `.env`) come ulteriore livello di protezione contro comandi distruttivi, questa volta a livello di intero filesystem piuttosto che di singolo path.
+
+<sub>Aggiornato 2026-12-15 via daily what's new. Fonte: [GitHub Releases v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347).</sub>
+
 ---
 
 ## 4.2 Plan mode
