@@ -99,6 +99,10 @@ paths:
 - `MEMORY.md` first 200 lines / 25KB → caricato **ogni sessione**
 - Topic file → caricati **on-demand** quando rilevanti
 
+**Semantica (da v2.1.348)**: `MEMORY.md` non e' piu' trattato come un'istruzione che Claude deve seguire alla lettera — resta un diario di learning che Claude puo' valutare in contesto. Le regole non negoziabili vanno messe in `CLAUDE.md` (che l'harness continua a trattare come istruzione vincolante). Conferma a livello di prodotto la convenzione gia' consigliata in [06b.4 — Anti-pattern di memory](#06b4-anti-pattern-di-memory) sotto.
+
+<sub>Aggiornato 2026-12-16 via daily what's new. Fonte: [GitHub Releases v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348).</sub>
+
 **Toggle**:
 ```json
 { "autoMemoryEnabled": true }
@@ -153,7 +157,7 @@ Env: `CLAUDE_CODE_DISABLE_AUTO_MEMORY=1`. Default: ON da v2.1.59+.
 |---|---|---|
 | Auto-memory disabilitata "per privacy" | Claude rilegge tutto ogni volta | Lascia on; sandbox/path mount controlla cosa puo' leggere |
 | CLAUDE.md monolitico 1000 righe | Token waste, drift fra sezioni | Split + `@import` per dominio |
-| Memorie esplicite duplicate fra CLAUDE.md e auto-memory | Conflitti, drift | Convenzione: regole non negoziabili in CLAUDE.md, learning operativi in auto-memory |
+| Memorie esplicite duplicate fra CLAUDE.md e auto-memory | Conflitti, drift | Regole non negoziabili in CLAUDE.md (istruzione vincolante), learning operativi in auto-memory (non piu' vincolante da v2.1.348) |
 | Mai pulire auto-memory stale | Pattern superati ancora applicati | Trim periodico `~/.claude/projects/*/memory/MEMORY.md` |
 | Affidarsi solo a checkpoints invece che git | Cleanup default 30 giorni cancella | git per cambi importanti, checkpoints per esperimenti |
 | Plans directory in `.gitignore` | Team non vede piani | Versionare `.claude/plans/*.md` se condiviso |
