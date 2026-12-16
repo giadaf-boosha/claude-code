@@ -143,6 +143,8 @@ Custom env via web before routine creation.
 
 Alternativa agli ambienti cloud gestiti da Anthropic: con `claude self-hosted-runner` le sessioni web, mobile e desktop girano su macchine o container controllati dal team (Team ed Enterprise, disattivato di default), con accesso alla rete interna, tooling custom e controlli di compliance che l'ambiente cloud non puo' offrire.
 
+> **2026-12-16 (auto-update, breaking change)**: da v2.1.348 le letture git del runner rifiutano `.git/index`/`.git/objects` symlinkati; i wrapper `git` custom devono permettere `--exec-path`, `rev-parse` e `config`. Fonte: [GitHub Releases v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348). Vedi anche README "What's new today" del giorno.
+
 ```bash
 claude self-hosted-runner        # avvia un runner sulla macchina/container corrente
 ```
