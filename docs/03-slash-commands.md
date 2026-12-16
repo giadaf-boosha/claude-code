@@ -5,6 +5,8 @@
 
 Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type `/` in sessione per vederli filtrati. Convenzione: **[Skill]** = bundled skill (prompt-based, anche auto-invocabile da Claude); altri = built-in CLI.
 
+> **2026-12-16 (auto-update)**: `/code-review` su Opus 5.5 e Fable (sotto max effort) nasconde ora di default nit e bug pre-esistenti; `--include-nits`/`--include-pre-existing` per rivederli (v2.1.348). Fonte: [GitHub Releases v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348). Vedi anche README "What's new today" del giorno.
+
 ## Cosa e' concettualmente
 
 > Gli slash commands sono il **vocabolario condiviso** tra utente e agent. Sono shortcut a workflow ricorrenti: ognuno e' un'intent capture pre-codificato. I bundled skills (`/loop`, `/simplify`, `/batch`, `/debug`) sono skill markdown auto-installate; i built-in (`/plan`, `/compact`, `/effort`) sono comandi nativi del CLI.

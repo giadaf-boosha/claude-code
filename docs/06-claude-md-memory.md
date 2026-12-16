@@ -114,6 +114,8 @@ Cosa caricare e' deciso dal motore di context engineering, non da te (vedi anche
 ### Cosa fa
 Claude scrive memorie persistenti (file markdown) in `~/.claude/projects/<project-key>/memory/`. Il file index e' `MEMORY.md`. Le prime 200 righe (cap 25KB) sono caricate **automaticamente** ogni sessione di quel progetto. Topic file (`debugging.md`, `architecture.md`) sono lazy-loaded on demand.
 
+> **2026-12-16 (auto-update)**: da v2.1.348 `MEMORY.md` non e' piu' trattato come istruzione rigida che Claude deve seguire alla lettera — resta contesto. Le regole vincolanti vanno messe in `CLAUDE.md`. Fonte: [GitHub Releases v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348). Vedi anche README "What's new today" del giorno.
+
 ### Locations
 ```
 ~/.claude/projects/<sanitized-cwd>/memory/
