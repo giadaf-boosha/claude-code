@@ -15,6 +15,8 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 
 **Per il deep-dive**: [09 — Skills](./09-skills.md) per come scrivere i tuoi.
 
+> **2026-12-17 (auto-update)**: da v2.1.348, `/code-review` su Opus 5.5 e Fable (sotto il massimo effort) nasconde per default nit e bug pre-esistenti; riappaiono con `--include-nits` o `--include-pre-existing`. Fonte: [GitHub Releases v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 3.1 Tabella completa

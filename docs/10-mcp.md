@@ -17,6 +17,8 @@ MCP e' il protocollo open per collegare LLM a tool esterni (DB, API, file, app).
 
 > Fonte: [`/en/mcp`](https://code.claude.com/docs/en/mcp).
 
+> **2026-12-17 (auto-update)**: da v2.1.349, i server MCP possono notificare eventi/cambi di stato senza polling (beta opt-in, piani Pro/Max/Ultra). Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 10.1 Configurazione base
