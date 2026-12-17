@@ -101,6 +101,14 @@ CLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUND=1
 
 ---
 
+## 10.3c Eventi da server MCP (beta, da v2.1.349)
+
+Da v2.1.349 (16 dic 2026) un server MCP puo' notificare Claude Code con **eventi propri** invece di limitarsi a rispondere alle tool call in arrivo — il server inizia la comunicazione, non solo l'harness. E' una beta opt-in su piani Pro, Max e Ultra: va abilitata esplicitamente per i server che la supportano, e non cambia il comportamento dei server esistenti che non la implementano.
+
+<sub>Aggiornato 2026-12-17 via daily what's new. Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349).</sub>
+
+---
+
 ## 10.4 Scope settings
 
 | Campo | Effetto |

@@ -111,6 +111,14 @@ claude agents                  # Agent View (lista + stato sessioni)
 
 <sub>Aggiornato 2026-06-11 via daily what's new. Fonte: [GitHub Releases v2.1.172](https://github.com/anthropics/claude-code/releases/tag/v2.1.172).</sub>
 
+> **Limite subagent concorrenti 20 → 64** (da v2.1.349): il tetto di default sui subagent che girano in parallelo nella stessa sessione sale da 20 a 64 (32 sulle macchine con 4 GB di RAM o meno). Override esplicito via env var:
+>
+> ```bash
+> CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS=32
+> ```
+
+<sub>Aggiornato 2026-12-17 via daily what's new. Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349).</sub>
+
 ### Dal main agent
 Claude usa il tool **Agent** specificando `subagent_type`:
 ```json

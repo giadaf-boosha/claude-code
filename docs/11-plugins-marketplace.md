@@ -95,6 +95,20 @@ Workflow tipico:
 
 ---
 
+## 11.1c Claude Platform: plugin built-in per la doc API (da v2.1.349)
+
+Da v2.1.349 (16 dic 2026) Claude Code include **Claude Platform**, un plugin built-in che cerca la documentazione della Claude API direttamente dentro una sessione interattiva — senza aprire il browser o copiare esempi a mano. Disponibile su piani Pro, Max e Ultra, attivo di default:
+
+```bash
+/plugin disable claude-platform@builtin   # disattiva se non serve
+```
+
+E' il secondo mod/plugin built-in dopo "You should know" (v2.1.287, vedi [11.1b](#111b-claude-mods-plugin-con-hook-a-funzione-da-v21287)) a essere bundlato direttamente con l'harness invece che distribuito via marketplace.
+
+<sub>Aggiornato 2026-12-17 via daily what's new. Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349).</sub>
+
+---
+
 ## 11.2 Marketplace ufficiale
 
 - **`claude-plugins-official`** — auto-disponibile, ~101 plugin (mar 2026)
