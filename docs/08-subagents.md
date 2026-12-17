@@ -17,6 +17,8 @@ Subagent = AI assistant specializzato con context window proprio, system prompt 
 
 > "Each subagent runs in its own context window with a custom system prompt, specific tool access, and independent permissions." — [`/en/sub-agents`](https://code.claude.com/docs/en/sub-agents)
 
+> **2026-12-17 (auto-update)**: da v2.1.349, il limite di subagent concorrenti per sessione sale da 20 a 64 (32 con 4 GB di RAM o meno); si personalizza con `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS`. Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 8.1 Dove vivono

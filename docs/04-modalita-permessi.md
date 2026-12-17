@@ -294,6 +294,9 @@ OS-level enforcement su Bash e child processes. Filesystem isolation + network i
 Paths merge across scopes (managed > project > user).
 
 ### Network isolation
+
+> **2026-12-17 (auto-update)**: da v2.1.349, un comando verso un sito non ancora autorizzato fallisce subito invece di restare in attesa; una card a fine turno permette `Ctrl+X O` (consenti una volta) o `Ctrl+X Y` (consenti sempre), poi Claude ritenta. Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349). Vedi anche README "What's new today" del giorno.
+
 ```json
 {
   "sandbox": {

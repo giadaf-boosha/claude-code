@@ -144,6 +144,8 @@ Vedi [4 Modalita' permessi § 4.4](./04-modalita-permessi.md#sandbox).
 >
 > I provider third-party (Bedrock, Vertex, Foundry) rimangono invariati — la disabilitazione si applica solo alla Claude API diretta.
 
+> **2026-12-17 (auto-update)**: da v2.1.348, la nuova env var `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP` fa ripristinare a `claude -p` un `~/.claude.json` danneggiato dal backup piu' recente invece di uscire con errore. Fonte: [GitHub Releases v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348). Vedi anche README "What's new today" del giorno.
+
 ### Worktree
 - `worktree.symlinkDirectories`, `worktree.sparsePaths`
 - **`worktree.baseRef`** (da v2.1.133): `"fresh"` (default) — il worktree si dirama da `origin/<default>`, garantendo uno stato pulito; `"head"` — si dirama dal `HEAD` locale corrente, utile quando si vuole portare il lavoro in corso nel worktree isolato.

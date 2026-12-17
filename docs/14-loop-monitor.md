@@ -159,6 +159,8 @@ Ricevi notifica al completamento, evitando polling esplicito.
 
 Anche il tool `Bash` ha `run_in_background: true` per one-shot wait. Tipicamente Monitor e' meglio per **stream continuo**, run_in_background per **task one-shot lunghi**.
 
+> **2026-12-17 (auto-update)**: da v2.1.349, i comandi Bash con `sleep` lungo non restano piu' bloccati in attesa su nessun provider: passano in background al timeout o al prossimo messaggio inviato. Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 14.3 Esempi pratici

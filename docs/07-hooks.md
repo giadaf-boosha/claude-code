@@ -159,6 +159,8 @@ Conditional `if:` (da v2.1.83): permette di matchare pattern fini-grained dentro
 }
 ```
 
+> **2026-12-17 (auto-update)**: da v2.1.348, l'hook `UserPromptSubmit` riceve ora `attachments` in input: immagini e documenti allegati al prompt, con il path di ogni immagine. Fonte: [GitHub Releases v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348). Vedi anche README "What's new today" del giorno.
+
 ### PostToolUse — output override (da v2.1.121)
 
 I PostToolUse hook possono sostituire l'output restituito a Claude tramite `hookSpecificOutput.updatedToolOutput`. Prima di v2.1.121 era disponibile solo per tool MCP; ora funziona su qualsiasi tool (Bash, Edit, Write, ecc.).

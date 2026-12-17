@@ -107,6 +107,8 @@ Env: `CLAUDE_CODE_DISABLE_AUTO_MEMORY=1`. Default: ON da v2.1.59+.
 
 **Memory tightening (mar 2026, v2.1.79/80)**: il system prompt e' stato aggiornato per **trattare le memorie come storiche**: prima di assumere, Claude verifica contro file/risorse correnti. Questo previene drift quando il codice cambia ma la memory no.
 
+> **2026-12-17 (auto-update)**: da v2.1.348, `MEMORY.md` non viene piu' presentato a Claude come istruzioni da seguire alla lettera, ma come contesto storico — le regole rigide vanno messe in `CLAUDE.md`. Fonte: [GitHub Releases v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348). Vedi anche README "What's new today" del giorno.
+
 ### Layer 4 — Checkpoints (stateful, temporanea)
 **Chi scrive**: Claude Code automaticamente ad ogni edit.
 

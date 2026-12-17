@@ -9,6 +9,13 @@ Il README master mostra **solo l'aggiornamento del giorno corrente**. Quando ne 
 
 **Politica di retention**: ultimi 30 giorni. Le entry piu' vecchie sono cancellate (per evitare crescita illimitata del file). La storia completa resta comunque tracciabile via `git log README.md`.
 
+## 2026-12-15
+
+- **`/eval-builder`** (beta, piani a pagamento): nuovo comando che testa `/code-review` sulle PR passate del repo per misurare se una modifica a `REVIEW.md` migliora davvero la review, prima di adottarla. Fonte: [GitHub Releases v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347). Doc: [docs/03-slash-commands.md](./03-slash-commands.md), [docs/19-changelog.md](./19-changelog.md).
+- **Blocco (non piu' solo conferma) dei comandi `rm` distruttivi**: su macOS, Linux e WSL un controllo rifiuta sempre `rm` che cancellerebbe la home utente, l'intero disco o una cartella di sistema di primo livello, anche dentro script — rafforza la regola introdotta il 20 novembre (v2.1.330). Fonte: [GitHub Releases v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347). Doc: [docs/04-modalita-permessi.md](./04-modalita-permessi.md), [docs/19-changelog.md](./19-changelog.md).
+
+---
+
 ## 2026-12-14
 
 - **`claude mcp add --web`**: aggiunge un server MCP remoto come connector claude.ai direttamente dal terminale (piani a pagamento), senza passare dalla UI web dei settings. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Doc: [docs/10-mcp.md](./10-mcp.md), [docs/19-changelog.md](./19-changelog.md).
