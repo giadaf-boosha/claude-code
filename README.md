@@ -1,19 +1,20 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **15 dicembre 2026, 07:00 CET**.
-> Versione CLI di riferimento: **v2.1.347** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
+> Ultimo aggiornamento: **18 dicembre 2026, 07:00 CET**.
+> Versione CLI di riferimento: **v2.1.352** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-12-15)
+## What's new today (2026-12-18)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-- **`/eval-builder`** (beta, piani a pagamento): nuovo comando che testa `/code-review` sulle PR passate del repo per misurare se una modifica a `REVIEW.md` migliora davvero la review, prima di adottarla. Fonte: [GitHub Releases v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347). Doc: [docs/03-slash-commands.md](./docs/03-slash-commands.md), [docs/19-changelog.md](./docs/19-changelog.md).
-- **Blocco (non piu' solo conferma) dei comandi `rm` distruttivi**: su macOS, Linux e WSL un controllo rifiuta sempre `rm` che cancellerebbe la home utente, l'intero disco o una cartella di sistema di primo livello, anche dentro script — rafforza la regola introdotta il 20 novembre (v2.1.330). Fonte: [GitHub Releases v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347). Doc: [docs/04-modalita-permessi.md](./docs/04-modalita-permessi.md), [docs/19-changelog.md](./docs/19-changelog.md).
+- **Sottoscrizioni a eventi MCP** (beta, Pro/Max/Ultra): un server MCP puo' ora spingere eventi a Claude invece di aspettare una tool call, riducendo il polling. Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349). Doc: [docs/10-mcp.md](./docs/10-mcp.md), [docs/19-changelog.md](./docs/19-changelog.md).
+- **Permessi MCP a livello di parametro**: una regola di permesso puo' ora vincolare un singolo parametro di un tool MCP (es. `mcp__github__create_pull_request(repo:acme*)`), non solo il tool intero. Fonte: [GitHub Releases v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352). Doc: [docs/10-mcp.md](./docs/10-mcp.md), [docs/04-modalita-permessi.md](./docs/04-modalita-permessi.md), [docs/19-changelog.md](./docs/19-changelog.md).
+- **`/code-review --stack`**: nuovo flag che rivede un branch e tutti i branch su cui e' stackato in un unico run, raggruppando i risultati per branch (con `--comment`, ogni finding va sulla PR del branch corrispondente). Fonte: [GitHub Releases v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352). Doc: [docs/03-slash-commands.md](./docs/03-slash-commands.md), [docs/19-changelog.md](./docs/19-changelog.md).
 
 ---
 

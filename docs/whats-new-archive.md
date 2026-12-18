@@ -9,6 +9,13 @@ Il README master mostra **solo l'aggiornamento del giorno corrente**. Quando ne 
 
 **Politica di retention**: ultimi 30 giorni. Le entry piu' vecchie sono cancellate (per evitare crescita illimitata del file). La storia completa resta comunque tracciabile via `git log README.md`.
 
+## 2026-12-15
+
+- **`/eval-builder`** (beta, piani a pagamento): nuovo comando che testa `/code-review` sulle PR passate del repo per misurare se una modifica a `REVIEW.md` migliora davvero la review, prima di adottarla. Fonte: [GitHub Releases v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347). Doc: [docs/03-slash-commands.md](./03-slash-commands.md), [docs/19-changelog.md](./19-changelog.md).
+- **Blocco (non piu' solo conferma) dei comandi `rm` distruttivi**: su macOS, Linux e WSL un controllo rifiuta sempre `rm` che cancellerebbe la home utente, l'intero disco o una cartella di sistema di primo livello, anche dentro script — rafforza la regola introdotta il 20 novembre (v2.1.330). Fonte: [GitHub Releases v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347). Doc: [docs/04-modalita-permessi.md](./04-modalita-permessi.md), [docs/19-changelog.md](./19-changelog.md).
+
+---
+
 ## 2026-12-14
 
 - **`claude mcp add --web`**: aggiunge un server MCP remoto come connector claude.ai direttamente dal terminale (piani a pagamento), senza passare dalla UI web dei settings. Fonte: [GitHub Releases v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335). Doc: [docs/10-mcp.md](./10-mcp.md), [docs/19-changelog.md](./19-changelog.md).
@@ -245,14 +252,6 @@ Le uniche release nella finestra (v2.1.290, 5 ott; v2.1.291, 6 ott) restano sott
 > Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
 
 L'unica release nella finestra (v2.1.289, 3 ott) resta sotto la soglia editoriale: estensioni dell'API mod per gli agenti teammate (`agent.spawn`, id agente unico tra gli hook event, stati idle/waiting in `$.agent.list()`), oltre una ventina di fix su plugin/mod (hot reload, pannelli, Box con border style ignoto, regioni che crescono senza altezza), sandbox auto-allow su variabili d'ambiente espanse nei comandi Bash e artifact pubblicati che si bloccavano su `<script>` non chiusi annidati. Nessun annuncio Anthropic blog dedicato su Claude Code nelle ultime 24 ore; nessun nuovo slash command, tool primitivo o post team rilevante nelle ultime 24-48 ore. Digest settimanale ufficiale ancora fermo alla Week 37 (7-11 set).
-
----
-
-## 2026-10-03
-
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
-
-L'unica release nella finestra (v2.1.288, 2 ott) resta sotto la soglia editoriale: `$.ui.selection()` per i mod (legge il testo selezionato in fullscreen e la riga di trascrizione associata), `gh api` integrato nelle sessioni cloud senza GitHub CLI, Ctrl+F in Agent View per cercare sessioni per nome, flag `--max-findings <n>|all` per `/code-review`, recovery della bozza con Up dopo Ctrl+C, prompt di ri-autenticazione OAuth quando un server MCP richiede scope aggiuntivo a meta' tool call, oltre una dozzina di fix su resume/compacting, session titles/hook su Mantle o dietro gateway e chiamate MCP duplicate su risultati oltre 16 MB. Nessun annuncio Anthropic blog dedicato su Claude Code nelle ultime 24 ore (l'unico post del 2 ott, sull'investimento da $100M per formare 10.000 ingegneri, non riguarda Claude Code); nessun nuovo slash command, tool primitivo o post team rilevante nelle ultime 24-48 ore. Digest settimanale ufficiale ancora fermo alla Week 37 (7-11 set).
 
 ---
 

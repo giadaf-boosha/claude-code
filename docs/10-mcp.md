@@ -101,6 +101,14 @@ CLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUND=1
 
 ---
 
+## 10.3c Eventi MCP push (beta, da v2.1.349)
+
+Fino a v2.1.348 la comunicazione con un server MCP era sempre pull: Claude parla con un server solo quando chiama uno dei suoi tool. Da v2.1.349 (beta opt-in, piani Pro/Max/Ultra) un server MCP puo' invece **sottoscrivere eventi e spingerli a Claude** senza aspettare una tool call — per esempio un webhook CI che notifica un run completato mentre Claude lavora su altro nella stessa sessione. Riduce il polling che altrimenti servirebbe via Monitor o un `/loop` dedicato solo per controllare se un evento esterno e' successo.
+
+<sub>Aggiornato 2026-12-18 via daily what's new. Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349).</sub>
+
+---
+
 ## 10.4 Scope settings
 
 | Campo | Effetto |
@@ -202,6 +210,10 @@ MCP(server)            // tutti i tool del server
 MCP(server *)          // prefix match
 MCP(server.tool)       // tool specifico
 ```
+
+**Permessi a livello di parametro (da v2.1.352)**: una regola puo' ora vincolare un singolo parametro di un tool MCP invece del tool intero — per esempio `mcp__github__create_pull_request(repo:acme*)` chiede conferma o nega solo quando il parametro `repo` non matcha il pattern, lasciando libere le altre chiamate allo stesso tool.
+
+<sub>Aggiornato 2026-12-18 via daily what's new. Fonte: [GitHub Releases v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352).</sub>
 
 ---
 
