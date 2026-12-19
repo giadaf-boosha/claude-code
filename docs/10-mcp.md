@@ -192,6 +192,14 @@ Settings:
 
 > Fonte: [`/en/channels`](https://code.claude.com/docs/en/channels).
 
+### 10.8b Sottoscrizione a eventi da server MCP (beta, da v2.1.349)
+
+Da v2.1.349 (16 dic 2026) Claude Code puo' **sottoscrivere gli eventi emessi da un server MCP qualsiasi** (opt-in beta, piani Pro/Max/Ultra), un primitivo piu' generale rispetto ai Channels sopra (pensati per plugin canale specifici come Telegram/Discord): qui e' il protocollo MCP stesso a far arrivare l'evento, senza passare da un plugin dedicato. Da v2.1.352 (17 dic) le sottoscrizioni non scadono piu' dopo 30 minuti in sessioni Remote Control, VS Code e Claude Desktop (prima si interrompevano e andavano riattivate).
+
+> Fonte: [`/en/mcp`](https://code.claude.com/docs/en/mcp).
+
+<sub>Aggiornato 2026-12-19 via daily what's new. Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) · [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352).</sub>
+
 ---
 
 ## 10.9 Permission per tool MCP
