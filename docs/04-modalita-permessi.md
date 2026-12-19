@@ -34,6 +34,8 @@ Cycle: `Shift+Tab` → `manual` → `acceptEdits` → `plan`.
 
 CLI: `--permission-mode manual|acceptEdits|plan|auto|dontAsk|bypassPermissions`.
 
+> **2026-12-19 (auto-update)**: v2.1.353 aggiunge la scorciatoia `ctrl+x d` per negare un sito o comando bloccato e passare subito al prompt successivo senza fermarsi. Stessa release: fix di una sandbox mal configurata (es. `false`) che attivava il blocco di tutti i siti su macOS (regressione 2.1.352), e i comandi `find` con `-prune`+`-delete` ora rifiutati perche' cancellavano file nella cartella esclusa. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi anche README "What's new today" del giorno.
+
 > **`AskUserQuestion` (v2.1.200)**: i dialog non auto-continuano piu' dopo timeout idle — richiedono risposta esplicita. Per le sessioni background che si affidavano all'auto-continue: `/config` per riattivarla o strutturare il task per evitare pause.
 
 <sub>Aggiornato 2026-07-04 via daily what's new. Fonte: [GitHub Releases v2.1.200](https://github.com/anthropics/claude-code/releases/tag/v2.1.200).</sub>

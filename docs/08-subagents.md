@@ -17,6 +17,8 @@ Subagent = AI assistant specializzato con context window proprio, system prompt 
 
 > "Each subagent runs in its own context window with a custom system prompt, specific tool access, and independent permissions." — [`/en/sub-agents`](https://code.claude.com/docs/en/sub-agents)
 
+> **2026-12-19 (auto-update)**: fix in v2.1.353 — i subagent in worktree non partono piu' in una cartella vuota dopo che la cartella di avvio di Claude Code viene rinominata o rimossa (regressione 2.1.348). Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 8.1 Dove vivono

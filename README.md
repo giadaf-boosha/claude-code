@@ -1,19 +1,28 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **15 dicembre 2026, 07:00 CET**.
-> Versione CLI di riferimento: **v2.1.347** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
+> Ultimo aggiornamento: **19 dicembre 2026, 07:00 CET**.
+> Versione CLI di riferimento: **v2.1.353** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-12-15)
+## What's new today (2026-12-19)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-- **`/eval-builder`** (beta, piani a pagamento): nuovo comando che testa `/code-review` sulle PR passate del repo per misurare se una modifica a `REVIEW.md` migliora davvero la review, prima di adottarla. Fonte: [GitHub Releases v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347). Doc: [docs/03-slash-commands.md](./docs/03-slash-commands.md), [docs/19-changelog.md](./docs/19-changelog.md).
-- **Blocco (non piu' solo conferma) dei comandi `rm` distruttivi**: su macOS, Linux e WSL un controllo rifiuta sempre `rm` che cancellerebbe la home utente, l'intero disco o una cartella di sistema di primo livello, anche dentro script — rafforza la regola introdotta il 20 novembre (v2.1.330). Fonte: [GitHub Releases v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347). Doc: [docs/04-modalita-permessi.md](./docs/04-modalita-permessi.md), [docs/19-changelog.md](./docs/19-changelog.md).
+- **CLI v2.1.353**: le **skill esposte da server MCP** passano da beta (v2.1.332) a **general availability**, visibili come `server:skill` nel menu `/`. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi [docs/09 § 9.2c](./docs/09-skills.md), [docs/19-changelog.md](./docs/19-changelog.md).
+- **`claude -p --output-format json`** aggiunge `earlier_results`: le risposte dei turni precedenti quando un lavoro in background ne avvia uno nuovo. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi [docs/16-headless-agent-sdk.md](./docs/16-headless-agent-sdk.md).
+- **Nuova scorciatoia `ctrl+x d`**: nega un sito o comando bloccato e passa al prompt successivo senza fermarsi. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi [docs/04 § 4.1](./docs/04-modalita-permessi.md).
+- **Thumbnail immagini nel transcript fullscreen** (Ghostty/kitty): clic per ingrandire, disattivabile con `CLAUDE_CODE_IMAGE_THUMBNAILS=0`. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi [docs/17-ide-surface.md](./docs/17-ide-surface.md).
+- **Avvisi di ritiro per Claude Opus 4.1**: ritiro su Bedrock l'8 gennaio 2027, gia' ritirato su Vertex il 14 settembre 2026 — passare a un altro modello via `/model`. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi [docs/01-snapshot.md](./docs/01-snapshot.md).
+- **`claude doctor`** aggiunge una sezione "Claude in Chrome" che mostra se una policy aziendale lo disabilita, con il nome della policy. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi [docs/18-settings-auth.md](./docs/18-settings-auth.md).
+- **Fix sicurezza**: una configurazione sandbox non valida (es. `false`) attivava la sandbox bloccando tutti i siti su macOS (regressione 2.1.352); risolto. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi [docs/04-modalita-permessi.md](./docs/04-modalita-permessi.md).
+- **Fix Bash tool**: i comandi `find` con `-prune` e `-delete` insieme, che su macOS/Linux cancellavano file nella cartella esclusa, vengono ora rifiutati. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi [docs/04-modalita-permessi.md](./docs/04-modalita-permessi.md).
+- **Fix subagent in worktree**: non partono piu' in una cartella vuota dopo che la cartella di avvio di Claude Code viene rinominata o rimossa (regressione 2.1.348). Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi [docs/08-subagents.md](./docs/08-subagents.md).
+
+> **Nota**: numerose PR della routine daily per il 16-18 dicembre risultano gia' aperte su GitHub ma non ancora mergiate in `main` (vedi anche branch paralleli `claude/intelligent-cori-*`) — main resta fermo a v2.1.347 (15 dic). Questo aggiornamento riparte da li' e copre la finestra 24h richiesta (v2.1.353, 18 dic); v2.1.352 (17 dic) e' appena fuori soglia temporale.
 
 ---
 

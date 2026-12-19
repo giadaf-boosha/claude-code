@@ -17,6 +17,8 @@
 
 **Per il deep-dive**: [00 — Harness overview](./00-harness-overview.md) per il framework concettuale.
 
+> **2026-12-19 (auto-update)**: v2.1.353 aggiunge avvisi di ritiro per Claude Opus 4.1 — ritiro su Bedrock l'8 gennaio 2027, gia' ritirato su Vertex il 14 settembre 2026; passare a un altro modello via `/model`. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 1.1 Versioni e modelli

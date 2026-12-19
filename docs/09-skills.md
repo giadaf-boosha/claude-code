@@ -17,6 +17,8 @@ Skills = Markdown con YAML frontmatter che estendono Claude. Compatibile con [Ag
 
 > Fonte: [`/en/skills`](https://code.claude.com/docs/en/skills).
 
+> **2026-12-19 (auto-update)**: le skill esposte da un server MCP passano da beta (v2.1.332) a **general availability** in v2.1.353 — mostrate come `server:skill` nel menu `/`. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 9.0b Governance: Agent Skills donato alla Agentic AI Foundation (ott 2026)

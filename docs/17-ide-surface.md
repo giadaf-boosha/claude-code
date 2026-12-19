@@ -15,6 +15,8 @@ VS Code, JetBrains, Desktop, Web, Slack, Channels, Remote Control. Tutti i modi 
 
 **Per il deep-dive**: [01 — Snapshot § 1.2 Surface](./01-snapshot.md#12-surface---dove-si-usa-claude-code).
 
+> **2026-12-19 (auto-update)**: v2.1.353 aggiunge thumbnail immagini nel transcript fullscreen (Ghostty/kitty) — clic per ingrandire, disattivabile con `CLAUDE_CODE_IMAGE_THUMBNAILS=0` — e tooltip con l'indirizzo al passaggio del mouse sui link. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 17.1 VS Code
