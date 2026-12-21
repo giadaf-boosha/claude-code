@@ -18,6 +18,8 @@
 
 > Termine attribuito a Dan Shipper (Every) e adottato dal team Claude Code (Boris cita "Compounding Engineering" — vedi [@bcherny](https://x.com/bcherny/status/2007179842928947333)).
 
+> **2026-12-21 (auto-update)**: il blog Anthropic pubblica "The path to an AI-native SDLC: where and how to start" — prerequisiti (team che usa Claude Code ogni settimana, `CLAUDE.md` condiviso corto, build/test a comando singolo) e 3 step per iniziare l'adozione. Fonte: [Claude Resources](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 22.2 Le 3 categorie di compound pattern
