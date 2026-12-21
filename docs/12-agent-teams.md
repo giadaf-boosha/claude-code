@@ -205,6 +205,8 @@ Gli Agent Teams sono coordinamento **interattivo** multi-thread: un lead Claude 
 
 Da giugno 2026, Claude Code introduce gli **Artifacts**: pagine web interattive generate direttamente da una sessione, condivisibili con il team via link privato. La pagina si aggiorna in tempo reale mentre la sessione continua a lavorare.
 
+> **2026-12-21 (auto-update)**: il blog Anthropic racconta come il team Claude Code distingua artifact "ephemeral" (usa e getta, per testare un'ipotesi) da artifact "living" (mantenuti nel tempo, spesso affidati a una routine schedulata che li aggiorna). Fonte: [Claude Resources](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts). Vedi anche README "What's new today" del giorno.
+
 ### Casi d'uso
 - **PR walkthrough**: esposizione visuale dei cambi con commenti inline generati nella sessione
 - **Dashboard di progetto**: stato live task, agenti attivi, metriche
@@ -290,6 +292,8 @@ La versione interna di Claude Tag genera il **65% del codice del product team An
 ## 12.18 Projects redesign: da cartella a conversazione (beta, 17 set 2026)
 
 Anthropic ha ridisegnato **Projects**, la feature che finora era "una cartella con dentro una chat": file caricati + un'unica conversazione. La nuova versione capovolge il modello — **il progetto e' una conversazione persistente**, e Claude vi opera come **coordinatore** invece che come singolo interlocutore.
+
+> **2026-12-21 (auto-update)**: Projects guadagna chiamate vocali in beta per avviare task parlando, storage per progetto 5x (10GB → 50GB su Max/Ultra/Team/Enterprise) e meno interruzioni di auto mode durante il lavoro parallelo. Fonte: [@ClaudeDevs](https://x.com/ClaudeDevs/status/2134024457635373324) (x.com irraggiungibile dalla rete della sessione, ripreso da [AlphaSignal](https://alphasignal.ai/news/anthropic-s-claude-code-projects-cuts-interruptions-by-40-for-parallel-coding)). Vedi anche README "What's new today" del giorno.
 
 ### Come funziona
 

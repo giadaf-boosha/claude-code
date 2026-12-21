@@ -1,20 +1,21 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **19 dicembre 2026, 07:00 CET**.
+> Ultimo aggiornamento: **21 dicembre 2026, 07:00 CET**.
 > Versione CLI di riferimento: **v2.1.353** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-12-19)
+## What's new today (2026-12-21)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
+> Nessuna nuova release CLI nella finestra 19-21 dicembre: l'ultima resta **v2.1.353** (18 dic, gia' coperta), ancora segnata "Latest" su GitHub Releases. Le 3 voci sotto sono un recupero di novita' di meta' dicembre non ancora loggate nel repo (gap del 20 dicembre, routine non girata). x.com irraggiungibile dalla rete della sessione: i post team sono ripresi da fonti secondarie dove non diversamente specificato.
 
-- **Skill da server MCP: da beta a GA**: la feature introdotta in beta il 25 novembre (v2.1.332) diventa generalmente disponibile — un server MCP puo' esporre skill a tutti gli effetti, mostrate come `server:skill` nel menu `/`, su ogni piano. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Doc: [docs/09-skills.md](./docs/09-skills.md#92c-skill-da-server-mcp-ga-da-v21353-beta-da-v21332), [docs/19-changelog.md](./docs/19-changelog.md).
-- **`/code-review --stack`**: nuovo flag che revisiona il branch corrente insieme a tutti quelli su cui e' stacked (Graphite, git-town) in un solo run, con i finding raggruppati per branch; con `--comment` ogni finding va sulla PR del branch giusto. Fonte: [GitHub Releases v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352). Doc: [docs/03-slash-commands.md](./docs/03-slash-commands.md), [docs/19-changelog.md](./docs/19-changelog.md).
-- **Sottoscrizione a eventi da server MCP** (beta, Pro/Max/Ultra): nuovo meccanismo opt-in che fa arrivare a Claude Code gli eventi emessi da un server MCP qualsiasi in tempo reale, oltre al research preview Channels gia' documentato. Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) · [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352). Doc: [docs/10-mcp.md](./docs/10-mcp.md#108b-sottoscrizione-a-eventi-da-server-mcp-beta-da-v21349), [docs/19-changelog.md](./docs/19-changelog.md).
+- **Claude Code Projects: chiamate vocali (beta) e storage 5x**: il progetto cloud (vedi [12.18](./docs/12-agent-teams.md#1218-projects-redesign-da-cartella-a-conversazione-beta-17-set-2026)) guadagna chiamate vocali beta per avviare task parlando, storage per progetto da 10GB a 50GB su Max/Ultra/Team/Enterprise, e meno interruzioni di auto mode durante il lavoro parallelo. Fonte: [@ClaudeDevs](https://x.com/ClaudeDevs/status/2134024457635373324) (ripreso da [AlphaSignal](https://alphasignal.ai/news/anthropic-s-claude-code-projects-cuts-interruptions-by-40-for-parallel-coding)). Vedi [docs/12 §12.18](./docs/12-agent-teams.md#1218-projects-redesign-da-cartella-a-conversazione-beta-17-set-2026).
+- **Blog Anthropic — "Come il team Claude Code usa gli Artifacts"**: distingue artifact "ephemeral" (usa e getta, per testare un'ipotesi o una decisione di design) da artifact "living" (mantenuti nel tempo, spesso affidati a una routine schedulata che li aggiorna). Fonte: [Claude Resources](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts). Vedi [docs/12 §12.16](./docs/12-agent-teams.md#1216-artifacts--pagine-condivise-da-sessione-beta-team--enterprise).
+- **Blog Anthropic — "The path to an AI-native SDLC: where and how to start"**: playbook sui prerequisiti (team che usa Claude Code ogni settimana, `CLAUDE.md` condiviso corto, build e test lanciabili con un comando solo) e sui 3 step per iniziare l'adozione — fissare un target, trovare il collo di bottiglia piu' lungo, risolverlo. Fonte: [Claude Resources](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start). Vedi [docs/22 §22.1](./docs/22-compound-engineering.md#221-da-prompt-a-compound).
 
 ---
 
