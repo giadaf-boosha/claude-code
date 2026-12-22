@@ -263,6 +263,8 @@ await edit(files.trim().split("\n")[0], "maxAttempts: 3", "maxAttempts: 5");
 
 OS-level enforcement su Bash e child processes. Filesystem isolation + network isolation. Riduce permission prompt dell'~84% in uso interno Anthropic.
 
+> **2026-12-22 (auto-update)**: da v2.1.354 il nuovo setting `sandbox.filesystem.ask` elenca i path che i comandi sandboxed non possono aprire finche' non li autorizzi a un prompt di conferma. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Vedi anche README "What's new today" del giorno.
+
 ### Piattaforme
 - **macOS**: Seatbelt (out of the box)
 - **Linux/WSL2**: bubblewrap + socat (`apt-get install bubblewrap socat`). WSL1 NON supportato.

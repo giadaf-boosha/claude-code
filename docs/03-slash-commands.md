@@ -15,6 +15,8 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 
 **Per il deep-dive**: [09 — Skills](./09-skills.md) per come scrivere i tuoi.
 
+> **2026-12-22 (auto-update)**: v2.1.354 corregge `/code-review --base <branch>` che spesso revisionava quel branch invece delle tue modifiche (regressione v2.1.349), e `/usage` Stats che mostrava i totali token 2-3 volte troppo alti. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 3.1 Tabella completa
