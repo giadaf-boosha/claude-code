@@ -1,20 +1,19 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **19 dicembre 2026, 07:00 CET**.
-> Versione CLI di riferimento: **v2.1.353** · Modello default **Opus 5.5** (Pro/Max/Team) · Sonnet **5.5** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
+> Ultimo aggiornamento: **22 dicembre 2026, 07:00 CET**.
+> Versione CLI di riferimento: **v2.1.354** · Modello default **Opus 5.6** (Pro/Max/Team; Enterprise e gateway Claude apps restano per ora su Opus 5.5 finche' un admin non abilita i nuovi modelli) · Sonnet **5.6** (Free/Pro) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (invariato).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-12-19)
+## What's new today (2026-12-22)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-- **Skill da server MCP: da beta a GA**: la feature introdotta in beta il 25 novembre (v2.1.332) diventa generalmente disponibile — un server MCP puo' esporre skill a tutti gli effetti, mostrate come `server:skill` nel menu `/`, su ogni piano. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Doc: [docs/09-skills.md](./docs/09-skills.md#92c-skill-da-server-mcp-ga-da-v21353-beta-da-v21332), [docs/19-changelog.md](./docs/19-changelog.md).
-- **`/code-review --stack`**: nuovo flag che revisiona il branch corrente insieme a tutti quelli su cui e' stacked (Graphite, git-town) in un solo run, con i finding raggruppati per branch; con `--comment` ogni finding va sulla PR del branch giusto. Fonte: [GitHub Releases v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352). Doc: [docs/03-slash-commands.md](./docs/03-slash-commands.md), [docs/19-changelog.md](./docs/19-changelog.md).
-- **Sottoscrizione a eventi da server MCP** (beta, Pro/Max/Ultra): nuovo meccanismo opt-in che fa arrivare a Claude Code gli eventi emessi da un server MCP qualsiasi in tempo reale, oltre al research preview Channels gia' documentato. Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) · [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352). Doc: [docs/10-mcp.md](./docs/10-mcp.md#108b-sottoscrizione-a-eventi-da-server-mcp-beta-da-v21349), [docs/19-changelog.md](./docs/19-changelog.md).
+- **Claude Opus 5.6 e Claude Sonnet 5.6**: nuovi modelli di default in Claude Code sulla maggior parte dei piani (stesso pricing dei predecessori), piu' accurati su vision/front-end/chart reading (Opus) e piu' affidabile su task ad alto volume (Sonnet, nuovo default Free); Enterprise e gateway Claude apps restano per ora su 5.5. Fonte: [Anthropic blog](https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6) · [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Doc: [docs/01-snapshot.md](./docs/01-snapshot.md), [docs/05-fast-mode-1m-context.md](./docs/05-fast-mode-1m-context.md#513-claude-opus-56--claude-sonnet-56-da-v21354), [docs/19-changelog.md](./docs/19-changelog.md).
+- **Trasferimento file con i connector**: Claude Code puo' ora inviare file locali a un connector e salvare i file che un connector restituisce, su terminale, VS Code e desktop app (dietro admin toggle su Team/Enterprise). Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Doc: [docs/10-mcp.md](./docs/10-mcp.md#103c-trasferimento-file-con-i-connector-da-v21354), [docs/19-changelog.md](./docs/19-changelog.md).
 
 ---
 

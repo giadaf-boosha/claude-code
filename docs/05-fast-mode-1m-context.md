@@ -3,7 +3,7 @@
 > 📍 [README](../README.md) → [Workflow](../README.md#workflow) → **05 Fast mode + 1M context**
 > 🔧 Operational · 🟡 Intermediate
 
-Feature legate ai modelli: il **fast mode** (Opus 5 e Opus 4.8 di default, da v2.1.219), il **context window da 1M token GA**, gli **effort level** (default `high`, `xhigh` per i task piu' duri, piu' `ultracode`), **Claude Opus 5** come nuovo modello premium (v2.1.219, 24 lug 2026), **Claude Fable 5** come primo modello Mythos-class disponibile pubblicamente (v2.1.170), **Claude Sonnet 5** come modello di default (v2.1.197, 30 giu 2026), **Claude Opus 5.5** come nuovo modello Opus di default, con Pro e Team Standard che passano da Sonnet a Opus (v2.1.280, 22 set 2026), la famiglia **Claude 5.5** completata da Sonnet 5.5 (v2.1.284, 28 set 2026) e **Haiku 5.5** (v2.1.293, 7 ott 2026), e **Claude Fable 5.2** come nuovo modello Fable di default (v2.1.321, 9 nov 2026).
+Feature legate ai modelli: il **fast mode** (Opus 5 e Opus 4.8 di default, da v2.1.219), il **context window da 1M token GA**, gli **effort level** (default `high`, `xhigh` per i task piu' duri, piu' `ultracode`), **Claude Opus 5** come nuovo modello premium (v2.1.219, 24 lug 2026), **Claude Fable 5** come primo modello Mythos-class disponibile pubblicamente (v2.1.170), **Claude Sonnet 5** come modello di default (v2.1.197, 30 giu 2026), **Claude Opus 5.5** come nuovo modello Opus di default, con Pro e Team Standard che passano da Sonnet a Opus (v2.1.280, 22 set 2026), la famiglia **Claude 5.5** completata da Sonnet 5.5 (v2.1.284, 28 set 2026) e **Haiku 5.5** (v2.1.293, 7 ott 2026), **Claude Fable 5.2** come nuovo modello Fable di default (v2.1.321, 9 nov 2026), e **Claude Opus 5.6 + Claude Sonnet 5.6** come nuovi modelli di default sulla maggior parte dei piani (v2.1.354, 21 dic 2026).
 
 ## Cosa e' concettualmente
 
@@ -377,6 +377,36 @@ v2.1.293 (7 ottobre 2026). `claude-haiku-5-5` diventa il **nuovo modello Haiku d
 Haiku 4.5 resta selezionabile via `/model claude-haiku-4-5`. Haiku 5.5 e' indicato per i sub-agent Claude Code su task ristretti (es. `Explore`, riassunti di contesto) dove Opus 5.5/Sonnet 5.5 sarebbero sovradimensionati — vedi [8](./08-subagents.md) per la configurazione del modello dei sub-agent.
 
 <sub>Aggiornato 2026-10-08 via daily what's new. Fonte: [Anthropic](https://www.anthropic.com/claude-haiku-5-5) · [GitHub Releases v2.1.293](https://github.com/anthropics/claude-code/releases/tag/v2.1.293).</sub>
+
+---
+
+## 5.13 Claude Opus 5.6 + Claude Sonnet 5.6 (da v2.1.354)
+
+### Annunciato
+v2.1.354 (21 dicembre 2026). `claude-opus-5-6` e `claude-sonnet-5-6` diventano i **nuovi modelli di default** in Claude Code sulla maggior parte dei piani e provider, sostituendo Opus 5.5 ([5.10](#510-claude-opus-55-da-v21280)) e Sonnet 5.5 ([5.11](#511-claude-sonnet-55-da-v21284)) senza cambio di pricing. Opus 5.6 e' "piu' scrupoloso" del predecessore — legge le fonti piu' a fondo e controlla di piu' il proprio lavoro — con miglioramenti su vision, ragionamento spaziale, front-end, lettura di chart/documenti densi e creazione di modelli 3D (73,0% su Terminal-Bench 4.1 contro il 69,2% di Opus 5.5). Sonnet 5.6 e' piu' affidabile su task ad alto volume e diventa il nuovo default sul piano Free.
+
+### Come si usa in Claude Code
+```bash
+/model claude-opus-5-6     # esplicito
+/model claude-sonnet-5-6   # esplicito
+/model claude-opus-5-5     # per restare sul predecessore
+```
+
+### Caratteristiche principali
+| Caratteristica | Opus 5.6 | Sonnet 5.6 |
+|---|---|---|
+| Model ID | `claude-opus-5-6` | `claude-sonnet-5-6` |
+| Context window | 1M token | 1M token |
+| Pricing | $4/MTok input, $20/MTok output (invariato vs Opus 5.5) | $2/MTok input, $10/MTok output (invariato vs Sonnet 5.5) |
+| Fast mode | $8/$40 per MTok, solo Google Cloud per ora (rollout nativo Claude Platform "in arrivo") | — |
+| Terminal-Bench 4.1 | 73,0% (Opus 5.5: 69,2%) | — |
+| Effort di partenza | `medium` (non eredita l'`/effort` salvato su Opus 5.5) | `medium` (non eredita l'`/effort` salvato su Sonnet 5.5) |
+| Nota costi Claude Code | — | Richiama piu' tool per default: ~10% piu' costoso per task rispetto a Sonnet 5.5; `/effort low` riduce il costo |
+
+### Relazione con la 5.5 e disponibilita' per piano
+Opus 5.5 e Sonnet 5.5 restano selezionabili via `/model` e sono ancora il default sui provider/piani che non hanno ancora la 5.6: gateway **Claude apps** (resta su 5.5 finche' non vengono elencati in `models`), **Enterprise** (serve un admin che abilita i nuovi modelli; nel frattempo resta su 5.5), **Amazon Bedrock Mantle** (non ancora disponibile) e alcune region EU/Giappone/Australia su Bedrock standard. Per fissare un modello specifico: `ANTHROPIC_DEFAULT_OPUS_MODEL` / `ANTHROPIC_DEFAULT_SONNET_MODEL`.
+
+<sub>Aggiornato 2026-12-22 via daily what's new. Fonte: [Anthropic blog](https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6) · [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354).</sub>
 
 ---
 

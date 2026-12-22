@@ -9,6 +9,14 @@ Il README master mostra **solo l'aggiornamento del giorno corrente**. Quando ne 
 
 **Politica di retention**: ultimi 30 giorni. Le entry piu' vecchie sono cancellate (per evitare crescita illimitata del file). La storia completa resta comunque tracciabile via `git log README.md`.
 
+## 2026-12-19
+
+- **Skill da server MCP: da beta a GA**: la feature introdotta in beta il 25 novembre (v2.1.332) diventa generalmente disponibile — un server MCP puo' esporre skill a tutti gli effetti, mostrate come `server:skill` nel menu `/`, su ogni piano. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Doc: [docs/09-skills.md](./09-skills.md#92c-skill-da-server-mcp-ga-da-v21353-beta-da-v21332), [docs/19-changelog.md](./19-changelog.md).
+- **`/code-review --stack`**: nuovo flag che revisiona il branch corrente insieme a tutti quelli su cui e' stacked (Graphite, git-town) in un solo run, con i finding raggruppati per branch; con `--comment` ogni finding va sulla PR del branch giusto. Fonte: [GitHub Releases v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352). Doc: [docs/03-slash-commands.md](./03-slash-commands.md), [docs/19-changelog.md](./19-changelog.md).
+- **Sottoscrizione a eventi da server MCP** (beta, Pro/Max/Ultra): nuovo meccanismo opt-in che fa arrivare a Claude Code gli eventi emessi da un server MCP qualsiasi in tempo reale, oltre al research preview Channels gia' documentato. Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) · [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352). Doc: [docs/10-mcp.md](./10-mcp.md#108b-sottoscrizione-a-eventi-da-server-mcp-beta-da-v21349), [docs/19-changelog.md](./19-changelog.md).
+
+---
+
 ## 2026-12-15
 
 - **`/eval-builder`** (beta, piani a pagamento): nuovo comando che testa `/code-review` sulle PR passate del repo per misurare se una modifica a `REVIEW.md` migliora davvero la review, prima di adottarla. Fonte: [GitHub Releases v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347). Doc: [docs/03-slash-commands.md](./03-slash-commands.md), [docs/19-changelog.md](./19-changelog.md).

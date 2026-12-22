@@ -101,6 +101,20 @@ CLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUND=1
 
 ---
 
+## 10.3c Trasferimento file con i connector (da v2.1.354)
+
+Da v2.1.354 (21 dicembre 2026) Claude Code puo' scambiare file direttamente con i connector che lo supportano, non solo chiamarne i tool:
+
+- **Invio**: Claude puo' allegare un file locale a un connector; chiede conferma la prima volta per ciascun connector. Disponibile su terminale, VS Code e desktop app — non su `-p`.
+- **Ricezione**: i file che un connector restituisce vengono salvati in `connector-downloads` sotto `~/.claude/projects`, pronti per essere letti o referenziati nella sessione.
+- Su piani **Team/Enterprise** la feature e' off di default: un admin deve abilitare "File transfers" per l'organizzazione.
+
+Utile per workflow dove un connector (es. Drive, un tool interno) produce o consuma file binari che un tool MCP testuale non potrebbe scambiare comodamente.
+
+<sub>Aggiornato 2026-12-22 via daily what's new. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354).</sub>
+
+---
+
 ## 10.4 Scope settings
 
 | Campo | Effetto |
