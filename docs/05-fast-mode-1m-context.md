@@ -292,6 +292,8 @@ Opus 4.7 e' stato rimosso da Fast mode: da v2.1.219 `/fast` copre **Opus 5** e O
 
 ## 5.10 Claude Opus 5.5 (da v2.1.280)
 
+> **2026-12-22 (auto-update)**: da v2.1.354 (21 dicembre) **Opus 5.6** e **Sonnet 5.6** diventano i nuovi modelli di default (1M context, pricing piu' basso dei 5.5); l'effort riparte da `medium` e le impostazioni salvate su 5.5 non si riportano. Per restare su 5.5: `/model claude-opus-5-5` o `ANTHROPIC_DEFAULT_OPUS_MODEL`/`ANTHROPIC_DEFAULT_SONNET_MODEL`. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Vedi anche README "What's new today" del giorno.
+
 ### Annunciato
 v2.1.280 (22 settembre 2026). `claude-opus-5-5` diventa il **nuovo modello Opus di default** in Claude Code e nella Claude app (incluso Cowork), su Pro, Max e Team. E' il primo modello della nuova famiglia Claude 5.5: performa al livello di Fable 5.1 sulla gran parte dei task, con output oltre il 30% piu' veloce e un costo di esercizio il 40% piu' basso di Opus 5. Contestualmente, il modello di default su **Pro e Team Standard passa da Sonnet a Opus**, allineandosi a Max/Team Premium/Enterprise.
 

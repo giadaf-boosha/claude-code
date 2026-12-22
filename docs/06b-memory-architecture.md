@@ -82,6 +82,9 @@ paths:
 **Use case**: regole di sicurezza per `auth/`, regole di style per `frontend/`, deprecation rules per `legacy/`.
 
 ### Layer 3 — Auto-memory (appresa, dinamica)
+
+> **2026-12-22 (auto-update)**: da v2.1.354 un avviso a startup e una riga in `/status` segnalano quando `MEMORY.md` supera il limite di caricamento (200 righe / 25KB). Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Vedi anche README "What's new today" del giorno.
+
 **Chi scrive**: Claude (al volo durante sessioni).
 
 **Cosa contiene**: pattern del progetto, build commands, debugging insights, learnings.
