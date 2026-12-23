@@ -311,6 +311,8 @@ Paths merge across scopes (managed > project > user).
 - `allowUnixSockets`, `allowMachLookup`, `allowLocalBinding`
 - `allowUnsandboxedCommands: false` per blockare escape hatch
 
+> **2026-12-23 (auto-update)**: da v2.1.354, `sandbox.filesystem.ask` elenca percorsi che un comando sandboxed non puo' aprire finche' non li approvi su un prompt dedicato (via di mezzo tra `allowRead`/`denyRead` sempre attivi e un blocco totale). Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Vedi anche README "What's new today" del giorno.
+
 ### Open source runtime
 ```bash
 npx @anthropic-ai/sandbox-runtime <command>

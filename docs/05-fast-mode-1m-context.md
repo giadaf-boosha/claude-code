@@ -122,6 +122,8 @@ v2.1.111 (16 aprile 2026). `claude-opus-4-7` con effort `xhigh` (tra `high` e `m
 /effort auto                           # auto-pick
 ```
 
+> **2026-12-23 (auto-update)**: da v2.1.354, Shift+Up/Down cambia l'effort level al volo senza passare da `/effort` (su Apple Terminal: Ctrl+X poi `=`/`-`), solo sui modelli piu' recenti e sui cloud provider, non sul gateway Claude apps o sulla Claude API con telemetria disattivata. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Vedi anche README "What's new today" del giorno.
+
 Su Opus 4.8 l'effort di **default e' `high`**; `xhigh` (tra `high` e `max`) e' pensato per i task piu' duri. Oltre a questi esiste **`ultracode`** = `xhigh` + orchestrazione workflow automatica (vedi [./24-workflows.md](./24-workflows.md)).
 
 Default da v2.1.117: `high` per Pro/Max su Opus 4.6 + Sonnet 4.6.
@@ -377,6 +379,8 @@ v2.1.293 (7 ottobre 2026). `claude-haiku-5-5` diventa il **nuovo modello Haiku d
 Haiku 4.5 resta selezionabile via `/model claude-haiku-4-5`. Haiku 5.5 e' indicato per i sub-agent Claude Code su task ristretti (es. `Explore`, riassunti di contesto) dove Opus 5.5/Sonnet 5.5 sarebbero sovradimensionati — vedi [8](./08-subagents.md) per la configurazione del modello dei sub-agent.
 
 <sub>Aggiornato 2026-10-08 via daily what's new. Fonte: [Anthropic](https://www.anthropic.com/claude-haiku-5-5) · [GitHub Releases v2.1.293](https://github.com/anthropics/claude-code/releases/tag/v2.1.293).</sub>
+
+> **2026-12-23 (auto-update)**: Claude Opus 5.6 e Claude Sonnet 5.6 diventano i modelli di default su gran parte di piani e provider (v2.1.354, 21 dic): stesso pricing dei predecessori ($4/$20 e $2/$10 per MTok), 1M context, effort che riparte da `medium` (non piu' ereditato da 5.5). Sonnet 5.6 costa pero' in media ~10% in piu' di default in Claude Code, perche' porta piu' tool in context. Fonte: [Anthropic](https://www.anthropic.com/news/claude-opus-5-6) · [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Vedi anche README "What's new today" del giorno.
 
 ---
 

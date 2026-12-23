@@ -8,13 +8,18 @@
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-12-19)
+## What's new today (2026-12-23)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
+> _Aggiornamento retroattivo sulla finestra 19-23 dicembre (nessun run quotidiano nel mezzo, versioni v2.1.354→v2.1.357)._
 
-- **Skill da server MCP: da beta a GA**: la feature introdotta in beta il 25 novembre (v2.1.332) diventa generalmente disponibile — un server MCP puo' esporre skill a tutti gli effetti, mostrate come `server:skill` nel menu `/`, su ogni piano. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Doc: [docs/09-skills.md](./docs/09-skills.md#92c-skill-da-server-mcp-ga-da-v21353-beta-da-v21332), [docs/19-changelog.md](./docs/19-changelog.md).
-- **`/code-review --stack`**: nuovo flag che revisiona il branch corrente insieme a tutti quelli su cui e' stacked (Graphite, git-town) in un solo run, con i finding raggruppati per branch; con `--comment` ogni finding va sulla PR del branch giusto. Fonte: [GitHub Releases v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352). Doc: [docs/03-slash-commands.md](./docs/03-slash-commands.md), [docs/19-changelog.md](./docs/19-changelog.md).
-- **Sottoscrizione a eventi da server MCP** (beta, Pro/Max/Ultra): nuovo meccanismo opt-in che fa arrivare a Claude Code gli eventi emessi da un server MCP qualsiasi in tempo reale, oltre al research preview Channels gia' documentato. Fonte: [GitHub Releases v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) · [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352). Doc: [docs/10-mcp.md](./docs/10-mcp.md#108b-sottoscrizione-a-eventi-da-server-mcp-beta-da-v21349), [docs/19-changelog.md](./docs/19-changelog.md).
+- **Claude Opus 5.6 e Claude Sonnet 5.6** diventano i modelli di default su gran parte di piani e provider (v2.1.354, 21 dic): stesso pricing dei predecessori ($4/$20 e $2/$10 per MTok), 1M context, effort che riparte da `medium`. Fonte: [Anthropic](https://www.anthropic.com/news/claude-opus-5-6) · [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Doc: [docs/05-fast-mode-1m-context.md](./docs/05-fast-mode-1m-context.md), [docs/19-changelog.md](./docs/19-changelog.md).
+- **Sonnet 5.6 costa in media ~10% in piu' di default in Claude Code**: porta piu' tool in context rispetto a Sonnet 5.5 (nota dal blog Anthropic). Fonte: [Anthropic](https://www.anthropic.com/news/claude-opus-5-6). Doc: [docs/05-fast-mode-1m-context.md](./docs/05-fast-mode-1m-context.md).
+- **Trasferimento file verso/da connector** (terminale, VS Code, desktop app; non `-p`): conferma al primo file per ogni connector; i file ricevuti si salvano in `connector-downloads` sotto `~/.claude/projects`. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Doc: [docs/10-mcp.md](./docs/10-mcp.md).
+- **`sandbox.filesystem.ask`**: nuovo setting che blocca un comando sandboxed finche' non confermi l'accesso a un percorso specifico. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Doc: [docs/04-modalita-permessi.md](./docs/04-modalita-permessi.md).
+- **Shift+Up/Down cambia l'effort level** al volo (Apple Terminal: Ctrl+X poi `=`/`-`), solo sui modelli piu' recenti su cloud provider. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Doc: [docs/05-fast-mode-1m-context.md](./docs/05-fast-mode-1m-context.md).
+- **Avviso quando `MEMORY.md` supera 200 righe/25KB**: startup warning e riga in `/status` per il cap di auto-memory gia' documentato. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Doc: [docs/06-claude-md-memory.md](./docs/06-claude-md-memory.md).
+- **v2.1.355, v2.1.356, v2.1.357** (22-23 dic): solo bug fix e affidabilita', nessuna voce editoriale. Fonte: [GitHub Releases](https://github.com/anthropics/claude-code/releases). Doc: n/a.
 
 ---
 

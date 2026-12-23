@@ -241,6 +241,8 @@ Esempio: server GitHub remoto, Linear, Asana, Notion, Atlassian.
 
 ---
 
+> **2026-12-23 (auto-update)**: da v2.1.354, Claude puo' inviare file locali a un connector che li supporta (terminale, VS Code, desktop app; non `-p`) e salvare i file che un connector offre in `connector-downloads` sotto `~/.claude/projects` — chiede conferma al primo file per ogni connector. Su piani Team/Enterprise un owner deve attivare "File transfers". Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Vedi anche README "What's new today" del giorno.
+
 ## 10.12 Tips operative
 
 1. **MCP > custom CLI tool** quando il tool serve a piu' Claude Code session.

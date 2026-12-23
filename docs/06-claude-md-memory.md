@@ -114,6 +114,8 @@ Cosa caricare e' deciso dal motore di context engineering, non da te (vedi anche
 ### Cosa fa
 Claude scrive memorie persistenti (file markdown) in `~/.claude/projects/<project-key>/memory/`. Il file index e' `MEMORY.md`. Le prime 200 righe (cap 25KB) sono caricate **automaticamente** ogni sessione di quel progetto. Topic file (`debugging.md`, `architecture.md`) sono lazy-loaded on demand.
 
+> **2026-12-23 (auto-update)**: da v2.1.354, Claude Code mostra un warning allo startup e una riga in `/status` quando `MEMORY.md` supera il cap di 200 righe/25KB gia' documentato sopra, cosi' l'eccesso (non caricato automaticamente) non passa piu' inosservato. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Vedi anche README "What's new today" del giorno.
+
 ### Locations
 ```
 ~/.claude/projects/<sanitized-cwd>/memory/
