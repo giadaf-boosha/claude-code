@@ -286,12 +286,15 @@ OS-level enforcement su Bash e child processes. Filesystem isolation + network i
       "allowWrite": ["/Users/me/repo/**"],
       "denyWrite": ["/Users/me/repo/.env"],
       "allowRead": ["/Users/me/configs/**"],
-      "denyRead": []
+      "denyRead": [],
+      "ask": ["~/.ssh/**"]
     }
   }
 }
 ```
-Paths merge across scopes (managed > project > user).
+Paths merge across scopes (managed > project > user). Da **v2.1.354**, `sandbox.filesystem.ask` aggiunge una terza via tra `allow` e `deny`: i path elencati restano chiusi ai comandi sandboxed finche' non li approvi esplicitamente a un prompt — utile per path sensibili come `~/.ssh` che non vuoi ne' sempre negare ne' sempre concedere.
+
+<sub>Aggiornato 2026-12-23 via daily what's new. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) · [code.claude.com/docs/en/changelog](https://code.claude.com/docs/en/changelog). Vedi anche [docs/19-changelog.md](./19-changelog.md).</sub>
 
 ### Network isolation
 ```json

@@ -119,6 +119,9 @@ Cronologia compatta (per dettaglio vedi [19-changelog.md](./19-changelog.md)):
 | 22 set 2026 | v2.1.280 — **Claude Opus 5.5** diventa il nuovo modello Opus di default; Pro e Team Standard passano da Sonnet a Opus come default — vedi [05.10](./05-fast-mode-1m-context.md#510-claude-opus-55-da-v21280) |
 | 28 set 2026 | v2.1.284 — **Claude Sonnet 5.5** diventa il nuovo modello Sonnet di default sulla Claude API e in Claude Code — vedi [05.11](./05-fast-mode-1m-context.md#511-claude-sonnet-55-da-v21284) |
 | 7 ott 2026 | v2.1.293 — **Claude Haiku 5.5** diventa il nuovo modello Haiku di default, terzo e ultimo tassello della famiglia Claude 5.5 — vedi [05.12](./05-fast-mode-1m-context.md#512-claude-haiku-55-da-v21293) |
+| 21 dic 2026 | v2.1.354 — **Claude Opus 5.6 e Sonnet 5.6** diventano i nuovi modelli di default (Opus e Sonnet), 1M context, pricing piu' basso, effort di default `medium` — vedi [05.13](./05-fast-mode-1m-context.md#513-claude-opus-56-e-sonnet-56-da-v21354) |
+
+<sub>Aggiornato 2026-12-23 via daily what's new. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) · [code.claude.com/docs/en/changelog](https://code.claude.com/docs/en/changelog).</sub>
 
 <sub>Aggiornato 2026-10-08 via daily what's new. Fonte: [Anthropic](https://www.anthropic.com/claude-haiku-5-5) · [GitHub Releases v2.1.293](https://github.com/anthropics/claude-code/releases/tag/v2.1.293).</sub>
 

@@ -101,6 +101,16 @@ CLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUND=1
 
 ---
 
+## 10.3c Invio file locali ai connector (beta, da v2.1.354)
+
+Da v2.1.354, Claude Code puo' mandare un file del progetto direttamente a un connector che supporta l'invio — terminale, VS Code e desktop app (non disponibile in `-p`). Alla prima richiesta verso ciascun connector Claude chiede conferma prima di procedere; sui piani Team ed Enterprise un owner deve prima abilitare **File transfers** nei settings dell'organizzazione. Non funziona con API key diretta o via cloud provider (Bedrock, Vertex, Foundry).
+
+Simmetricamente, i file che un connector restituisce (report generati, export, allegati) si salvano in `~/.claude/projects/<progetto>/connector-downloads`, con la stessa richiesta di conferma e lo stesso requisito **File transfers** su Team/Enterprise. I connector custom e i server MCP aggiunti manualmente non supportano (ancora) l'invio/ricezione file — la feature riguarda i connector claude.ai di prima parte.
+
+<sub>Aggiornato 2026-12-23 via daily what's new. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) · [code.claude.com/docs/en/changelog](https://code.claude.com/docs/en/changelog). Vedi anche [docs/19-changelog.md](./19-changelog.md).</sub>
+
+---
+
 ## 10.4 Scope settings
 
 | Campo | Effetto |
