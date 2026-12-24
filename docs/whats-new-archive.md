@@ -9,6 +9,14 @@ Il README master mostra **solo l'aggiornamento del giorno corrente**. Quando ne 
 
 **Politica di retention**: ultimi 30 giorni. Le entry piu' vecchie sono cancellate (per evitare crescita illimitata del file). La storia completa resta comunque tracciabile via `git log README.md`.
 
+## 2026-12-23
+
+- **Claude Opus 5.6 e Sonnet 5.6**: diventano i nuovi modelli di default (Opus e Sonnet), stesso context 1M ma pricing piu' basso ($4/$20 e $2/$10 per MTok); l'effort di default parte ora da medium, Enterprise resta su 5.5 finche' un admin non abilita i nuovi modelli. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) · [code.claude.com/docs/en/changelog](https://code.claude.com/docs/en/changelog). Doc: [docs/05-fast-mode-1m-context.md](./05-fast-mode-1m-context.md#513-claude-opus-56-e-sonnet-56-da-v21354), [docs/01-snapshot.md](./01-snapshot.md), [docs/19-changelog.md](./19-changelog.md).
+- **Invio file locali ai connector** (beta): Claude Code puo' ora mandare un file del progetto a un connector che lo supporta (terminale, VS Code, desktop app), con conferma alla prima richiesta per connector; i file ricevuti dal connector si salvano in `connector-downloads`. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Doc: [docs/10-mcp.md](./10-mcp.md#103c-invio-file-locali-ai-connector-beta-da-v21354), [docs/19-changelog.md](./19-changelog.md).
+- **`sandbox.filesystem.ask`**: nuovo setting sandbox che mette in pausa con un prompt l'accesso a path sensibili (es. `~/.ssh`) invece di negarli o concederli sempre, finche' non li approvi esplicitamente. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Doc: [docs/04-modalita-permessi.md](./04-modalita-permessi.md#sandbox), [docs/19-changelog.md](./19-changelog.md).
+
+---
+
 ## 2026-12-19
 
 - **Skill da server MCP: da beta a GA**: la feature introdotta in beta il 25 novembre (v2.1.332) diventa generalmente disponibile — un server MCP puo' esporre skill a tutti gli effetti, mostrate come `server:skill` nel menu `/`, su ogni piano. Fonte: [GitHub Releases v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353). Doc: [docs/09-skills.md](./09-skills.md#92c-skill-da-server-mcp-ga-da-v21353-beta-da-v21332), [docs/19-changelog.md](./19-changelog.md).
