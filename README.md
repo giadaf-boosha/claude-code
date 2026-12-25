@@ -1,20 +1,18 @@
 # Claude Code — Guida (5 maggio 2026)
 
 > Reference completa di Claude Code (CLI, IDE, Web, Desktop, SDK) curata da [Boosha AI](https://boosha.it).
-> Ultimo aggiornamento: **23 dicembre 2026, 07:00 CET**.
-> Versione CLI di riferimento: **v2.1.357** · Modello default **Opus 5.6** (Pro/Max/Team; Enterprise resta su 5.5 finche' un admin non abilita 5.6) · Sonnet **5.6** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
+> Ultimo aggiornamento: **25 dicembre 2026, 07:00 CET**.
+> Versione CLI di riferimento: **v2.1.358** · Modello default **Opus 5.6** (Pro/Max/Team; Enterprise resta su 5.5 finche' un admin non abilita 5.6) · Sonnet **5.6** (Free/Pro; nuovo default anche su Claude API) · Premium **Fable 5.2** (Max plan; Opus 5 rimane disponibile via `/model`) · Small model **Haiku 5.5** (nuovo default Haiku, API).
 
 > 🆕 **Novita' aprile 2026 (F4)**: integrato il case study **Kora team Every** (compound engineering applicato), **filosofia vibe-to-agentic**, **workflow operativi storici** (worktree script, Friday refactor, bug investigation), **Conductor + Ralph community pattern**. Nuova [Quick Start 60 min](./docs/QUICKSTART.md) + 8 [template `.claude/` per persona](./examples/personas/).
 > 👉 **Nuovo a Claude Code?** Inizia da [docs/QUICKSTART.md](./docs/QUICKSTART.md) (60 min) o [README-NAVIGATION.md](./README-NAVIGATION.md) per il percorso adatto al tuo profilo.
 > 🤖 **Automazione daily**: ogni giorno alle 07:00 Europe/Rome una routine cloud aggiorna la sezione "What's new today" (vedi sotto). Setup: [`automations/daily-whats-new/`](./automations/daily-whats-new/).
 
-## What's new today (2026-12-23)
+## What's new today (2026-12-25)
 
 > _Aggiornamento automatico dalle 07:00 Europe/Rome. Vedi [archive](./docs/whats-new-archive.md) per i giorni precedenti._
 
-- **Claude Opus 5.6 e Sonnet 5.6**: diventano i nuovi modelli di default (Opus e Sonnet), stesso context 1M ma pricing piu' basso ($4/$20 e $2/$10 per MTok); l'effort di default parte ora da medium, Enterprise resta su 5.5 finche' un admin non abilita i nuovi modelli. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) · [code.claude.com/docs/en/changelog](https://code.claude.com/docs/en/changelog). Doc: [docs/05-fast-mode-1m-context.md](./docs/05-fast-mode-1m-context.md#513-claude-opus-56-e-sonnet-56-da-v21354), [docs/01-snapshot.md](./docs/01-snapshot.md), [docs/19-changelog.md](./docs/19-changelog.md).
-- **Invio file locali ai connector** (beta): Claude Code puo' ora mandare un file del progetto a un connector che lo supporta (terminale, VS Code, desktop app), con conferma alla prima richiesta per connector; i file ricevuti dal connector si salvano in `connector-downloads`. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Doc: [docs/10-mcp.md](./docs/10-mcp.md#103c-invio-file-locali-ai-connector-beta-da-v21354), [docs/19-changelog.md](./docs/19-changelog.md).
-- **`sandbox.filesystem.ask`**: nuovo setting sandbox che mette in pausa con un prompt l'accesso a path sensibili (es. `~/.ssh`) invece di negarli o concederli sempre, finche' non li approvi esplicitamente. Fonte: [GitHub Releases v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354). Doc: [docs/04-modalita-permessi.md](./docs/04-modalita-permessi.md#sandbox), [docs/19-changelog.md](./docs/19-changelog.md).
+- **v2.1.358 (Windows)**: auto mode riconosce ora anche un `rm` lanciato via Git Bash con target non scritto esplicitamente (es. `cd out && rm -rf *`), invece di chiedere sempre conferma o rifiutare il comando. Fonte: [GitHub Releases v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358). Doc: [docs/04-modalita-permessi.md](./docs/04-modalita-permessi.md#blocco-non-solo-conferma-di-rm-su-homedisco-cartelle-di-sistema-v21330--v21347), [docs/19-changelog.md](./docs/19-changelog.md).
 
 ---
 
