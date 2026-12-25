@@ -69,6 +69,8 @@ Da v2.1.347 c'e' anche una precisazione importante sulle allow rule esistenti: `
 
 Si affianca ai [protected paths](#protected-paths-mai-auto-approved) sopra (che coprono file/directory specifici come `.git`, `.env`) come ulteriore livello di protezione contro comandi distruttivi, questa volta a livello di intero filesystem piuttosto che di singolo path.
 
+> **2026-12-25 (auto-update)**: da v2.1.358, su **Windows** auto mode riconosce anche un `rm` lanciato via Git Bash il cui target non e' scritto esplicitamente nel comando (es. `cd out && rm -rf *`), invece di chiedere sempre conferma o rifiutarlo. Fonte: [GitHub Releases v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358). Vedi anche README "What's new today" del giorno.
+
 <sub>Aggiornato 2026-12-15 via daily what's new. Fonte: [GitHub Releases v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347).</sub>
 
 ---
