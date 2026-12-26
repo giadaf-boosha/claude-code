@@ -106,7 +106,7 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 | `/ultrareview [PR]` | built-in | [Multi-agent cloud code review](./15-ultraplan-ultrareview.md) (3 free runs Pro/Max → 5 mag 2026) |
 | `/upgrade` | built-in | Upgrade plan |
 | `/usage` | built-in | Cost + plan usage + activity |
-| `/voice [hold\|tap\|off]` | built-in | Voice dictation (Claude.ai account) |
+| `/voice [hold\|tap\|off]` | built-in | Voice dictation, un solo verso testo→parlato (Claude.ai account). Diversa dalla conversazione vocale bidirezionale "Talk to Claude" su web/desktop, beta da 15 dic 2026 — vedi [17.4b](./17-ide-surface.md#174b-voice-conversations-beta-da-15-dic-2026) |
 | `/web-setup` | built-in | Connect GitHub a Claude Code on the web |
 | `/workflows [description]` | built-in | Lista e gestisce i dynamic workflow run; crea ed esegue un workflow dinamico che orchestra decine/centinaia di agenti background; descrivi il task, Claude genera e lancia il workflow (da v2.1.154). Vedi [24](./24-workflows.md) |
 
@@ -117,6 +117,7 @@ Riferimento completo dei comandi `/` built-in e bundled skills al v2.1.183. Type
 <sub>Aggiornato 2026-07-12 via daily what's new. Fonte: [GitHub Releases v2.1.205](https://github.com/anthropics/claude-code/releases/tag/v2.1.205).</sub>
 <sub>Aggiornato 2026-07-18 via daily what's new. Fonte: [GitHub Releases v2.1.212](https://github.com/anthropics/claude-code/releases/tag/v2.1.212).</sub>
 <sub>Aggiornato 2026-07-19 via daily what's new. Fonte: [GitHub Releases v2.1.215](https://github.com/anthropics/claude-code/releases/tag/v2.1.215).</sub>
+<sub>Aggiornato 2026-12-26 via daily what's new. Fonte: [claude.com/changelog](https://claude.com/changelog/voice-conversations-in-claude-code).</sub>
 <sub>Aggiornato 2026-08-06 via daily what's new. Fonte: [GitHub Releases v2.1.222](https://github.com/anthropics/claude-code/releases/tag/v2.1.222) · [v2.1.223](https://github.com/anthropics/claude-code/releases/tag/v2.1.223).</sub>
 <sub>Aggiornato 2026-11-07 via daily what's new. Fonte: [GitHub Releases v2.1.319](https://github.com/anthropics/claude-code/releases/tag/v2.1.319).</sub>
 <sub>Aggiornato 2026-11-27 via daily what's new. Fonte: [GitHub Releases v2.1.328](https://github.com/anthropics/claude-code/releases/tag/v2.1.328) · [v2.1.329](https://github.com/anthropics/claude-code/releases/tag/v2.1.329). `/code-review`/`/simplify` split e riga `/tasks` aggiornata su scheduled task/loop wakeup/fork.</sub>

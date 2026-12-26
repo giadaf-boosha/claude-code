@@ -151,6 +151,20 @@ URL: [claude.ai/code](https://claude.ai/code). Cloud session (fresh repo clone).
 
 ---
 
+## 17.4b Voice conversations (beta, da 15 dic 2026)
+
+Conversazione vocale **bidirezionale** con Claude dentro una sessione Claude Code su **web e desktop**: bottone "Talk to Claude" nella sessione attiva, Claude parla, esegue quanto chiesto e riporta a voce com'e' andata. Funziona sia su sessioni cloud che su sessioni locali collegate a Desktop/Web; non disponibile in terminale, VS Code o app mobile.
+
+- **Piani**: beta su Pro, Max, Ultra e Team (non Free, non Enterprise)
+- **Attivazione**: "Talk to Claude" nella UI della sessione (rollout graduale, il bottone puo' comparire in ritardo)
+- **Diversa da `/voice`**: il comando terminale `/voice [hold|tap|off]` ([03](./03-slash-commands.md)) resta dictation mono-direzionale (parlato→testo in input); questa e' una vera conversazione vocale, con Claude che risponde a voce
+
+> Fonte: [claude.com/changelog — Voice conversations in Claude Code](https://claude.com/changelog/voice-conversations-in-claude-code).
+
+<sub>Aggiornato 2026-12-26 via daily what's new. Fonte: [claude.com/changelog](https://claude.com/changelog/voice-conversations-in-claude-code) (feature datata 15 dic 2026, recuperata oggi per gap di copertura nell'aggiornamento del 19 dic).</sub>
+
+---
+
 ## 17.5 Slack (`/en/slack`)
 
 Setup: `/install-slack-app`.
