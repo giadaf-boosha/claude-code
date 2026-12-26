@@ -71,6 +71,8 @@ Si affianca ai [protected paths](#protected-paths-mai-auto-approved) sopra (che 
 
 <sub>Aggiornato 2026-12-15 via daily what's new. Fonte: [GitHub Releases v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347).</sub>
 
+> **2026-12-26 (auto-update)**: da v2.1.358, su Windows l'auto mode non chiede piu' conferma ne' rifiuta sempre un `rm` in Git Bash il cui target non e' scritto per esteso (es. `cd out && rm -rf *`) — lo controlla, estendendo a Windows la logica gia' attiva su macOS/Linux/WSL. Fonte: [GitHub Releases v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358). Vedi anche README "What's new today" del giorno.
+
 ---
 
 ## 4.2 Plan mode
