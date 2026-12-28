@@ -124,6 +124,9 @@ Claude legge l'output e prosegue il ragionamento — utile per loop di debug rap
 - **1M context su Max/Team/Enterprise e' automatico**: non serve flag
 - **Auto mode > `--dangerously-skip-permissions`**: sicurezza con velocita' simile
 - **Opus 4.7 + xhigh** per task di ragionamento complesso
+- **Opus 5.6**: ricalibra l'`/effort` (non il thinking budget ereditato da Opus 5.5), descrivi il risultato atteso e come verificarlo invece di ogni singolo passo, lascia margine su task lunghi (test, build, script)
+
+> **2026-12-28 (auto-update)**: Anthropic pubblica la guida ufficiale "Getting the most out of Opus 5.6" con questi consigli di prompting. Fonte: [claude.com/blog](https://claude.com/blog) · [prompting guide](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6). Vedi anche README "What's new today" del 28 dicembre.
 
 ---
 
