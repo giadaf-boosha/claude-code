@@ -9,6 +9,12 @@ Il README master mostra **solo l'aggiornamento del giorno corrente**. Quando ne 
 
 **Politica di retention**: ultimi 30 giorni. Le entry piu' vecchie sono cancellate (per evitare crescita illimitata del file). La storia completa resta comunque tracciabile via `git log README.md`.
 
+## 2027-01-01
+
+> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
+
+---
+
 ## 2026-12-31
 
 > Nessuna novita' significativa nelle ultime 24-48 ore. Prossimo aggiornamento domani 07:00.
@@ -240,14 +246,6 @@ Le due release nella finestra (v2.1.301, 15 ott; v2.1.302, 16 ott) restano sotto
 > Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
 
 Le due release nella finestra (v2.1.299 e v2.1.300, entrambe 14 ott; nessuna release pubblica tra il 10 e il 13 ottobre) restano sotto la soglia editoriale: idle compaction per conversazioni ferme oltre 200K token (compattate dopo circa 54 minuti di inattivita', prima che la cache di un'ora scada — disattivabile con `"idleCompaction": false`), `CLAUDE_CODE_DISABLE_FILE_MENTIONS` per passare i path invece dei contenuti negli @-mention, `/effort` e `/fast` che impostano i default delle nuove sessioni, nuovi warning su `/usage`; v2.1.300 aggiunge solo API per i mod (`virtualText`, hook `prompt.change`, `$.ui.view({ agentId })`), attributi OpenTelemetry GenAI e l'estensione di `/advisor` (feature gia' esistente da v2.1.98) a Claude Platform su AWS, oltre un paio di centinaia di fix complessivi. Nessun annuncio Anthropic blog dedicato su Claude Code nelle ultime 24-48 ore (i due post del 14 ottobre — ufficio di Singapore, preparazione midterm USA — non riguardano Claude Code). Nessun nuovo slash command, tool primitivo o post team rilevante: X non raggiungibile (DNS), ricerche web senza risultati pertinenti. Digest settimanale ufficiale ancora fermo alla Week 37 (7-11 set).
-
----
-
-## 2026-10-10
-
-> Nessuna novita' significativa nelle ultime 24 ore. Prossimo aggiornamento domani 07:00.
-
-L'unica release nella finestra (v2.1.296, 9 ott) resta sotto la soglia editoriale: `autoCompactWindow` per i subagent, `CLAUDE_CODE_WORKFLOW_SUBAGENT_MODEL`, backoff piu' lungo configurabile sugli errori 529, opzione `allow_large` sul Read tool, limite description tool MCP alzato a 4.096 caratteri, cache read di Sonnet 5.5 scesa a $0,10/MTok, oltre un centinaio di fix (hook `PreToolUse` managed, resume/subagent, prompt dei permessi PowerShell, redazione secret). Nessun annuncio Anthropic blog dedicato su Claude Code nelle ultime 24-48 ore (l'ultimo, Claude Haiku 5.5, e' del 7 ottobre e gia' coperto). Nessun nuovo slash command, tool primitivo o post team rilevante: X non raggiungibile (DNS) e ricerche web senza risultati pertinenti. Digest settimanale ufficiale ancora fermo alla Week 37 (7-11 set).
 
 ---
 
